@@ -1,0 +1,40 @@
+{
+ "nom": "Olana Créations",
+ "adresse": "https://olana-creations-maquette.vercel.app",
+ "siteActuel": "www.olana-creations.com",
+ "version": 1,
+ "langues": [
+  "fr"
+ ],
+ "navigation": [
+  "accueil",
+  "boutique",
+  "clubs-et-ecoles",
+  "atelier",
+  "contact"
+ ],
+ "actionEntete": {
+  "page": "accueil",
+  "ancre": "imaginer"
+ },
+ "couleurs": {
+  "fond": "#FAF7F0",
+  "texte": "#0F3B2E",
+  "voile": "#0F3B2E",
+  "ouverture": "#0F3B2E",
+  "menu": "#0F3B2E",
+  "theme": "#FAF7F0"
+ },
+ "formeVoile": "iris",
+ "contact": {
+  "telephone": "01 43 70 21 49",
+  "telephoneLien": "+33143702149",
+  "email": "contact@olana-creations.com",
+  "adresse": "29 rue Richard Lenoir, 75011 Paris"
+ },
+ "polices": [
+  "/assets/fonts/anybody.woff2"
+ ],
+ "imagePartage": "atelier-machine-1280.webp",
+ "curseur": false
+}

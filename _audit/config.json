@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.olana-creations.com",
+  "pagesTypes": ["/", "/boutique", "/clubs-et-ecoles", "/atelier", "/contact"],
+  "effets": ["toque-tournante", "configurateur", "eventail", "rail", "etoiles", "menagerie", "file"],
+  "grille": { "dispenses": {} }
+}

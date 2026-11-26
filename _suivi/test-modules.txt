@@ -1,0 +1,9 @@
+{
+ "formats": "ok",
+ "sans-webgl": "n/a",
+ "console": "0 erreur",
+ "cls": 0.011,
+ "scenario": "échec : 1440×900 verifier \"[data-envol][aria-pressed=\\\"true\\\"]\" : locator.waitFor: Timeout 2500ms exceeded. ; 820×1180 verifier \"[data-envol][aria-pressed=\\\"true\\\"]\" : locator.waitFor: Timeout 2500ms exceeded. ; 390×844 verifier \"[data-envol][aria-pressed=\\\"true\\\"]\" : locator.waitFor: Timeout 2500ms exceeded.",
+ "texte-12px": "ok",
+ "cibles-44px": "ok"
+}

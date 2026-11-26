@@ -1,0 +1,198 @@
+[
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Olana Créations"
+ },
+ {
+  "source": "recu/atelier-machine.jpg",
+  "nom": "atelier-machine",
+  "role": "ouverture",
+  "alt": "Pied-de-biche d'une machine à coudre piquant une couture, à l'atelier",
+  "mobile": "9:16",
+  "cadrage": [
+   58,
+   45
+  ],
+  "zone_texte": "gauche",
+  "beaute": 4
+ },
+ {
+  "source": "recu/olana-creations-2.jpg",
+  "nom": "presse-cheval-pratique",
+  "role": "vignette",
+  "ratio": "4:3",
+  "alt": "Article de Cheval Pratique « Tout à vos couleurs » consacré à Olana Créations",
+  "beaute": 2
+ },
+ {
+  "source": "recu/toque-top-star.jpg",
+  "nom": "vie-cavalier-top-star",
+  "role": "vignette",
+  "ratio": "1:1",
+  "alt": "Cavalier en toque Top Star au galop",
+  "beaute": 2
+ },
+ {
+  "source": "recu/toque-top-star-2.jpg",
+  "nom": "vie-cavaliere-top-star",
+  "role": "vignette",
+  "ratio": "1:1",
+  "alt": "Cavalière en toque Top Star sur un parcours",
+  "beaute": 2
+ },
+ {
+  "source": "recu/toque-vague.jpg",
+  "nom": "vie-cavaliere-vague",
+  "role": "vignette",
+  "ratio": "1:1",
+  "alt": "Cavalière en toque Vague",
+  "beaute": 2
+ },
+ {
+  "source": "recu/loic-velo-rouge.jpg",
+  "nom": "vie-velo-pirania",
+  "role": "vignette",
+  "ratio": "1:1",
+  "alt": "Enfant coiffé du couvre-casque Pirania sur son vélo rouge",
+  "beaute": 2
+ },
+ {
+  "source": "recu/couvre-casques-ski.jpg",
+  "nom": "vie-ski-groupe",
+  "role": "vignette",
+  "ratio": "1:1",
+  "alt": "Groupe de jeunes skieurs en couvre-casques rouges",
+  "beaute": 2
+ },
+ {
+  "source": "recu/couvre-casque-ski-piste.jpg",
+  "nom": "vie-ski-piste",
+  "role": "vignette",
+  "ratio": "1:1",
+  "alt": "Jeune skieur en couvre-casque Piste",
+  "beaute": 2
+ },
+ {
+  "source": "recu/athanor.jpg",
+  "nom": "couture-athanor",
+  "role": "vignette",
+  "ratio": "4:3",
+  "alt": "Costume pour le spectacle « Zèles » de la compagnie l'Athanor",
+  "beaute": 2
+ },
+ {
+  "source": "recu/veste-vintage.jpg",
+  "nom": "couture-veste-vintage",
+  "role": "vignette",
+  "ratio": "4:3",
+  "alt": "Veste vintage customisée, doublure imprimée d'une photo d'artiste",
+  "beaute": 2
+ },
+ {
+  "source": "recu/christophe-aleveque.jpg",
+  "nom": "couture-redingote",
+  "role": "vignette",
+  "ratio": "4:3",
+  "alt": "Affiche du spectacle « Debout ! » de Christophe Alévêque, en redingote créée à l'atelier",
+  "beaute": 2
+ },
+ {
+  "source": "recu/grok/g-cross-aube.jpg",
+  "nom": "grok/cross-aube",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": true,
+  "zone_texte": "haut",
+  "page": "Accueil (et bandeau Cavaliers de la Boutique)",
+  "emplacement": "image qui s'ouvre en plein écran « Monter en couleurs »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "pieges": [
+   "visages"
+  ],
+  "consigne_scene": "Wide landscape of an open cross-country course at sunrise: a rustic log fence in the foreground third, far away a horse and rider in dark backlit silhouette taking a jump, small in the frame, the rider's helmet a plain featureless dark shape, long mist lying over the meadow, a large empty sky above",
+  "alt": "Parcours de cross au lever du jour, un cavalier en silhouette au loin franchit un obstacle",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/g-piste-groupe.jpg",
+  "source_mobile": "recu/grok/g-piste-groupe-mobile.jpg",
+  "nom": "grok/piste-groupe",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Clubs et écoles (et bandeau Skieurs de la Boutique)",
+  "emplacement": "ouverture",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "pieges": [
+   "visages"
+  ],
+  "consigne_scene": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky",
+  "alt": "Piste enneigée, un groupe de skieurs suit son moniteur en file",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/g-ville-soir.jpg",
+  "nom": "grok/ville-soir",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Boutique",
+  "emplacement": "bandeau Cyclistes",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "pieges": [
+   "visages",
+   "véhicules"
+  ],
+  "consigne_scene": "A quiet city cycle lane at blue hour after rain, one cyclist far away seen from behind riding a plain unmarked bicycle, a thin reflective strip on the back of the jacket catching the light, wet asphalt mirroring warm street lamps, bare trees along the lane",
+  "alt": "Piste cyclable au crépuscule après la pluie, un cycliste au loin",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/g-tissus.jpg",
+  "nom": "grok/tissus",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "L'atelier",
+  "emplacement": "section « Les tissus »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close view of workshop shelves with neatly folded technical stretch jersey fabrics stacked by colour like a colour chart, from black and greys through blues, greens, pinks and reds to oranges and bright yellow, slight satin sheen on the fabric, no finished garment, nobody in the frame",
+  "alt": "Jerseys techniques pliés et rangés par couleur",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/g-table-coupe.jpg",
+  "nom": "grok/table-coupe",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": true,
+  "zone_texte": "droite",
+  "page": "L'atelier",
+  "emplacement": "section « Du patron à la toque »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Top-down view of a pale wooden cutting table: curved paper pattern pieces marked with dotted lines and small notches, two freshly cut panels of glossy red and yellow stretch fabric, a flat piece of tailor's chalk, a few steel pins and a pair of fabric scissors, nothing sewn or assembled, the right third of the table left empty",
+  "alt": "Table de coupe avec pièces de patron, tissus rouge et jaune, craie et épingles",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/g-bobines.jpg",
+  "nom": "grok/bobines",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Contact",
+  "emplacement": "ouverture, à côté des horaires",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A wall rack of sewing thread cones in a full spectrum of saturated colours, arranged in tidy rows, crisp in the centre and softly out of focus towards the edges, shallow depth of field, nobody in the frame",
+  "alt": "Mur de cônes de fil de toutes les couleurs",
+  "beaute": 4
+ }
+]

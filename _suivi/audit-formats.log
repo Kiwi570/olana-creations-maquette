@@ -1,0 +1,20 @@
+… mesures
+  14/234
+  34/234
+  52/234
+  83/234
+  104/234
+  125/234
+  145/234
+  165/234
+  189/234
+  209/234
+  fait en 328 s
+… mesures:balayage
+  fait en 50 s
+… ecran
+  fait en 47 s
+
+Échecs : 6 · À regarder : 6 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/clubs-et-ecoles,/contact --seulement=fichiers,mesures
+Rapport : /home/claude/projet/olana-creations-maquette/_audit/rapport/rapport.md (passe 20261126-111212-complet-partiel)

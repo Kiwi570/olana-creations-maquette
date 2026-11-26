@@ -1,0 +1,41 @@
+… fichiers
+  fait en 0 s
+… grille
+  fait en 35 s
+… mesures
+  13/66
+  36/66
+  50/66
+  fait en 115 s
+… mesures:balayage
+  fait en 33 s
+… films
+  fait en 141 s
+… bords
+  fait en 65 s
+… parcours:intro
+  fait en 65 s
+… parcours:menu
+  fait en 5 s
+… parcours:liens
+  fait en 127 s
+… parcours:hauteur
+  fait en 59 s
+… parcours:projet
+  fait en 20 s
+… ecran
+  fait en 34 s
+… fluidite
+  fait en 193 s
+… mouvement
+  fait en 115 s
+… vitesse
+  fait en 22 s
+… captures
+  fait en 148 s
+… safari
+  fait en 0 s
+
+Échecs : 37 · À regarder : 30 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --pages=/,/404,/atelier,/boutique,/clubs-et-ecoles,/contact --seulement=fichiers,mesures,films,parcours,fluidite,mouvement
+Rapport : /home/claude/projet/olana-creations-maquette/_audit/rapport/rapport.md (passe 20261126-103028-standard)

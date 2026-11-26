@@ -1,0 +1,535 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "English version",
+  "actionEntete": "Imaginer ma toque",
+  "appeler": "Appeler",
+  "sommaire": "Le site",
+  "confort": "Aide",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette réalisée pour Olana Créations : commandes, paiements et formulaires sont simulés.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Boutique du Prêt-à-Imaginer",
+  "panier": "Panier",
+  "panierOuvrir": "Ouvrir le panier",
+  "rechercher": "Rechercher dans la boutique",
+  "logo": "Olana Créations, accueil",
+  "mentions": "Mentions légales",
+  "confidentialite": "Politique de confidentialité",
+  "aCompleter": "à compléter",
+  "atelier": "L'atelier",
+  "horairesCourts": "Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h, autres moments sur rendez-vous.",
+  "facebook": "Facebook",
+  "paiement": "Paiement sécurisé Stripe ou chèque",
+  "livraison": "Livraison en France métropolitaine et en Europe",
+  "ouvert": "Ouvert jusqu'à {h}",
+  "ferme": "Fermé, ouvre {quand}",
+  "fermeBientot": "Ferme bientôt, à {h}",
+  "rdv": "Sur rendez-vous aujourd'hui",
+  "nouveau": "Nouveau",
+  "des": "dès",
+  "piece": "la pièce",
+  "min20": "20 pièces minimum",
+  "ttc": "TTC"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Olana Créations : toques, casaques et couvre-casques confectionnés à Paris",
+   "description": "Toques et dossards d'équitation, couvre-casques vélo, roller et ski, cousus sur commande dans notre atelier du 11e. Imaginez votre toque en ligne.",
+   "nav": "Accueil",
+   "partageAlt": "Olana Créations, boutique du Prêt-à-Imaginer, atelier à Paris 11e",
+   "accroche": "Toques et couvre-casques cousus à vos couleurs"
+  },
+  "boutique": {
+   "titre": "Boutique : toques, dossards et couvre-casques, Olana Créations",
+   "description": "Toques Tradition et Olana, dossards de cross, couvre-casques vélo, roller et ski : prix, couleurs et personnalisation offerte.",
+   "nav": "Boutique",
+   "partageAlt": "La boutique d'Olana Créations",
+   "accroche": "Toques, dossards et couvre-casques"
+  },
+  "clubs-et-ecoles": {
+   "titre": "Clubs et écoles : couvre-casques et toques à vos couleurs, Olana Créations",
+   "description": "Couvre-casques de ski dès 20 pièces avec votre logo, toques d'équipe, paiement en deux fois pour les associations. Demandez un devis.",
+   "nav": "Clubs & écoles",
+   "partageAlt": "Couvre-casques de ski pour clubs et écoles",
+   "accroche": "Repérez vos groupes, à vos couleurs"
+  },
+  "atelier": {
+   "titre": "L'atelier : Anna Sokolska et la couture, Olana Créations",
+   "description": "Haute couture, costume de scène et tissus techniques : l'atelier de la rue Richard Lenoir, à Paris 11e.",
+   "nav": "L'atelier",
+   "partageAlt": "L'atelier d'Olana Créations, machine à coudre",
+   "accroche": "Haute couture et costume de scène, rue Richard Lenoir"
+  },
+  "contact": {
+   "titre": "Contact et horaires : Olana Créations, Paris 11e",
+   "description": "29 rue Richard Lenoir, 75011 Paris. Du mercredi au samedi, et sur rendez-vous. Paiement, livraison, retours : toutes les réponses.",
+   "nav": "Contact",
+   "partageAlt": "Contact et horaires d'Olana Créations",
+   "accroche": "Atelier ouvert du mercredi au samedi"
+  },
+  "404": {
+   "titre": "Page introuvable : Olana Créations",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Atelier de confection · Paris 11e",
+   "titre1": "Prêt-à-",
+   "titre2": "Imaginer",
+   "texte": "Toques, casaques et dossards pour cavaliers, couvre-casques pour cyclistes et skieurs : tout est cousu sur commande dans notre atelier, à vos couleurs.",
+   "action": "Imaginer ma toque",
+   "action2": "Voir la boutique",
+   "info": "Prénom imprimé offert · livraison en 7 jours ouvrables",
+   "consigneSouris": "Choisissez une couleur",
+   "consigneDoigt": "Touchez une couleur",
+   "legende": "Toque TOP STAR, pièce 1 Rouge, pièce 2 Jaune",
+   "toqueAlt": "Toque dessinée aux couleurs choisies"
+  },
+  "univers": {
+   "titre1": "Trois façons de",
+   "titre2": "porter vos couleurs",
+   "cavaliers": {
+    "titre": "Monter en couleurs",
+    "sous": "Toques, casaques, dossards",
+    "texte": "Cross, TREC, course, endurance, attelage, pony games : deux gammes de toques et une trentaine de coloris.",
+    "prix": "Toques dès 41 €",
+    "lien": "Les toques"
+   },
+   "cyclistes": {
+    "titre": "Rouler en s'amusant",
+    "sous": "Couvre-casques vélo et roller",
+    "texte": "Cinq mascottes, une bande réfléchissante pour la nuit et des pressions pour ne jamais les perdre.",
+    "prix": "42 €",
+    "lien": "La ménagerie"
+   },
+   "skieurs": {
+    "titre": "Mieux repérer vos groupes",
+    "sous": "Couvre-casques ski, clubs et écoles",
+    "texte": "Vos couleurs et votre logo sur chaque casque : on repère le groupe d'un coup d'œil sur la piste.",
+    "prix": "Dès 12,96 € la pièce",
+    "lien": "Clubs et écoles"
+   }
+  },
+  "imaginer": {
+   "surtitre": "Le configurateur",
+   "titre1": "Imaginez",
+   "titre2": "votre toque",
+   "texte": "Choisissez le motif, la gamme et les couleurs des pièces dans notre nuancier : la toque se dessine sous vos yeux. Elle est ensuite coupée et cousue à l'atelier.",
+   "motif": "Motif",
+   "gamme": "Gamme",
+   "piece1": "Pièce n° 1",
+   "piece2": "Pièce n° 2",
+   "etoiles": "Étoiles",
+   "visiere": "Visière",
+   "prenom": "Prénom ou inscription",
+   "prenomAide": "Imprimé gratuitement",
+   "prenomExemple": "Ex. : Lou",
+   "tradition": "Tradition",
+   "traditionAide": "Visière apparente",
+   "olana": "Olana",
+   "olanaAide": "Pour bombes et casques",
+   "indisponible": "Ce motif existe en gamme Tradition seulement.",
+   "visiereT1": "Traditionnelle, 4,8 cm",
+   "visiereT2": "Courses, 2,8 cm",
+   "visiereO1": "Sans visière (bombe)",
+   "visiereO2": "Avec visière (casque de cross)",
+   "prix": "Prix",
+   "prixAide": "TTC, hors livraison",
+   "ajouter": "Ajouter au panier",
+   "voir": "Voir la vraie toque",
+   "note": "Aperçu indicatif : les couleurs varient d'un écran à l'autre. Des échantillons de tissu vous sont envoyés sur demande.",
+   "tournerSouris": "Faites glisser pour la tourner",
+   "tournerDoigt": "Glissez pour la tourner",
+   "choisi": "{nom} choisi"
+  },
+  "collection": {
+   "titre1": "La collection",
+   "titre2": "de l'atelier",
+   "texte": "Vingt-six modèles de toques en deux gammes, tous cousus à la commande.",
+   "tradition": "Tradition",
+   "olana": "Olana",
+   "lien": "Toute la boutique",
+   "region": "Collection de toques, faites défiler"
+  },
+  "plein": {
+   "mot1": "Monter",
+   "mot2": "en couleurs",
+   "legende": "Du cross au pony games, une toque se voit de loin : autant qu'elle vous ressemble.",
+   "alt": "Parcours de cross au lever du jour, un cavalier en silhouette au loin"
+  },
+  "nouveautes": {
+   "titre": "Nouveautés",
+   "flexTitre": "FLEX STAR",
+   "flexTexte": "Une nouvelle technique pour étoiler vos toques : dix-huit couleurs d'étoiles, de l'or au noir pailleté, et même des cœurs.",
+   "flexPrix": "Dès 48 €",
+   "flexAlt": "Toques Flex Star rose à cœurs et verte à étoiles",
+   "subTitre": "SUBLIMATION",
+   "subTexte": "Votre dessin imprimé sur environ deux tiers du couvre-casque de ski. Un visuel ou un prototype vous est soumis avant fabrication.",
+   "subPrix": "19,56 € la pièce dès 20 pièces",
+   "subAlt": "Couvre-casque de ski imprimé par sublimation",
+   "prenom": "Votre prénom ou votre inscription imprimé sur la toque : c'est offert.",
+   "flexLien": "Voir les Flex Star",
+   "subLien": "Les modèles pour clubs"
+  },
+  "menagerie": {
+   "titre1": "La",
+   "titre2": "ménagerie",
+   "texte": "Pirania, Gentil poisson, Coccinelle, Chauve-souris et Abeille : des couvre-casques pour rouler en s'amusant, en ville comme en balade.",
+   "p1": "Deux coupes : vélo ou roller",
+   "p2": "Bande réfléchissante pour la nuit",
+   "p3": "Pressions : il ne s'envole pas",
+   "prix": "42 €",
+   "lien": "Choisir sa mascotte"
+  },
+  "clubs": {
+   "titre1": "Clubs et écoles :",
+   "titre2": "repérez vos groupes",
+   "texte": "Écoles de ski, clubs, associations : envoyez le nombre de pièces, les tailles et vos logos, nous vous répondons avec un devis.",
+   "chiffre": "12,96 €",
+   "chiffreTexte": "la pièce dès 20 couvre-casques, deux impressions de logo comprises",
+   "e1": "Vous envoyez le nombre, les tailles et vos logos",
+   "e2": "Nous soumettons un visuel ou un prototype",
+   "e3": "Confection à l'atelier, en 15 jours ouvrables en général",
+   "e4": "Livraison suivie par La Poste",
+   "refs": "Déjà équipés",
+   "action": "Demander un devis",
+   "refsListe": "Argoglisse · Ski Club du Guiers · ESF Courchevel · Équipe nationale de France, championne du monde 2015"
+  },
+  "atelier": {
+   "titre1": "L'atelier de la",
+   "titre2": "rue Richard Lenoir",
+   "texte": "Anna Sokolska vient de la haute couture et du costume de scène. Dans son atelier du 11e, elle conçoit et coud chaque pièce sur commande, en lien direct avec vous.",
+   "horaires": "Mercredi au vendredi 14 h – 19 h 30 · samedi 11 h – 19 h · autres moments sur rendez-vous",
+   "presse": "Lu dans Cheval Pratique : « Tout à vos couleurs »",
+   "presseAlt": "Article de Cheval Pratique consacré à Olana Créations",
+   "lien": "Découvrir l'atelier",
+   "alt": "Pied-de-biche d'une machine à coudre piquant une couture à l'atelier"
+  },
+  "fin": {
+   "titre1": "Votre toque",
+   "titre2": "commence ici",
+   "texte": "Imaginez-la en ligne, ou passez à l'atelier choisir vos tissus.",
+   "action": "Imaginer ma toque",
+   "action2": "Venir à l'atelier"
+  }
+ },
+ "introuvable": {
+  "titre": "Cette toque n'existe pas… encore",
+  "texte": "Même notre chauve-souris s'est perdue. La page que vous cherchez a changé d'adresse ou n'a jamais existé.",
+  "retour": "Retour à l'accueil",
+  "boutique": "Voir la boutique",
+  "alt": "Couvre-casque Chauve-souris"
+ },
+ "boutique": {
+  "surtitre": "Boutique · cousu à la commande",
+  "titre1": "La",
+  "titre2": "boutique",
+  "texte": "Toques, dossards et couvre-casques : chaque pièce est coupée et cousue à l'atelier dès votre commande, puis expédiée en 7 jours ouvrables.",
+  "action": "Voir le catalogue",
+  "info": "Prénom ou inscription imprimé offert · paiement Stripe ou chèque",
+  "tous": "Tout",
+  "cavaliers": "Cavaliers",
+  "cyclistes": "Cyclistes",
+  "skieurs": "Skieurs",
+  "gammes": "Gamme",
+  "toutes": "Toutes",
+  "recherche": "Rechercher un modèle",
+  "rechercheExemple": "Ex. : étoile, rayures, abeille",
+  "compte": "{n} articles",
+  "aucun": "Aucun modèle ne correspond. Essayez un autre mot, ou imaginez le vôtre.",
+  "imaginer": "Imaginer ma toque",
+  "fiche": {
+   "fermer": "Fermer la fiche",
+   "couleurs": "Couleurs",
+   "piece1": "Pièce n° 1",
+   "piece2": "Pièce n° 2",
+   "visiere": "Visière",
+   "taille": "Taille",
+   "casque": "Type de casque",
+   "quantite": "Quantité",
+   "prenom": "Prénom ou inscription (offert)",
+   "ajouter": "Ajouter au panier",
+   "devis": "Demander un devis",
+   "echantillons": "Échantillons de tissu envoyés sur demande avant commande.",
+   "delai": "Livraison en 7 jours ouvrables.",
+   "delaiSki": "Délai habituel : 15 jours ouvrables, après validation d'un visuel ou d'un prototype.",
+   "min": "20 pièces minimum, deux impressions de logo comprises.",
+   "logo": "Un logo ? Envoyez-le en PDF avant de commander : l'atelier étudie la faisabilité et vous fait une proposition.",
+   "personnalise": "Les articles personnalisés ne sont ni repris ni échangés.",
+   "sans": "Sans visière (bombe)",
+   "avec": "Avec visière (casque de cross)",
+   "trad48": "Traditionnelle, 4,8 cm",
+   "trad28": "Courses, 2,8 cm",
+   "velo": "Casque de vélo",
+   "roller": "Casque de roller"
+  },
+  "descriptions": {
+   "Tradition": "Visière apparente en deux profondeurs : 4,8 cm (traditionnelle) ou 2,8 cm (courses). S'ajuste sur tout type de casque, pressions pour une bonne tenue. Polyester et élasthanne, lavage en machine à 30 °C.",
+   "Olana": "S'ajuste sur tout type de bombes et de casques. Dispositif qui absorbe la transpiration, pressions et scratch pour une bonne tenue. Polyester et élasthanne, lavage en machine à 30 °C.",
+   "Dossards": "Léger et souple, porté près du corps, réglable en hauteur et en largeur par des élastiques et des boucles. Poche transparente devant, sangle de cou qui libère les bras. Polyamide et élasthanne, lavage à la main conseillé.",
+   "Vélo et roller": "Deux coupes distinctes, pour casque de vélo ou de roller. Bande réfléchissante pour être vu la nuit, pressions pour ne pas le perdre. Polyamide et élasthanne, lavage à la main conseillé.",
+   "Ski, collectivités": "Pour écoles, clubs et collectivités : ouvertures pour les sangles et l'élastique des lunettes, il ne se perd pas pendant l'activité. Couleurs vives, logo imprimé. Polyamide et élasthanne, lavable en machine à 30 °C."
+  },
+  "guide": {
+   "titre1": "Bien",
+   "titre2": "choisir",
+   "cavTitre": "Tradition ou Olana ?",
+   "cavTexte": "La Tradition garde une visière apparente, longue pour le cross ou courte pour la course. L'Olana s'ajuste sur toutes les bombes et tous les casques, et absorbe la transpiration.",
+   "cavLien": "Voir les toques",
+   "cycTitre": "Vélo ou roller ?",
+   "cycTexte": "Chaque mascotte existe en deux coupes. Choisissez le type de casque dans la fiche : la bande réfléchissante est toujours là.",
+   "cycLien": "Voir la ménagerie",
+   "skiTitre": "Un groupe à équiper ?",
+   "skiTexte": "Les couvre-casques de ski se commandent à partir de 20 pièces, avec deux impressions de logo comprises. Au-delà de 12 toques, demandez aussi un devis.",
+   "skiLien": "Clubs et écoles",
+   "altCross": "Parcours de cross au lever du jour",
+   "altVille": "Piste cyclable au crépuscule après la pluie",
+   "altPiste": "Groupe de skieurs sur une piste enneigée"
+  },
+  "fin": {
+   "titre1": "Une idée qui n'est pas",
+   "titre2": "dans la boutique ?",
+   "texte": "Couleurs, logo, taille spéciale, série pour un club : l'atelier part de votre idée.",
+   "action": "Écrire à l'atelier",
+   "action2": "Imaginer ma toque"
+  },
+  "catalogueTitre": "Le catalogue"
+ },
+ "clubs": {
+  "surtitre": "Clubs · écoles · associations",
+  "titre1": "Repérez",
+  "titre2": "vos groupes",
+  "texte": "Couvre-casques de ski aux couleurs de votre école, toques d'équipe, dossards numérotés : l'atelier confectionne vos séries, logo compris.",
+  "info": "Dès 12,96 € la pièce · 20 couvre-casques minimum · deux logos compris",
+  "action": "Demander un devis",
+  "action2": "Estimer ma commande",
+  "alt": "Groupe de skieurs en file derrière son moniteur sur une piste enneigée",
+  "modeles": {
+   "titre1": "Huit modèles",
+   "titre2": "pour la neige",
+   "texte": "Les couvre-casques s'enfilent sur tout casque de ski et ne se perdent pas : ouvertures pour les sangles et l'élastique des lunettes. Couleurs vives, logo imprimé.",
+   "schema": "Schéma indicatif d'après les patrons de l'atelier : pièces n° 1 et n° 2, emplacements du logo.",
+   "dos": "Dos",
+   "devant": "Devant",
+   "logo": "Logo"
+  },
+  "estimer": {
+   "titre1": "Estimez",
+   "titre2": "votre commande",
+   "modele": "Modèle",
+   "quantite": "Nombre de couvre-casques",
+   "moins": "Dix de moins",
+   "plus": "Dix de plus",
+   "total": "Total indicatif TTC",
+   "aide": "Prix indicatif à la pièce, deux impressions de logo comprises, hors livraison. Le devis définitif suit l'étude de votre logo.",
+   "devis": "Demander ce devis"
+  },
+  "equipes": {
+   "titre1": "Équipes",
+   "titre2": "à cheval",
+   "texte": "Pour une écurie, un club de pony games ou une équipe : toques et dossards à vos couleurs. Au-delà de 12 toques, l'atelier établit un devis.",
+   "ref1": "Équipe nationale de France, championne du monde 2015, en toque Top Star.",
+   "ref2": "L'équipe de France de pony games, habillée par l'atelier aux championnats du monde et d'Europe 2012 (Cheval Pratique).",
+   "lien": "Les toques de la boutique"
+  },
+  "etapes": {
+   "titre1": "Comment",
+   "titre2": "ça se passe",
+   "e1t": "Votre demande",
+   "e1": "Nombre de pièces, tailles, couleurs, logos ou inscriptions.",
+   "e2t": "Visuel ou prototype",
+   "e2": "L'atelier vous soumet un visuel ou un prototype à valider avant fabrication.",
+   "e3t": "Confection",
+   "e3": "Coupe et couture à l'atelier, en 15 jours ouvrables en général pour le ski.",
+   "e4t": "Livraison",
+   "e4": "Colissimo suivi ou lettre recommandée, en France métropolitaine et en Europe."
+  },
+  "asso": {
+   "titre": "Associations loi 1901",
+   "texte": "Paiement par chèque en deux fois sans frais au-delà de 200 €, avec un acompte de 30 % à la commande."
+  },
+  "refs": {
+   "titre": "Déjà équipés",
+   "liste": "Argoglisse · Ski Club du Guiers · ESF Courchevel"
+  },
+  "devis": {
+   "titre1": "Votre",
+   "titre2": "devis",
+   "texte": "Trois étapes, deux minutes. L'atelier vous répond avec un devis et, si besoin, un visuel.",
+   "e1": "Votre projet",
+   "q1": "Pour quel équipement ?",
+   "ski": "Couvre-casques de ski",
+   "toques": "Toques d'équipe",
+   "dossards": "Dossards",
+   "velo": "Couvre-casques vélo ou roller",
+   "e2": "Quantités",
+   "q2": "Combien et pour qui ?",
+   "quantite": "Nombre de pièces",
+   "structure": "Club, école ou association",
+   "logo": "Vous avez un logo à imprimer",
+   "precisions": "Couleurs, tailles, inscriptions",
+   "e3": "Coordonnées",
+   "q3": "Où vous répondre ?",
+   "nom": "Nom et prénom",
+   "email": "E-mail",
+   "tel": "Téléphone (facultatif)",
+   "e4": "Récapitulatif",
+   "q4": "Tout est juste ?",
+   "retour": "Retour",
+   "suivant": "Continuer",
+   "envoyer": "Envoyer la demande",
+   "rgpd": "Vos coordonnées servent seulement à répondre à votre demande.",
+   "politique": "Politique de confidentialité",
+   "merci": "Demande prête",
+   "simule": "Maquette : rien n'a été envoyé. Sur le site en ligne, l'atelier recevra votre demande.",
+   "recommencer": "Nouvelle demande"
+  },
+  "fin": {
+   "titre1": "Un projet",
+   "titre2": "plus large ?",
+   "texte": "Tenues de spectacle, séries spéciales, tailles sur mesure : parlons-en à l'atelier.",
+   "action": "Appeler l'atelier",
+   "action2": "Voir l'atelier"
+  },
+  "alts": {
+   "a1": "Cavalier en toque Top Star au galop",
+   "a2": "Cavalière en toque Top Star sur un parcours",
+   "a3": "Jeunes skieurs en couvre-casques rouges",
+   "a4": "Enfant au couvre-casque Pirania sur son vélo"
+  }
+ },
+ "atelier": {
+  "surtitre": "L'atelier · 29 rue Richard Lenoir",
+  "titre1": "Cousu",
+  "titre2": "à Paris 11e",
+  "texte": "Face au prêt-à-porter uniforme, l'atelier répond à l'envie et à l'imagination de chacun : chaque pièce est conçue et réalisée sur commande, en lien direct avec vous.",
+  "action": "Venir à l'atelier",
+  "alt": "Pied-de-biche d'une machine à coudre piquant une couture",
+  "anna": {
+   "titre1": "Anna",
+   "titre2": "Sokolska",
+   "texte1": "Créatrice d'Olana Créations, Anna Sokolska a fait sa carrière dans la haute couture et la création de costumes de scène. Elle a imprimé son style à cette griffe connue des cavaliers, du concours complet aux pony games.",
+   "texte2": "Toques, casaques, dossards, couvre-casques : chaque modèle de l'atelier est un modèle déposé, dessiné et coupé ici.",
+   "chiffre": "30",
+   "chiffreTexte": "coloris de tissus techniques dans le nuancier de l'atelier"
+  },
+  "patron": {
+   "titre1": "Du patron",
+   "titre2": "à la toque",
+   "texte": "Chaque modèle part d'un patron : pièces n° 1, n° 2 et parfois n° 3, coupées dans le coloris que vous choisissez, puis assemblées et finies à l'atelier.",
+   "e1": "Vous choisissez le modèle et les couleurs de chaque pièce",
+   "e2": "Les pièces sont coupées dans le jersey technique",
+   "e3": "Assemblage, pressions, impression du prénom",
+   "e4": "Expédition en 7 jours ouvrables",
+   "alt": "Table de coupe avec pièces de patron, tissus rouge et jaune, craie et épingles"
+  },
+  "tissus": {
+   "titre1": "Le",
+   "titre2": "nuancier",
+   "texte": "Des tissus techniques de nouvelle génération, élégants et confortables : polyester ou polyamide et élasthanne, qui respirent et se lavent à 30 °C. Selon Cheval Pratique, ils sont fabriqués à Bourgoin-Jallieu, en Isère.",
+   "note": "Le n° 39 désigne deux coloris sur le nuancier actuel (Brindille et Brun) : à confirmer par l'atelier.",
+   "alt": "Jerseys techniques pliés et rangés par couleur",
+   "echantillons": "Échantillons envoyés sur demande"
+  },
+  "couture": {
+   "titre1": "Style",
+   "titre2": "& couture",
+   "texte": "Le goût du costume et de la coupe, pour le théâtre, l'événementiel et les particuliers : l'atelier accompagne vos projets.",
+   "a1": "Le ciré en cache-cœur et le tutu, pour une danseuse quelque peu égarée (compagnie l'Athanor).",
+   "a2": "Une veste vintage, doublure soyeuse imprimée d'une magnifique photo d'artiste.",
+   "a3": "Une redingote près du corps pour Christophe Alévêque, spectacle « Debout ! ».",
+   "alt1": "Costume du spectacle « Zèles » de la compagnie l'Athanor",
+   "alt2": "Veste vintage customisée avec une photo d'artiste en doublure",
+   "alt3": "Affiche du spectacle « Debout ! » de Christophe Alévêque",
+   "action": "Parler de votre projet"
+  },
+  "presse": {
+   "titre1": "Ils en",
+   "titre2": "parlent",
+   "citation": "« Tout à vos couleurs »",
+   "source": "Cheval Pratique, rubrique « L'avis »",
+   "texte": "Le magazine a testé la casaque « Arlequin » et les toques : une coupe qui laisse à l'aise à l'obstacle, une matière agréable et respirante, une toque qui s'adapte sans modifier la forme de la protection.",
+   "alt": "Article de Cheval Pratique consacré à Olana Créations",
+   "ouvrir": "Agrandir l'article",
+   "fermer": "Fermer"
+  },
+  "fin": {
+   "titre1": "Passez",
+   "titre2": "à l'atelier",
+   "texte": "Toucher les tissus, essayer une toque, parler d'un costume : du mercredi au samedi, ou sur rendez-vous.",
+   "action": "Horaires et accès",
+   "action2": "Appeler l'atelier"
+  },
+  "cachet": "COUSU À PARIS · RUE RICHARD LENOIR · 11E ·"
+ },
+ "contact": {
+  "surtitre": "Contact · Paris 11e",
+  "titre1": "Venez",
+  "titre2": "nous voir",
+  "action": "Écrire à l'atelier",
+  "info": "Mercredi au vendredi 14 h – 19 h 30 · samedi 11 h – 19 h",
+  "coords": {
+   "adresse": "Adresse",
+   "tel": "Téléphone",
+   "email": "E-mail",
+   "facebook": "Facebook",
+   "itineraire": "Itinéraire",
+   "rdv": "Lundi, mardi et dimanche : sur rendez-vous."
+  },
+  "horaires": {
+   "titre": "Horaires de l'atelier",
+   "indicatif": "Horaires indicatifs : appelez avant de passer un jour férié ou pendant les vacances.",
+   "rdv": "Sur rendez-vous"
+  },
+  "plan": {
+   "titre": "Accès",
+   "alt": "Plan simplifié : l'atelier au 29 rue Richard Lenoir, Paris 11e",
+   "texte": "29 rue Richard Lenoir, 75011 Paris.",
+   "lien": "Ouvrir dans OpenStreetMap",
+   "rue": "Rue Richard Lenoir",
+   "simplifie": "Plan simplifié, sans échelle"
+  },
+  "form": {
+   "titre1": "Écrire",
+   "titre2": "à l'atelier",
+   "texte": "Une commande, un devis, un costume, une question : l'atelier vous répond.",
+   "sujet": "Sujet",
+   "sujets": {
+    "commande": "Une commande",
+    "projet": "Un projet sur mesure",
+    "devis": "Un devis club ou école",
+    "echantillons": "Des échantillons de tissu",
+    "autre": "Autre chose"
+   },
+   "nom": "Nom et prénom",
+   "email": "E-mail",
+   "tel": "Téléphone (facultatif)",
+   "message": "Votre message",
+   "envoyer": "Envoyer",
+   "rgpd": "Vos coordonnées servent seulement à vous répondre ; avec votre accord, à la lettre d'information.",
+   "politique": "Politique de confidentialité",
+   "simule": "Maquette : rien n'a été envoyé. Sur le site en ligne, l'atelier recevra votre message.",
+   "alt": "Mur de cônes de fil de toutes les couleurs"
+  },
+  "faq": {
+   "titre1": "Questions",
+   "titre2": "fréquentes"
+  },
+  "fin": {
+   "titre1": "Une toque",
+   "titre2": "à imaginer ?",
+   "action": "Ouvrir le configurateur",
+   "action2": "Voir la boutique"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+[
+ {
+  "source": "recu/grok/g-ville-soir.jpg",
+  "nom": "ville-soir",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "Boutique",
+  "emplacement": "bandeau Cyclistes",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "pieges": [
+   "visages",
+   "véhicules"
+  ],
+  "consigne_scene": "A quiet city cycle lane at blue hour after rain, one cyclist far away seen from behind riding a plain unmarked bicycle, a thin reflective strip on the back of the jacket catching the light, wet asphalt mirroring warm street lamps, bare trees along the lane"
+ }
+]

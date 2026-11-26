@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et horaires : Olana Créations, Paris 11e</title>
+<meta name="description" content="29 rue Richard Lenoir, 75011 Paris. Du mercredi au samedi, et sur rendez-vous. Paiement, livraison, retours : toutes les réponses.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://olana-creations-maquette.vercel.app/contact">
+<style>:root{--fond:#FAF7F0;--texte:#0F3B2E;--voile-fond:#0F3B2E;--ouverture-fond:#0F3B2E;--menu-fond:#0F3B2E}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Olana Créations">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et horaires : Olana Créations, Paris 11e">
+<meta property="og:description" content="29 rue Richard Lenoir, 75011 Paris. Du mercredi au samedi, et sur rendez-vous. Paiement, livraison, retours : toutes les réponses.">
+<meta property="og:url" content="https://olana-creations-maquette.vercel.app/contact">
+<meta property="og:image" content="https://olana-creations-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contact et horaires d&#39;Olana Créations">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.svg" alt="" width="72" height="58"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toque" viewBox="0 0 240 230" data-ouverture-objet>
+  <path class="intro-quartier" style="--i:0" d="M20.0 150.0L20.2 141.5L20.9 133.0L21.9 124.6L23.4 116.4L25.3 108.2L27.6 100.3L30.3 92.5L33.4 85.0L36.9 77.8L40.7 70.9L44.8 64.3L49.3 58.1L54.1 52.3L59.1 46.9L64.4 41.9L70.0 37.4L75.8 33.4L81.7 29.9L87.9 26.9L94.1 24.4L100.5 22.5L106.9 21.1L113.5 20.3L120.0 20.0L120.0 20.0L116.7 20.3L113.5 21.1L110.2 22.5L107.1 24.4L103.9 26.9L100.9 29.9L97.9 33.4L95.0 37.4L92.2 41.9L89.6 46.9L87.0 52.3L84.6 58.1L82.4 64.3L80.3 70.9L78.4 77.8L76.7 85.0L75.2 92.5L73.8 100.3L72.7 108.2L71.7 116.4L71.0 124.6L70.4 133.0L70.1 141.5L70.0 150.0Z" fill="#C8262B"/><path class="intro-quartier" style="--i:1" d="M70.0 150.0L70.1 141.5L70.4 133.0L71.0 124.6L71.7 116.4L72.7 108.2L73.8 100.3L75.2 92.5L76.7 85.0L78.4 77.8L80.3 70.9L82.4 64.3L84.6 58.1L87.0 52.3L89.6 46.9L92.2 41.9L95.0 37.4L97.9 33.4L100.9 29.9L103.9 26.9L107.1 24.4L110.2 22.5L113.5 21.1L116.7 20.3L120.0 20.0L120.0 20.0L123.3 20.3L126.5 21.1L129.8 22.5L132.9 24.4L136.1 26.9L139.1 29.9L142.1 33.4L145.0 37.4L147.8 41.9L150.4 46.9L153.0 52.3L155.4 58.1L157.6 64.3L159.7 70.9L161.6 77.8L163.3 85.0L164.8 92.5L166.2 100.3L167.3 108.2L168.3 116.4L169.0 124.6L169.6 133.0L169.9 141.5L170.0 150.0Z" fill="#F6C445"/><path class="intro-quartier" style="--i:2" d="M170.0 150.0L169.9 141.5L169.6 133.0L169.0 124.6L168.3 116.4L167.3 108.2L166.2 100.3L164.8 92.5L163.3 85.0L161.6 77.8L159.7 70.9L157.6 64.3L155.4 58.1L153.0 52.3L150.4 46.9L147.8 41.9L145.0 37.4L142.1 33.4L139.1 29.9L136.1 26.9L132.9 24.4L129.8 22.5L126.5 21.1L123.3 20.3L120.0 20.0L120.0 20.0L126.5 20.3L133.1 21.1L139.5 22.5L145.9 24.4L152.1 26.9L158.3 29.9L164.2 33.4L170.0 37.4L175.6 41.9L180.9 46.9L185.9 52.3L190.7 58.1L195.2 64.3L199.3 70.9L203.1 77.8L206.6 85.0L209.7 92.5L212.4 100.3L214.7 108.2L216.6 116.4L218.1 124.6L219.1 133.0L219.8 141.5L220.0 150.0Z" fill="#C8262B"/>
+  <path class="intro-couture" d="M70.0 150.0L70.1 141.5L70.4 133.0L71.0 124.6L71.7 116.4L72.7 108.2L73.8 100.3L75.2 92.5L76.7 85.0L78.4 77.8L80.3 70.9L82.4 64.3L84.6 58.1L87.0 52.3L89.6 46.9L92.2 41.9L95.0 37.4L97.9 33.4L100.9 29.9L103.9 26.9L107.1 24.4L110.2 22.5L113.5 21.1L116.7 20.3L120.0 20.0" pathLength="1"/><path class="intro-couture" d="M170.0 150.0L169.9 141.5L169.6 133.0L169.0 124.6L168.3 116.4L167.3 108.2L166.2 100.3L164.8 92.5L163.3 85.0L161.6 77.8L159.7 70.9L157.6 64.3L155.4 58.1L153.0 52.3L150.4 46.9L147.8 41.9L145.0 37.4L142.1 33.4L139.1 29.9L136.1 26.9L132.9 24.4L129.8 22.5L126.5 21.1L123.3 20.3L120.0 20.0" pathLength="1"/>
+  <path class="intro-visiere" d="M22 150 Q120 176 218 150 Q214 166 196 172 Q120 196 44 172 Q26 166 22 150Z" fill="#FAF7F0"/>
+  <circle class="intro-bouton" cx="120" cy="20" r="8" fill="#FAF7F0"/>
+  <path class="intro-etoile" style="--i:0" transform="translate(120 98) scale(1.5)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/><path class="intro-etoile" style="--i:1" transform="translate(78 70) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/><path class="intro-etoile" style="--i:2" transform="translate(164 72) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/>
+</svg>
+  <img class="ouverture-logo" src="/assets/images/logo-olana-clair.png" alt="" width="375" height="96">
+  <p class="ouverture-ligne">Boutique du Prêt-à-Imaginer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Olana Créations, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-olana.png" alt="Olana Créations, accueil" width="375" height="96">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-icone" href="/boutique#catalogue" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+      <a class="entete-icone entete-panier" href="/contact?sujet=commande#formulaire" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></a>
+      <a class="bouton entete-action" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:2"><a href="/clubs-et-ecoles" class="menu-lien" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li style="--i:3"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33143702149">Appeler 01 43 70 21 49</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="k-ouverture" id="debut">
+  <div class="conteneur k-grille">
+    <div class="k-texte">
+      <p class="surtitre" data-anime="gsap" data-ouv>Contact · Paris 11e</p>
+      <h1 class="c-titre" data-anime="gsap" data-ouv>Venez <em>nous voir</em></h1>
+      <p class="k-info" data-info-cle data-anime="gsap" data-ouv>Mercredi au vendredi 14 h – 19 h 30 · samedi 11 h – 19 h</p>
+      <p class="b-actions" data-anime="gsap" data-ouv><a class="bouton" href="#formulaire" data-action-principale>Écrire à l&#39;atelier</a> <a class="bouton bouton--contour" href="tel:+33143702149">01 43 70 21 49</a></p>
+    </div>
+    <section class="horaires" data-module="horaires-ouvert-maintenant" aria-labelledby="horaires-titre" data-effet="cadran">
+      <div class="horaires__grille">
+        <div class="horaires__cadran" aria-hidden="true" data-iris-centre="disque" data-visuel></div>
+        <div class="horaires__texte">
+          <h2 id="horaires-titre" class="k-horaires-titre">Horaires de l&#39;atelier</h2>
+          <p class="horaires__statut" data-horaires-statut><span class="horaires__pastille" aria-hidden="true"></span><span>Mercredi au vendredi 14 h – 19 h 30 · samedi 11 h – 19 h</span></p>
+          <noscript><style>.horaires__cadran{display:none!important}.horaires__grille{grid-template-columns:minmax(0,1fr)!important}</style></noscript>
+          <script type="application/json" data-horaires>{"fuseau":"Europe/Paris","seuil_ferme_bientot":30,"regle_feries":"ouvert","feries":[],"adresses":[{"id":"atelier","nom":"L'atelier","adresse":"29 rue Richard Lenoir, 75011 Paris","telephone":"01 43 70 21 49","semaine":{"lundi":[],"mardi":[],"mercredi":["14:00-19:30"],"jeudi":["14:00-19:30"],"vendredi":["14:00-19:30"],"samedi":["11:00-19:00"],"dimanche":[]},"libelle_ferme":"Sur rendez-vous"}]}</script>
+          <div class="horaires__texte-adresse" data-horaires-texte><div class="horaires__bloc" id="horaires-atelier">
+            <dl class="horaires__semaine" aria-label="Horaires de l&#39;atelier"><div class="horaires__jour"><dt>Lundi</dt><dd><span class="horaires__ferme">Sur rendez-vous</span></dd></div><div class="horaires__jour"><dt>Mardi</dt><dd><span class="horaires__ferme">Sur rendez-vous</span></dd></div><div class="horaires__jour"><dt>Mercredi</dt><dd>14 h – 19 h 30</dd></div><div class="horaires__jour"><dt>Jeudi</dt><dd>14 h – 19 h 30</dd></div><div class="horaires__jour"><dt>Vendredi</dt><dd>14 h – 19 h 30</dd></div><div class="horaires__jour"><dt>Samedi</dt><dd>11 h – 19 h</dd></div><div class="horaires__jour"><dt>Dimanche</dt><dd><span class="horaires__ferme">Sur rendez-vous</span></dd></div></dl>
+          </div></div>
+          <p class="note">Horaires indicatifs : appelez avant de passer un jour férié ou pendant les vacances.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="k-coords conteneur" id="coordonnees">
+  <ul class="k-cartes" data-anime="cascade">
+    <li><p class="k-label">Adresse</p><p class="k-valeur">29 rue Richard Lenoir, 75011 Paris</p><a class="lien-fleche" href="https://www.openstreetmap.org/search?query=29%20rue%20Richard%20Lenoir%2075011%20Paris" target="_blank" rel="noopener">Itinéraire</a></li>
+    <li><p class="k-label">Téléphone</p><p class="k-valeur"><a class="k-lien" href="tel:+33143702149">01 43 70 21 49</a></p><p>Lundi, mardi et dimanche : sur rendez-vous.</p></li>
+    <li><p class="k-label">E-mail</p><p class="k-valeur courriel">contact@olana-creations.com</p></li>
+    <li><p class="k-label">Facebook</p><p class="k-valeur"><a class="k-lien" href="https://www.facebook.com/75olana/" target="_blank" rel="noopener">facebook.com/75olana</a></p></li>
+  </ul>
+  <figure class="k-plan" data-effet="plan" data-visuel>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Plan simplifié : l&#39;atelier au 29 rue Richard Lenoir, Paris 11e">
+      <rect width="600" height="340" rx="22" fill="#0F3B2E"/>
+      <path class="k-rue" d="M-10 250 C 140 230 260 200 360 150 S 540 70 620 50" fill="none" stroke="#FAF7F0" stroke-width="22" stroke-linecap="round"/>
+      <path d="M-10 250 C 140 230 260 200 360 150 S 540 70 620 50" fill="none" stroke="#0F3B2E" stroke-width="2" stroke-dasharray="10 12" data-fx-trait/>
+      <text x="120" y="212" fill="#FAF7F0" font-size="17" font-weight="700" transform="rotate(-8 120 212)">Rue Richard Lenoir</text>
+      <g class="k-epingle" transform="translate(360 150)"><circle r="34" fill="#C8262B" opacity=".25"/><path d="M0 -54 C 22 -54 32 -38 32 -24 C 32 -4 0 18 0 18 C 0 18 -32 -4 -32 -24 C -32 -38 -22 -54 0 -54Z" fill="#C8262B"/><circle cy="-26" r="11" fill="#FAF7F0"/></g>
+      <text x="400" y="214" fill="#F6C445" font-size="20" font-weight="800">29</text>
+      <text x="24" y="40" fill="#F6C445" font-size="15" font-weight="700">PARIS 11E</text>
+      <text x="24" y="320" fill="#FAF7F0" font-size="13" opacity=".85">Plan simplifié, sans échelle</text>
+    </svg>
+    <figcaption>29 rue Richard Lenoir, 75011 Paris. <a href="https://www.openstreetmap.org/search?query=29%20rue%20Richard%20Lenoir%2075011%20Paris" target="_blank" rel="noopener">Ouvrir dans OpenStreetMap</a></figcaption>
+  </figure>
+</section>
+<section class="k-form" id="formulaire">
+  <div class="conteneur k-form-grille">
+    <div>
+      <h2 class="titre-section" data-anime="lignes">Écrire <em>à l&#39;atelier</em></h2>
+      <p>Une commande, un devis, un costume, une question : l&#39;atelier vous répond.</p>
+      <figure class="media k-form-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/bobines-1600.webp" srcset="/assets/images/grok/bobines-1024.webp 1024w, /assets/images/grok/bobines-1168.webp 1168w, /assets/images/grok/bobines-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 35vw" alt="Mur de cônes de fil de toutes les couleurs" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <form class="k-formulaire" data-formulaire novalidate>
+      <label class="champ"><span>Sujet</span><select name="sujet"><option value="commande">Une commande</option><option value="projet">Un projet sur mesure</option><option value="devis">Un devis club ou école</option><option value="echantillons">Des échantillons de tissu</option><option value="autre">Autre chose</option></select></label>
+      <label class="champ"><span>Nom et prénom</span><input type="text" name="nom" required autocomplete="name"></label>
+      <label class="champ"><span>E-mail</span><input type="email" name="email" required autocomplete="email"></label>
+      <label class="champ"><span>Téléphone (facultatif)</span><input type="tel" name="tel" autocomplete="tel"></label>
+      <label class="champ"><span>Votre message</span><textarea name="message" rows="5" required></textarea></label>
+      <p class="fpe__rgpd">Vos coordonnées servent seulement à vous répondre ; avec votre accord, à la lettre d&#39;information. Politique de confidentialité <span class="a-completer">(à compléter)</span>.</p>
+      <p><button type="submit" class="bouton">Envoyer</button></p>
+      <p class="k-message" data-message-envoi role="status" hidden>Maquette : rien n&#39;a été envoyé. Sur le site en ligne, l&#39;atelier recevra votre message.</p>
+    </form>
+  </div>
+</section>
+<section class="k-faq conteneur" id="faq">
+  <h2 class="titre-section" data-anime="lignes">Questions <em>fréquentes</em></h2>
+  <div class="k-faq-liste"><details class="faq-item" open><summary>Comment commander une ou plusieurs toques ?</summary><p>Pour une ou quelques pièces, passez par la boutique en ligne. Au-delà de 12 toques, demandez un devis par la page Contact ou Clubs et écoles.</p></details><details class="faq-item"><summary>Je commande pour un club ou une association ?</summary><p>Envoyez le nombre de pièces, les tailles et vos logos ou inscriptions : l&#39;atelier vous répond avec un devis. Les associations loi 1901 peuvent payer par chèque en deux fois sans frais au-delà de 200 €, avec un acompte de 30 % à la commande.</p></details><details class="faq-item"><summary>Quels moyens de paiement ?</summary><p>Paiement en ligne sécurisé par Stripe, ou par chèque bancaire français.</p></details><details class="faq-item"><summary>Où et en combien de temps livrez-vous ?</summary><p>En France métropolitaine et en Europe, par La Poste (Colissimo suivi ou lettre recommandée). Comptez 2 à 3 jours ouvrés d&#39;acheminement en France, environ 4 jours ailleurs en Europe, une fois la commande confectionnée. Les frais sont forfaitaires selon le poids et la destination, affichés avant le paiement.</p></details><details class="faq-item"><summary>Puis-je retourner un article ?</summary><p>Oui, sous 7 jours après réception, complet et dans son emballage d&#39;origine avec la facture, sauf les articles personnalisés ou faits sur mesure. Le remboursement se fait par chèque.</p></details><details class="faq-item"><summary>Quelle garantie ?</summary><p>Les articles sont garantis 15 jours après la livraison contre les défauts de fabrication, dans un usage normal, hors personnalisation (logo, prénom, taille sur mesure).</p></details><details class="faq-item"><summary>Puis-je voir les couleurs avant de commander ?</summary><p>Oui : des échantillons de tissu vous sont envoyés sur demande. Les photos et les couleurs à l&#39;écran sont indicatives.</p></details></div>
+</section>
+<section class="fin-appel fin-appel--vert" id="fin">
+  <div class="conteneur fin-simple">
+    <img class="fin-objet" src="/assets/images/produits/groupe-dossards.webp" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
+    <h2 class="titre-section" data-anime="lignes">Une toque <em>à imaginer ?</em></h2>
+    <p class="fin-actions"><a href="/#imaginer" class="bouton bouton--jaune" data-libelle="Accueil">Ouvrir le configurateur</a> <a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique">Voir la boutique</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-olana-clair.png" alt="Olana Créations" width="375" height="96" loading="lazy">
+      <p>Boutique du Prêt-à-Imaginer</p>
+    </div>
+    <div>
+      <p class="pied-titre">L&#39;atelier</p>
+      <p>29 rue Richard Lenoir, 75011 Paris<br><a href="tel:+33143702149">01 43 70 21 49</a><br><span class="courriel">contact@olana-creations.com</span></p>
+      <p class="pied-horaires">Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h, autres moments sur rendez-vous.</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Aide</p>
+      <ul>
+        <li><a href="/contact#faq" data-libelle="Contact">Paiement sécurisé Stripe ou chèque</a></li>
+        <li><a href="/contact#faq" data-libelle="Contact">Livraison en France métropolitaine et en Europe</a></li>
+        <li><a href="https://www.facebook.com/75olana/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales <span class="a-completer">(à compléter)</span> · Politique de confidentialité <span class="a-completer">(à compléter)</span></p><p>Maquette réalisée pour Olana Créations : commandes, paiements et formulaires sont simulés.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33143702149">Appeler</a>
+  <a class="bouton" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
+</div>
+<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":6.5,"tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
+</body>
+</html>

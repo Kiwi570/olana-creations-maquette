@@ -1,0 +1,20 @@
+{
+ "id": "20261126-105203-standard-cible-partiel",
+ "date": "2026-11-26T11:06:33.705Z",
+ "niveau": "standard",
+ "pages": "/,/404,/atelier,/boutique,/clubs-et-ecoles,/contact",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films",
+  "parcours",
+  "fluidite",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 3,
+ "aRegarder": 14,
+ "nonLances": 1,
+ "manquants": 1,
+ "statut": "échecs"
+}

@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-26T10:21:27.659Z",
+  "plan": "/home/claude/projet/olana-creations-maquette/plan-images.json",
+  "attendus": 7,
+  "recus": 7,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "g-cross-aube.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Wide landscape of an open cross-country course at sunrise: a rustic log fence in the foreground third, far away a horse and rider in dark backlit silhouette taking a jump, small in the frame, the rider's helmet a plain featureless dark shape, long mist lying over the meadow, a large empty sky above. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, joyful and airy mood, palette of fresh meadow green, chalk white mist and a touch of warm gold, low golden sunrise light behind the subject, tactile dewy grass and rough timber, set in an open cross-country course in rolling countryside on a misty spring morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-piste-groupe.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, cheerful and crisp mood, palette of snow white, deep sky blue and small bright dots of colour, clear high-altitude sunlight with crisp shadows, tactile fresh corduroy snow, set in a wide sunny alpine ski slope on a bright winter morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-piste-groupe-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, cheerful and crisp mood, palette of snow white, deep sky blue and small bright dots of colour, clear high-altitude sunlight with crisp shadows, tactile fresh corduroy snow, set in a wide sunny alpine ski slope on a bright winter morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-ville-soir.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A quiet city cycle lane at blue hour after rain, one cyclist far away seen from behind riding a plain unmarked bicycle, a thin reflective strip on the back of the jacket catching the light, wet asphalt mirroring warm street lamps, bare trees along the lane. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, playful and calm mood, palette of deep blue, wet charcoal and warm amber reflections, street lamps and their reflections on wet asphalt, tactile wet asphalt and painted lane markings, set in a quiet tree-lined city cycle lane on a rainy autumn evening at blue hour, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-table-coupe.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Top-down view of a pale wooden cutting table: curved paper pattern pieces marked with dotted lines and small notches, two freshly cut panels of glossy red and yellow stretch fabric, a flat piece of tailor's chalk, a few steel pins and a pair of fabric scissors, nothing sewn or assembled, the right third of the table left empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, lively, precise and warm mood, palette of chalk white, deep paddock green, casaque red and vivid accents of the full colour range, soft north window light from the left, tactile technical stretch jersey, tailor's chalk, paper pattern pieces and steel pins, set in a small bright sewing workshop in an old city courtyard building on a clear winter afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/cross-aube",
+      "attendu": "g-cross-aube.jpg",
+      "fichier": "g-cross-aube.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide landscape of an open cross-country course at sunrise: a rustic log fence in the foreground third, far away a horse and rider in dark backlit silhouette taking a jump, small in the frame, the rider's helmet a plain featureless dark shape, long mist lying over the meadow, a large empty sky above. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, joyful and airy mood, palette of fresh meadow green, chalk white mist and a touch of warm gold, low golden sunrise light behind the subject, tactile dewy grass and rough timber, set in an open cross-country course in rolling countryside on a misty spring morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/piste-groupe",
+      "attendu": "g-piste-groupe.jpg",
+      "fichier": "g-piste-groupe.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, cheerful and crisp mood, palette of snow white, deep sky blue and small bright dots of colour, clear high-altitude sunlight with crisp shadows, tactile fresh corduroy snow, set in a wide sunny alpine ski slope on a bright winter morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/piste-groupe",
+      "mobile": true,
+      "attendu": "g-piste-groupe-mobile.jpg",
+      "fichier": "g-piste-groupe-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, cheerful and crisp mood, palette of snow white, deep sky blue and small bright dots of colour, clear high-altitude sunlight with crisp shadows, tactile fresh corduroy snow, set in a wide sunny alpine ski slope on a bright winter morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ville-soir",
+      "attendu": "g-ville-soir.jpg",
+      "fichier": "g-ville-soir.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A quiet city cycle lane at blue hour after rain, one cyclist far away seen from behind riding a plain unmarked bicycle, a thin reflective strip on the back of the jacket catching the light, wet asphalt mirroring warm street lamps, bare trees along the lane. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, playful and calm mood, palette of deep blue, wet charcoal and warm amber reflections, street lamps and their reflections on wet asphalt, tactile wet asphalt and painted lane markings, set in a quiet tree-lined city cycle lane on a rainy autumn evening at blue hour, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/tissus",
+      "attendu": "g-tissus.jpg",
+      "fichier": "g-tissus.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/table-coupe",
+      "attendu": "g-table-coupe.jpg",
+      "fichier": "g-table-coupe.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Top-down view of a pale wooden cutting table: curved paper pattern pieces marked with dotted lines and small notches, two freshly cut panels of glossy red and yellow stretch fabric, a flat piece of tailor's chalk, a few steel pins and a pair of fabric scissors, nothing sewn or assembled, the right third of the table left empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, lively, precise and warm mood, palette of chalk white, deep paddock green, casaque red and vivid accents of the full colour range, soft north window light from the left, tactile technical stretch jersey, tailor's chalk, paper pattern pieces and steel pins, set in a small bright sewing workshop in an old city courtyard building on a clear winter afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/bobines",
+      "attendu": "g-bobines.jpg",
+      "fichier": "g-bobines.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

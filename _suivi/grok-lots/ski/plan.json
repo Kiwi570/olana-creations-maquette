@@ -1,0 +1,19 @@
+[
+ {
+  "source": "recu/grok/g-piste-groupe.jpg",
+  "source_mobile": "recu/grok/g-piste-groupe-mobile.jpg",
+  "nom": "piste-groupe",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Clubs et écoles (et bandeau Skieurs de la Boutique)",
+  "emplacement": "ouverture",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "pieges": [
+   "visages"
+  ],
+  "consigne_scene": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky"
+ }
+]

@@ -1,0 +1,111 @@
+{
+  "projet": "olana-creations-maquette",
+  "client": "Olana Créations",
+  "siteActuel": "https://www.olana-creations.com",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "boutique",
+        "clubs-et-ecoles",
+        "atelier",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "analyse, favorites, bibliothèque, directions et questions",
+          "budget": 20,
+          "debut": "2026-11-26T10:36:56+01:00",
+          "fin": "2026-11-26T10:47:00+01:00"
+        },
+        {
+          "etape": "plans et document Grok",
+          "budget": 10,
+          "debut": "2026-11-26T10:47:00+01:00",
+          "fin": "2026-11-26T10:57:00+01:00"
+        },
+        {
+          "etape": "construction : accueil",
+          "budget": 40,
+          "debut": "2026-11-26T10:57:00+01:00",
+          "fin": "2026-11-26T11:05:00+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films",
+          "budget": 5,
+          "debut": "2026-11-26T11:05:00+01:00",
+          "fin": "2026-11-26T11:12:00+01:00"
+        },
+        {
+          "etape": "construction : pages d'onglet, contact et page de catégorie",
+          "budget": 40,
+          "debut": "2026-11-26T11:08:00+01:00",
+          "fin": "2026-11-26T11:22:00+01:00"
+        },
+        {
+          "etape": "audit standard, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-11-26T11:22:00+01:00",
+          "fin": ""
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "",
+          "fin": ""
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "réponses aux questions",
+          "debut": "2026-11-26T10:46:30+01:00",
+          "fin": "2026-11-26T10:47:00+01:00"
+        },
+        {
+          "pour": "images Grok (construction poursuivie pendant ce temps)",
+          "debut": "2026-11-26T10:57:00+01:00",
+          "fin": "2026-11-26T11:21:00+01:00"
+        },
+        {
+          "pour": "réponse sur l aperçu de l accueil",
+          "debut": "2026-11-26T11:17:00+01:00",
+          "fin": "2026-11-26T11:18:00+01:00"
+        }
+      ],
+      "allersRetours": 3,
+      "modules": [
+        "panier-en-tiroir",
+        "envol-vers-le-panier",
+        "horaires-ouvert-maintenant",
+        "formulaire-par-etapes",
+        "titre-cousu"
+      ],
+      "audit": {
+        "niveau": "standard",
+        "echecsPremierPassage": 71,
+        "relances": 3,
+        "corrections": [
+          "lien vide de l en-tête",
+          "zones tactiles des cartes produits",
+          "éventail et file joués une fois au lieu d un scrub (textes coupés au retour en haut)",
+          "titre d ouverture découpé par clip-path (italique coupé)",
+          "consigne de couleur sur fond plein",
+          "image vide de l annonce du panier",
+          "images de partage",
+          "erreur JavaScript des pages intérieures (panier, cadran, effets)",
+          "rendu WebGL suspendu pendant le défilement (fluidité 14 % → sous 10 %)",
+          "images Grok portrait agrandies à 1320 px",
+          "libellés de patrons à 12 px",
+          "cadran : étiquette de plage masquée",
+          "visuels des appels finaux intérieurs"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "client": "Olana Créations",
+  "activite": "sport",
+  "direction": "Prêt-à-Imaginer",
+  "date": "2026-11-26T09:55:20.873Z",
+  "images": [
+    {
+      "nom": "piste-groupe",
+      "fichier": "g-piste-groupe.jpg",
+      "page": "Clubs et écoles (et bandeau Skieurs de la Boutique)",
+      "emplacement": "ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, cheerful and crisp mood, palette of snow white, deep sky blue and small bright dots of colour, clear high-altitude sunlight with crisp shadows, tactile fresh corduroy snow, set in a wide sunny alpine ski slope on a bright winter morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "piste-groupe",
+      "fichier": "g-piste-groupe-mobile.jpg",
+      "page": "Clubs et écoles (et bandeau Skieurs de la Boutique)",
+      "emplacement": "ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Wide view of a broad snowy ski slope under a deep blue sky: lower on the slope, in the right half of the frame, a line of eight small skiers follows an instructor in single file, tiny silhouettes seen from behind, plain dark helmets and plain jackets of different bright colours, long crisp shadows on the snow, the left half of the frame is calm bright snow and sky. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, cheerful and crisp mood, palette of snow white, deep sky blue and small bright dots of colour, clear high-altitude sunlight with crisp shadows, tactile fresh corduroy snow, set in a wide sunny alpine ski slope on a bright winter morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

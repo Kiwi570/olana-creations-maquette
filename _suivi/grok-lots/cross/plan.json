@@ -1,0 +1,18 @@
+[
+ {
+  "source": "recu/grok/g-cross-aube.jpg",
+  "nom": "cross-aube",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": true,
+  "zone_texte": "haut",
+  "page": "Accueil (et bandeau Cavaliers de la Boutique)",
+  "emplacement": "image qui s'ouvre en plein écran « Monter en couleurs »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "pieges": [
+   "visages"
+  ],
+  "consigne_scene": "Wide landscape of an open cross-country course at sunrise: a rustic log fence in the foreground third, far away a horse and rider in dark backlit silhouette taking a jump, small in the frame, the rider's helmet a plain featureless dark shape, long mist lying over the meadow, a large empty sky above"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "q": "Comment commander une ou plusieurs toques ?",
+  "r": "Pour une ou quelques pièces, passez par la boutique en ligne. Au-delà de 12 toques, demandez un devis par la page Contact ou Clubs et écoles."
+ },
+ {
+  "q": "Je commande pour un club ou une association ?",
+  "r": "Envoyez le nombre de pièces, les tailles et vos logos ou inscriptions : l'atelier vous répond avec un devis. Les associations loi 1901 peuvent payer par chèque en deux fois sans frais au-delà de 200 €, avec un acompte de 30 % à la commande."
+ },
+ {
+  "q": "Quels moyens de paiement ?",
+  "r": "Paiement en ligne sécurisé par Stripe, ou par chèque bancaire français."
+ },
+ {
+  "q": "Où et en combien de temps livrez-vous ?",
+  "r": "En France métropolitaine et en Europe, par La Poste (Colissimo suivi ou lettre recommandée). Comptez 2 à 3 jours ouvrés d'acheminement en France, environ 4 jours ailleurs en Europe, une fois la commande confectionnée. Les frais sont forfaitaires selon le poids et la destination, affichés avant le paiement."
+ },
+ {
+  "q": "Puis-je retourner un article ?",
+  "r": "Oui, sous 7 jours après réception, complet et dans son emballage d'origine avec la facture, sauf les articles personnalisés ou faits sur mesure. Le remboursement se fait par chèque."
+ },
+ {
+  "q": "Quelle garantie ?",
+  "r": "Les articles sont garantis 15 jours après la livraison contre les défauts de fabrication, dans un usage normal, hors personnalisation (logo, prénom, taille sur mesure)."
+ },
+ {
+  "q": "Puis-je voir les couleurs avant de commander ?",
+  "r": "Oui : des échantillons de tissu vous sont envoyés sur demande. Les photos et les couleurs à l'écran sont indicatives."
+ }
+]

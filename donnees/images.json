@@ -1,0 +1,1307 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Olana Créations",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "e686cf7a0beee5a9",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 4138,
+      "logo-480.webp": 10610
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Olana Créations\", sizes: '240px' })"
+  },
+  "atelier-machine": {
+    "nom": "atelier-machine",
+    "source": "recu/atelier-machine.jpg",
+    "role": "ouverture",
+    "alt": "Pied-de-biche d'une machine à coudre piquant une couture, à l'atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "22246b512f6efd37",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "58% 45%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 90.6,
+      "h": 88.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1972,
+      "height": 1001,
+      "source": [
+        1972,
+        1001
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "atelier-machine-640.webp",
+      "atelier-machine-1280.webp",
+      "atelier-machine-1920.webp",
+      "atelier-machine-mobile-640.webp"
+    ],
+    "poids": {
+      "atelier-machine-640.webp": 21814,
+      "atelier-machine-1280.webp": 59942,
+      "atelier-machine-1920.webp": 105984,
+      "atelier-machine-mobile-640.webp": 34956
+    },
+    "media": "c.media({ nom: 'atelier-machine', alt: \"Pied-de-biche d'une machine à coudre piquant une couture, à l'atelier\", cadrage: '58% 45%', cadrageMobile: '50% 45%', sizes: '100vw', priorite: true })"
+  },
+  "presse-cheval-pratique": {
+    "nom": "presse-cheval-pratique",
+    "source": "recu/olana-creations-2.jpg",
+    "role": "vignette",
+    "alt": "Article de Cheval Pratique « Tout à vos couleurs » consacré à Olana Créations",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "ef81a8d253c949c3",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "42% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 8.3,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 771,
+      "height": 578,
+      "source": [
+        789,
+        578
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "789 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "presse-cheval-pratique-640.webp",
+      "presse-cheval-pratique-800.webp"
+    ],
+    "poids": {
+      "presse-cheval-pratique-640.webp": 73336,
+      "presse-cheval-pratique-800.webp": 99594
+    },
+    "media": "c.media({ nom: 'presse-cheval-pratique', alt: \"Article de Cheval Pratique « Tout à vos couleurs » consacré à Olana Créations\", cadrage: '42% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "vie-cavalier-top-star": {
+    "nom": "vie-cavalier-top-star",
+    "source": "recu/toque-top-star.jpg",
+    "role": "vignette",
+    "alt": "Cavalier en toque Top Star au galop",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "54cfa205514ba29e",
+    "ratio": "1:1",
+    "largeurs": [
+      600
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 10.3,
+      "l": 100,
+      "h": 86.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 39,
+      "top": 0,
+      "width": 400,
+      "height": 400,
+      "source": [
+        450,
+        400
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "450 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 400 px après recadrage)"
+    ],
+    "fichiers": [
+      "vie-cavalier-top-star-600.webp"
+    ],
+    "poids": {
+      "vie-cavalier-top-star-600.webp": 34562
+    },
+    "media": "c.media({ nom: 'vie-cavalier-top-star', alt: \"Cavalier en toque Top Star au galop\", cadrage: '50% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "vie-cavaliere-top-star": {
+    "nom": "vie-cavaliere-top-star",
+    "source": "recu/toque-top-star-2.jpg",
+    "role": "vignette",
+    "alt": "Cavalière en toque Top Star sur un parcours",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "7597fd6c5afb3118",
+    "ratio": "1:1",
+    "largeurs": [
+      600
+    ],
+    "mobile": null,
+    "cadrage": "45% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 400,
+      "height": 400,
+      "source": [
+        426,
+        400
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "426 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 400 px après recadrage)"
+    ],
+    "fichiers": [
+      "vie-cavaliere-top-star-600.webp"
+    ],
+    "poids": {
+      "vie-cavaliere-top-star-600.webp": 45856
+    },
+    "media": "c.media({ nom: 'vie-cavaliere-top-star', alt: \"Cavalière en toque Top Star sur un parcours\", cadrage: '45% 36%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "vie-cavaliere-vague": {
+    "nom": "vie-cavaliere-vague",
+    "source": "recu/toque-vague.jpg",
+    "role": "vignette",
+    "alt": "Cavalière en toque Vague",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "6c87b982e249f82e",
+    "ratio": "1:1",
+    "largeurs": [
+      606
+    ],
+    "mobile": null,
+    "cadrage": "52% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 404,
+      "height": 404,
+      "source": [
+        404,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "404 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 404 px après recadrage)"
+    ],
+    "fichiers": [
+      "vie-cavaliere-vague-606.webp"
+    ],
+    "poids": {
+      "vie-cavaliere-vague-606.webp": 31664
+    },
+    "media": "c.media({ nom: 'vie-cavaliere-vague', alt: \"Cavalière en toque Vague\", cadrage: '52% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "vie-velo-pirania": {
+    "nom": "vie-velo-pirania",
+    "source": "recu/loic-velo-rouge.jpg",
+    "role": "vignette",
+    "alt": "Enfant coiffé du couvre-casque Pirania sur son vélo rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "7ca1eed956656a35",
+    "ratio": "1:1",
+    "largeurs": [
+      600
+    ],
+    "mobile": null,
+    "cadrage": "57% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 26,
+      "top": 0,
+      "width": 400,
+      "height": 400,
+      "source": [
+        426,
+        400
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "426 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 400 px après recadrage)"
+    ],
+    "fichiers": [
+      "vie-velo-pirania-600.webp"
+    ],
+    "poids": {
+      "vie-velo-pirania-600.webp": 39546
+    },
+    "media": "c.media({ nom: 'vie-velo-pirania', alt: \"Enfant coiffé du couvre-casque Pirania sur son vélo rouge\", cadrage: '57% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "vie-ski-groupe": {
+    "nom": "vie-ski-groupe",
+    "source": "recu/couvre-casques-ski.jpg",
+    "role": "vignette",
+    "alt": "Groupe de jeunes skieurs en couvre-casques rouges",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "f0d74833040979ad",
+    "ratio": "1:1",
+    "largeurs": [
+      606
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 404,
+      "height": 404,
+      "source": [
+        404,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "404 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 404 px après recadrage)"
+    ],
+    "fichiers": [
+      "vie-ski-groupe-606.webp"
+    ],
+    "poids": {
+      "vie-ski-groupe-606.webp": 67532
+    },
+    "media": "c.media({ nom: 'vie-ski-groupe', alt: \"Groupe de jeunes skieurs en couvre-casques rouges\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "vie-ski-piste": {
+    "nom": "vie-ski-piste",
+    "source": "recu/couvre-casque-ski-piste.jpg",
+    "role": "vignette",
+    "alt": "Jeune skieur en couvre-casque Piste",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "c40d473361c679aa",
+    "ratio": "1:1",
+    "largeurs": [
+      600
+    ],
+    "mobile": null,
+    "cadrage": "48% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 400,
+      "height": 400,
+      "source": [
+        426,
+        400
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "426 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 400 px après recadrage)"
+    ],
+    "fichiers": [
+      "vie-ski-piste-600.webp"
+    ],
+    "poids": {
+      "vie-ski-piste-600.webp": 32960
+    },
+    "media": "c.media({ nom: 'vie-ski-piste', alt: \"Jeune skieur en couvre-casque Piste\", cadrage: '48% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "couture-athanor": {
+    "nom": "couture-athanor",
+    "source": "recu/athanor.jpg",
+    "role": "vignette",
+    "alt": "Costume pour le spectacle « Zèles » de la compagnie l'Athanor",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "4ccac31ba2ee56fc",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 62,
+      "top": 0,
+      "width": 577,
+      "height": 433,
+      "source": [
+        687,
+        433
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "687 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,39 fois (source de 577 px après recadrage)"
+    ],
+    "fichiers": [
+      "couture-athanor-640.webp",
+      "couture-athanor-800.webp"
+    ],
+    "poids": {
+      "couture-athanor-640.webp": 37494,
+      "couture-athanor-800.webp": 48058
+    },
+    "media": "c.media({ nom: 'couture-athanor', alt: \"Costume pour le spectacle « Zèles » de la compagnie l'Athanor\", cadrage: '50% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "couture-veste-vintage": {
+    "nom": "couture-veste-vintage",
+    "source": "recu/veste-vintage.jpg",
+    "role": "vignette",
+    "alt": "Veste vintage customisée, doublure imprimée d'une photo d'artiste",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "f127289d63ace906",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 4.8,
+      "l": 100,
+      "h": 90.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 48,
+      "top": 0,
+      "width": 577,
+      "height": 433,
+      "source": [
+        687,
+        433
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "687 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,39 fois (source de 577 px après recadrage)"
+    ],
+    "fichiers": [
+      "couture-veste-vintage-640.webp",
+      "couture-veste-vintage-800.webp"
+    ],
+    "poids": {
+      "couture-veste-vintage-640.webp": 56664,
+      "couture-veste-vintage-800.webp": 74252
+    },
+    "media": "c.media({ nom: 'couture-veste-vintage', alt: \"Veste vintage customisée, doublure imprimée d'une photo d'artiste\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "couture-redingote": {
+    "nom": "couture-redingote",
+    "source": "recu/christophe-aleveque.jpg",
+    "role": "vignette",
+    "alt": "Affiche du spectacle « Debout ! » de Christophe Alévêque, en redingote créée à l'atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "502ef3fde46237b3",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "38% 44%",
+    "sujet": {
+      "x": 14.4,
+      "y": 0,
+      "l": 85.6,
+      "h": 95.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 577,
+      "height": 433,
+      "source": [
+        687,
+        433
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "687 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,39 fois (source de 577 px après recadrage)"
+    ],
+    "fichiers": [
+      "couture-redingote-640.webp",
+      "couture-redingote-800.webp"
+    ],
+    "poids": {
+      "couture-redingote-640.webp": 26182,
+      "couture-redingote-800.webp": 33472
+    },
+    "media": "c.media({ nom: 'couture-redingote', alt: \"Affiche du spectacle « Debout ! » de Christophe Alévêque, en redingote créée à l'atelier\", cadrage: '38% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/cross-aube": {
+    "nom": "grok/cross-aube",
+    "source": "recu/grok/g-cross-aube.jpg",
+    "role": "section-fond",
+    "alt": "Parcours de cross au lever du jour, un cavalier en silhouette au loin franchit un obstacle",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "df4d14eeea7e943b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "46% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cross-aube-640.webp",
+      "grok/cross-aube-1280.webp",
+      "grok/cross-aube-1920.webp",
+      "grok/cross-aube-2560.webp",
+      "grok/cross-aube-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/cross-aube-640.webp": 20324,
+      "grok/cross-aube-1280.webp": 66076,
+      "grok/cross-aube-1920.webp": 110752,
+      "grok/cross-aube-2560.webp": 156866,
+      "grok/cross-aube-mobile-640.webp": 36336
+    },
+    "media": "c.media({ nom: 'grok/cross-aube', alt: \"Parcours de cross au lever du jour, un cavalier en silhouette au loin franchit un obstacle\", cadrage: '46% 60%', cadrageMobile: '50% 60%', sizes: '100vw' })"
+  },
+  "grok/piste-groupe": {
+    "nom": "grok/piste-groupe",
+    "source": "recu/grok/g-piste-groupe.jpg",
+    "role": "ouverture",
+    "alt": "Piste enneigée, un groupe de skieurs suit son moniteur en file",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2e63d039122d5f34",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 54%"
+    },
+    "cadrage": "51% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/piste-groupe-640.webp",
+      "grok/piste-groupe-1280.webp",
+      "grok/piste-groupe-1920.webp",
+      "grok/piste-groupe-mobile-640.webp",
+      "grok/piste-groupe-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/piste-groupe-640.webp": 17190,
+      "grok/piste-groupe-1280.webp": 54352,
+      "grok/piste-groupe-1920.webp": 94460,
+      "grok/piste-groupe-mobile-640.webp": 45088,
+      "grok/piste-groupe-mobile-1080.webp": 92796
+    },
+    "media": "c.media({ nom: 'grok/piste-groupe', alt: \"Piste enneigée, un groupe de skieurs suit son moniteur en file\", cadrage: '51% 56%', cadrageMobile: '49% 54%', sizes: '100vw', priorite: true })"
+  },
+  "grok/ville-soir": {
+    "nom": "grok/ville-soir",
+    "source": "recu/grok/g-ville-soir.jpg",
+    "role": "section-fond",
+    "alt": "Piste cyclable au crépuscule après la pluie, un cycliste au loin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5afd125fa295e442",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 57%"
+    },
+    "cadrage": "68% 57%",
+    "sujet": {
+      "x": 46.9,
+      "y": 11.1,
+      "l": 40.6,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ville-soir-640.webp",
+      "grok/ville-soir-1280.webp",
+      "grok/ville-soir-1920.webp",
+      "grok/ville-soir-2560.webp",
+      "grok/ville-soir-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/ville-soir-640.webp": 22154,
+      "grok/ville-soir-1280.webp": 78888,
+      "grok/ville-soir-1920.webp": 137858,
+      "grok/ville-soir-2560.webp": 194812,
+      "grok/ville-soir-mobile-640.webp": 70566
+    },
+    "media": "c.media({ nom: 'grok/ville-soir', alt: \"Piste cyclable au crépuscule après la pluie, un cycliste au loin\", cadrage: '68% 57%', cadrageMobile: '50% 57%', sizes: '100vw' })"
+  },
+  "grok/tissus": {
+    "nom": "grok/tissus",
+    "source": "recu/grok/g-tissus.jpg",
+    "role": "galerie",
+    "alt": "Jerseys techniques pliés et rangés par couleur",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fabd7e9421c3ea10",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "67% 50%",
+    "sujet": {
+      "x": 27.3,
+      "y": 0,
+      "l": 68.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/tissus-1024.webp",
+      "grok/tissus-1168.webp",
+      "grok/tissus-1600.webp"
+    ],
+    "poids": {
+      "grok/tissus-1024.webp": 115682,
+      "grok/tissus-1168.webp": 140330,
+      "grok/tissus-1600.webp": 206106
+    },
+    "media": "c.media({ nom: 'grok/tissus', alt: \"Jerseys techniques pliés et rangés par couleur\", cadrage: '67% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/table-coupe": {
+    "nom": "grok/table-coupe",
+    "source": "recu/grok/g-table-coupe.jpg",
+    "role": "section-fond",
+    "alt": "Table de coupe avec pièces de patron, tissus rouge et jaune, craie et épingles",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "6832fd102c598688",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "31% 53%",
+    "sujet": {
+      "x": 6.3,
+      "y": 11.1,
+      "l": 53.1,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/table-coupe-640.webp",
+      "grok/table-coupe-1280.webp",
+      "grok/table-coupe-1920.webp",
+      "grok/table-coupe-2560.webp",
+      "grok/table-coupe-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/table-coupe-640.webp": 34752,
+      "grok/table-coupe-1280.webp": 152196,
+      "grok/table-coupe-1920.webp": 275288,
+      "grok/table-coupe-2560.webp": 293610,
+      "grok/table-coupe-mobile-640.webp": 93846
+    },
+    "media": "c.media({ nom: 'grok/table-coupe', alt: \"Table de coupe avec pièces de patron, tissus rouge et jaune, craie et épingles\", cadrage: '31% 53%', cadrageMobile: '50% 53%', sizes: '100vw' })"
+  },
+  "grok/bobines": {
+    "nom": "grok/bobines",
+    "source": "recu/grok/g-bobines.jpg",
+    "role": "galerie",
+    "alt": "Mur de cônes de fil de toutes les couleurs",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d70f618515cf3d27",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 9.1,
+      "y": 0,
+      "l": 86.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 106,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bobines-1024.webp",
+      "grok/bobines-1168.webp",
+      "grok/bobines-1600.webp"
+    ],
+    "poids": {
+      "grok/bobines-1024.webp": 76118,
+      "grok/bobines-1168.webp": 90896,
+      "grok/bobines-1600.webp": 133722
+    },
+    "media": "c.media({ nom: 'grok/bobines', alt: \"Mur de cônes de fil de toutes les couleurs\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  }
+}

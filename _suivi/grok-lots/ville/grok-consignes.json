@@ -1,0 +1,24 @@
+{
+  "client": "Olana Créations",
+  "activite": "sport",
+  "direction": "Prêt-à-Imaginer",
+  "date": "2026-11-26T09:55:21.045Z",
+  "images": [
+    {
+      "nom": "ville-soir",
+      "fichier": "g-ville-soir.jpg",
+      "page": "Boutique",
+      "emplacement": "bandeau Cyclistes",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "véhicules",
+        "visages"
+      ],
+      "consigne": "A quiet city cycle lane at blue hour after rain, one cyclist far away seen from behind riding a plain unmarked bicycle, a thin reflective strip on the back of the jacket catching the light, wet asphalt mirroring warm street lamps, bare trees along the lane. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, playful and calm mood, palette of deep blue, wet charcoal and warm amber reflections, street lamps and their reflections on wet asphalt, tactile wet asphalt and painted lane markings, set in a quiet tree-lined city cycle lane on a rainy autumn evening at blue hour, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

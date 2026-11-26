@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boutique : toques, dossards et couvre-casques, Olana Créations</title>
+<meta name="description" content="Toques Tradition et Olana, dossards de cross, couvre-casques vélo, roller et ski : prix, couleurs et personnalisation offerte.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://olana-creations-maquette.vercel.app/boutique">
+<style>:root{--fond:#FAF7F0;--texte:#0F3B2E;--voile-fond:#0F3B2E;--ouverture-fond:#0F3B2E;--menu-fond:#0F3B2E}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Olana Créations">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Boutique : toques, dossards et couvre-casques, Olana Créations">
+<meta property="og:description" content="Toques Tradition et Olana, dossards de cross, couvre-casques vélo, roller et ski : prix, couleurs et personnalisation offerte.">
+<meta property="og:url" content="https://olana-creations-maquette.vercel.app/boutique">
+<meta property="og:image" content="https://olana-creations-maquette.vercel.app/assets/partage/boutique-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La boutique d&#39;Olana Créations">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.svg" alt="" width="72" height="58"><span data-voile-libelle>Boutique</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toque" viewBox="0 0 240 230" data-ouverture-objet>
+  <path class="intro-quartier" style="--i:0" d="M20.0 150.0L20.2 141.5L20.9 133.0L21.9 124.6L23.4 116.4L25.3 108.2L27.6 100.3L30.3 92.5L33.4 85.0L36.9 77.8L40.7 70.9L44.8 64.3L49.3 58.1L54.1 52.3L59.1 46.9L64.4 41.9L70.0 37.4L75.8 33.4L81.7 29.9L87.9 26.9L94.1 24.4L100.5 22.5L106.9 21.1L113.5 20.3L120.0 20.0L120.0 20.0L116.7 20.3L113.5 21.1L110.2 22.5L107.1 24.4L103.9 26.9L100.9 29.9L97.9 33.4L95.0 37.4L92.2 41.9L89.6 46.9L87.0 52.3L84.6 58.1L82.4 64.3L80.3 70.9L78.4 77.8L76.7 85.0L75.2 92.5L73.8 100.3L72.7 108.2L71.7 116.4L71.0 124.6L70.4 133.0L70.1 141.5L70.0 150.0Z" fill="#C8262B"/><path class="intro-quartier" style="--i:1" d="M70.0 150.0L70.1 141.5L70.4 133.0L71.0 124.6L71.7 116.4L72.7 108.2L73.8 100.3L75.2 92.5L76.7 85.0L78.4 77.8L80.3 70.9L82.4 64.3L84.6 58.1L87.0 52.3L89.6 46.9L92.2 41.9L95.0 37.4L97.9 33.4L100.9 29.9L103.9 26.9L107.1 24.4L110.2 22.5L113.5 21.1L116.7 20.3L120.0 20.0L120.0 20.0L123.3 20.3L126.5 21.1L129.8 22.5L132.9 24.4L136.1 26.9L139.1 29.9L142.1 33.4L145.0 37.4L147.8 41.9L150.4 46.9L153.0 52.3L155.4 58.1L157.6 64.3L159.7 70.9L161.6 77.8L163.3 85.0L164.8 92.5L166.2 100.3L167.3 108.2L168.3 116.4L169.0 124.6L169.6 133.0L169.9 141.5L170.0 150.0Z" fill="#F6C445"/><path class="intro-quartier" style="--i:2" d="M170.0 150.0L169.9 141.5L169.6 133.0L169.0 124.6L168.3 116.4L167.3 108.2L166.2 100.3L164.8 92.5L163.3 85.0L161.6 77.8L159.7 70.9L157.6 64.3L155.4 58.1L153.0 52.3L150.4 46.9L147.8 41.9L145.0 37.4L142.1 33.4L139.1 29.9L136.1 26.9L132.9 24.4L129.8 22.5L126.5 21.1L123.3 20.3L120.0 20.0L120.0 20.0L126.5 20.3L133.1 21.1L139.5 22.5L145.9 24.4L152.1 26.9L158.3 29.9L164.2 33.4L170.0 37.4L175.6 41.9L180.9 46.9L185.9 52.3L190.7 58.1L195.2 64.3L199.3 70.9L203.1 77.8L206.6 85.0L209.7 92.5L212.4 100.3L214.7 108.2L216.6 116.4L218.1 124.6L219.1 133.0L219.8 141.5L220.0 150.0Z" fill="#C8262B"/>
+  <path class="intro-couture" d="M70.0 150.0L70.1 141.5L70.4 133.0L71.0 124.6L71.7 116.4L72.7 108.2L73.8 100.3L75.2 92.5L76.7 85.0L78.4 77.8L80.3 70.9L82.4 64.3L84.6 58.1L87.0 52.3L89.6 46.9L92.2 41.9L95.0 37.4L97.9 33.4L100.9 29.9L103.9 26.9L107.1 24.4L110.2 22.5L113.5 21.1L116.7 20.3L120.0 20.0" pathLength="1"/><path class="intro-couture" d="M170.0 150.0L169.9 141.5L169.6 133.0L169.0 124.6L168.3 116.4L167.3 108.2L166.2 100.3L164.8 92.5L163.3 85.0L161.6 77.8L159.7 70.9L157.6 64.3L155.4 58.1L153.0 52.3L150.4 46.9L147.8 41.9L145.0 37.4L142.1 33.4L139.1 29.9L136.1 26.9L132.9 24.4L129.8 22.5L126.5 21.1L123.3 20.3L120.0 20.0" pathLength="1"/>
+  <path class="intro-visiere" d="M22 150 Q120 176 218 150 Q214 166 196 172 Q120 196 44 172 Q26 166 22 150Z" fill="#FAF7F0"/>
+  <circle class="intro-bouton" cx="120" cy="20" r="8" fill="#FAF7F0"/>
+  <path class="intro-etoile" style="--i:0" transform="translate(120 98) scale(1.5)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/><path class="intro-etoile" style="--i:1" transform="translate(78 70) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/><path class="intro-etoile" style="--i:2" transform="translate(164 72) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/>
+</svg>
+  <img class="ouverture-logo" src="/assets/images/logo-olana-clair.png" alt="" width="375" height="96">
+  <p class="ouverture-ligne">Boutique du Prêt-à-Imaginer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Olana Créations, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-olana.png" alt="Olana Créations, accueil" width="375" height="96">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique" aria-current="page">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-icone" href="/boutique#catalogue" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+      <a class="entete-icone entete-panier" href="/contact?sujet=commande#formulaire" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></a>
+      <a class="bouton entete-action" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique" aria-current="page">Boutique</a></li><li style="--i:2"><a href="/clubs-et-ecoles" class="menu-lien" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li style="--i:3"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33143702149">Appeler 01 43 70 21 49</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="b-ouverture" id="debut">
+  <div class="conteneur b-ouverture-texte">
+    <p class="surtitre" data-anime="gsap" data-ouv>Boutique · cousu à la commande</p>
+    <h1 class="b-titre" data-anime="gsap" data-ouv>La <em>boutique</em></h1>
+    <p class="b-intro masque-ecran-tres-bas" data-anime="gsap" data-ouv>Toques, dossards et couvre-casques : chaque pièce est coupée et cousue à l&#39;atelier dès votre commande, puis expédiée en 7 jours ouvrables.</p>
+    <p class="b-actions" data-anime="gsap" data-ouv><a class="bouton" href="#catalogue" data-action-principale>Voir le catalogue</a> <span class="hero-info" data-info-cle>Prénom ou inscription imprimé offert · paiement Stripe ou chèque</span></p>
+  </div>
+  <div class="etagere" data-effet="etagere" aria-hidden="true">
+    <img class="etagere-objet" style="--i:0" src="/assets/images/produits/flex-star-tradition.webp" alt="" fetchpriority="auto"><img class="etagere-objet" style="--i:1" src="/assets/images/produits/abeille.webp" alt="" fetchpriority="auto"><img class="etagere-objet" style="--i:2" src="/assets/images/produits/top-star-olana.webp" alt="" data-iris-centre fetchpriority="high"><img class="etagere-objet" style="--i:3" src="/assets/images/produits/ski-sublimation.webp" alt="" fetchpriority="auto"><img class="etagere-objet" style="--i:4" src="/assets/images/produits/saturne-tradition.webp" alt="" fetchpriority="auto">
+    <span class="etagere-planche"></span>
+  </div>
+</section>
+<section class="catalogue conteneur" id="catalogue" data-catalogue>
+  <h2 class="visuellement-cache">Le catalogue</h2>
+  <div class="filtres" role="group" aria-label="Rechercher un modèle">
+    <div class="filtres-univers">
+      <button type="button" class="filtre" data-filtre-univers="" aria-pressed="true">Tout <span>41</span></button><button type="button" class="filtre" data-filtre-univers="cavaliers" aria-pressed="false">Cavaliers <span>28</span></button><button type="button" class="filtre" data-filtre-univers="cyclistes" aria-pressed="false">Cyclistes <span>5</span></button><button type="button" class="filtre" data-filtre-univers="skieurs" aria-pressed="false">Skieurs <span>8</span></button>
+    </div>
+    <div class="filtres-gammes" data-filtres-gammes>
+      <span class="filtres-label">Gamme</span>
+      <button type="button" class="filtre filtre--petit" data-filtre-gamme="" aria-pressed="true">Toutes</button>
+      <button type="button" class="filtre filtre--petit" data-filtre-gamme="Tradition" aria-pressed="false">Tradition</button><button type="button" class="filtre filtre--petit" data-filtre-gamme="Olana" aria-pressed="false">Olana</button><button type="button" class="filtre filtre--petit" data-filtre-gamme="Dossards" aria-pressed="false">Dossards</button><button type="button" class="filtre filtre--petit" data-filtre-gamme="Vélo et roller" aria-pressed="false">Vélo et roller</button><button type="button" class="filtre filtre--petit" data-filtre-gamme="Ski, collectivités" aria-pressed="false">Ski, collectivités</button>
+    </div>
+    <label class="recherche"><span class="visuellement-cache">Rechercher un modèle</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" data-recherche placeholder="Ex. : étoile, rayures, abeille" autocomplete="off"></label>
+  </div>
+  <p class="catalogue-compte" data-compte aria-live="polite">41 articles</p>
+  <div class="catalogue-grille" data-grille data-anime="cascade">
+    <article class="produit" id="p-uni-tradition" data-produit="uni-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=uni-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/uni-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=uni-tradition" data-libelle="Boutique">UNI</a></h3>
+    <p class="produit-prix" data-prix>44,50 €</p>
+  </div>
+</article><article class="produit" id="p-6-quartiers-tradition" data-produit="6-quartiers-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=6-quartiers-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/6-quartiers-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=6-quartiers-tradition" data-libelle="Boutique">6 QUARTIERS</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-etoile-tradition" data-produit="etoile-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=etoile-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/etoile-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition · <span class="produit-nouveau">Nouveau</span></p>
+    <h3><a href="/boutique?modele=etoile-tradition" data-libelle="Boutique">ÉTOILE</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-4-quartiers-tradition" data-produit="4-quartiers-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=4-quartiers-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/4-quartiers-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=4-quartiers-tradition" data-libelle="Boutique">4 QUARTIERS</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-saturne-tradition" data-produit="saturne-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=saturne-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/saturne-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=saturne-tradition" data-libelle="Boutique">SATURNE</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-oxer-tradition" data-produit="oxer-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=oxer-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/oxer-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=oxer-tradition" data-libelle="Boutique">OXER</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-rayures-tradition" data-produit="rayures-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=rayures-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/rayures-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=rayures-tradition" data-libelle="Boutique">À RAYURES</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-flex-star-tradition" data-produit="flex-star-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=flex-star-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/flex-star-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition · <span class="produit-nouveau">Nouveau</span></p>
+    <h3><a href="/boutique?modele=flex-star-tradition" data-libelle="Boutique">FLEX STAR</a></h3>
+    <p class="produit-prix" data-prix>51,50 €</p>
+  </div>
+</article><article class="produit" id="p-top-star-tradition" data-produit="top-star-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=top-star-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/top-star-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=top-star-tradition" data-libelle="Boutique">TOP STAR</a></h3>
+    <p class="produit-prix" data-prix>48,50 €</p>
+  </div>
+</article><article class="produit" id="p-flip-star-tradition" data-produit="flip-star-tradition" data-univers="cavaliers" data-gamme="Tradition" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=flip-star-tradition" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/flip-star-tradition.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Tradition</p>
+    <h3><a href="/boutique?modele=flip-star-tradition" data-libelle="Boutique">FLIP STAR</a></h3>
+    <p class="produit-prix" data-prix>48,50 €</p>
+  </div>
+</article><article class="produit" id="p-flasch-olana" data-produit="flasch-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=flasch-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/flasch-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=flasch-olana" data-libelle="Boutique">FLASCH</a></h3>
+    <p class="produit-prix" data-prix>46,50 €</p>
+  </div>
+</article><article class="produit" id="p-saturne-olana" data-produit="saturne-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=saturne-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/saturne-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=saturne-olana" data-libelle="Boutique">SATURNE</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-vague-olana" data-produit="vague-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=vague-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/vague-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=vague-olana" data-libelle="Boutique">VAGUE</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-vici-olana" data-produit="vici-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=vici-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/vici-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=vici-olana" data-libelle="Boutique">VICI</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-uni-olana" data-produit="uni-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=uni-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/uni-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=uni-olana" data-libelle="Boutique">UNI</a></h3>
+    <p class="produit-prix" data-prix>41,00 €</p>
+  </div>
+</article><article class="produit" id="p-aqua-stop-olana" data-produit="aqua-stop-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=aqua-stop-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <span class="produit-dessin" data-visuel></span>
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana · Déperlant</p>
+    <h3><a href="/boutique?modele=aqua-stop-olana" data-libelle="Boutique">AQUA STOP</a></h3>
+    <p class="produit-prix" data-prix>47,00 €</p>
+  </div>
+</article><article class="produit" id="p-rayures-olana" data-produit="rayures-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=rayures-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/rayures-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=rayures-olana" data-libelle="Boutique">À RAYURES</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-etoile-olana" data-produit="etoile-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=etoile-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/etoile-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana · <span class="produit-nouveau">Nouveau</span></p>
+    <h3><a href="/boutique?modele=etoile-olana" data-libelle="Boutique">ÉTOILE</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-fleche-olana" data-produit="fleche-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=fleche-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/fleche-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=fleche-olana" data-libelle="Boutique">FLÈCHE</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-6-quarts-olana" data-produit="6-quarts-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=6-quarts-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/6-quarts-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=6-quarts-olana" data-libelle="Boutique">6 QUARTS</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-spirale-olana" data-produit="spirale-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=spirale-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/spirale-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=spirale-olana" data-libelle="Boutique">SPIRALE</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-bai-olana" data-produit="bai-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=bai-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/bai-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=bai-olana" data-libelle="Boutique">BAI</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-javelot-olana" data-produit="javelot-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=javelot-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/javelot-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=javelot-olana" data-libelle="Boutique">JAVELOT</a></h3>
+    <p class="produit-prix" data-prix>43,00 €</p>
+  </div>
+</article><article class="produit" id="p-flip-star-olana" data-produit="flip-star-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=flip-star-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/flip-star-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=flip-star-olana" data-libelle="Boutique">FLIP STAR</a></h3>
+    <p class="produit-prix" data-prix>45,00 €</p>
+  </div>
+</article><article class="produit" id="p-flex-star-olana" data-produit="flex-star-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=flex-star-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/flex-star-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana · <span class="produit-nouveau">Nouveau</span></p>
+    <h3><a href="/boutique?modele=flex-star-olana" data-libelle="Boutique">FLEX STAR</a></h3>
+    <p class="produit-prix" data-prix>48,00 €</p>
+  </div>
+</article><article class="produit" id="p-top-star-olana" data-produit="top-star-olana" data-univers="cavaliers" data-gamme="Olana" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=top-star-olana" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/top-star-olana.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Olana</p>
+    <h3><a href="/boutique?modele=top-star-olana" data-libelle="Boutique">TOP STAR</a></h3>
+    <p class="produit-prix" data-prix>45,00 €</p>
+  </div>
+</article><article class="produit" id="p-dossard-couleur" data-produit="dossard-couleur" data-univers="cavaliers" data-gamme="Dossards" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=dossard-couleur" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/dossard-couleur.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Dossards</p>
+    <h3><a href="/boutique?modele=dossard-couleur" data-libelle="Boutique">Dossard COULEUR</a></h3>
+    <p class="produit-prix" data-prix>49,00 €</p>
+  </div>
+</article><article class="produit" id="p-dossard-noir" data-produit="dossard-noir" data-univers="cavaliers" data-gamme="Dossards" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=dossard-noir" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/dossard-noir.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Dossards · Prix en baisse</p>
+    <h3><a href="/boutique?modele=dossard-noir" data-libelle="Boutique">Dossard NOIR</a></h3>
+    <p class="produit-prix" data-prix>45,00 €</p>
+  </div>
+</article><article class="produit" id="p-couvre-casque-pirania" data-produit="couvre-casque-pirania" data-univers="cyclistes" data-gamme="Vélo et roller" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=couvre-casque-pirania" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/pirania.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Vélo et roller</p>
+    <h3><a href="/boutique?modele=couvre-casque-pirania" data-libelle="Boutique">Couvre-casque PIRANIA</a></h3>
+    <p class="produit-prix" data-prix>42,00 €</p>
+  </div>
+</article><article class="produit" id="p-couvre-casque-gentil-poisson" data-produit="couvre-casque-gentil-poisson" data-univers="cyclistes" data-gamme="Vélo et roller" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=couvre-casque-gentil-poisson" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/gentil-poisson.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Vélo et roller</p>
+    <h3><a href="/boutique?modele=couvre-casque-gentil-poisson" data-libelle="Boutique">Couvre-casque GENTIL POISSON</a></h3>
+    <p class="produit-prix" data-prix>42,00 €</p>
+  </div>
+</article><article class="produit" id="p-couvre-casque-coccinelle" data-produit="couvre-casque-coccinelle" data-univers="cyclistes" data-gamme="Vélo et roller" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=couvre-casque-coccinelle" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/coccinelle.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Vélo et roller</p>
+    <h3><a href="/boutique?modele=couvre-casque-coccinelle" data-libelle="Boutique">Couvre-casque COCCINELLE</a></h3>
+    <p class="produit-prix" data-prix>42,00 €</p>
+  </div>
+</article><article class="produit" id="p-couvre-casque-chauve-souris" data-produit="couvre-casque-chauve-souris" data-univers="cyclistes" data-gamme="Vélo et roller" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=couvre-casque-chauve-souris" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/chauve-souris.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Vélo et roller</p>
+    <h3><a href="/boutique?modele=couvre-casque-chauve-souris" data-libelle="Boutique">Couvre-casque CHAUVE-SOURIS</a></h3>
+    <p class="produit-prix" data-prix>42,00 €</p>
+  </div>
+</article><article class="produit" id="p-couvre-casque-abeille" data-produit="couvre-casque-abeille" data-univers="cyclistes" data-gamme="Vélo et roller" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=couvre-casque-abeille" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/abeille.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Vélo et roller</p>
+    <h3><a href="/boutique?modele=couvre-casque-abeille" data-libelle="Boutique">Couvre-casque ABEILLE</a></h3>
+    <p class="produit-prix" data-prix>42,00 €</p>
+  </div>
+</article><article class="produit" id="p-ski-sublimation" data-produit="ski-sublimation" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-sublimation" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-sublimation.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités · <span class="produit-nouveau">Nouveau</span></p>
+    <h3><a href="/boutique?modele=ski-sublimation" data-libelle="Boutique">Couvre-casque SUBLIMATION</a></h3>
+    <p class="produit-prix" data-prix>19,56 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-fleche" data-produit="ski-fleche" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-fleche" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-fleche.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités · <span class="produit-nouveau">Nouveau</span></p>
+    <h3><a href="/boutique?modele=ski-fleche" data-libelle="Boutique">Couvre-casque FLÈCHE</a></h3>
+    <p class="produit-prix" data-prix>15,36 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-uni" data-produit="ski-uni" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-uni" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-uni.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités</p>
+    <h3><a href="/boutique?modele=ski-uni" data-libelle="Boutique">Couvre-casque UNI</a></h3>
+    <p class="produit-prix" data-prix>12,96 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-piste" data-produit="ski-piste" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-piste" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-piste.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités · Le plus apprécié</p>
+    <h3><a href="/boutique?modele=ski-piste" data-libelle="Boutique">Couvre-casque PISTE</a></h3>
+    <p class="produit-prix" data-prix>14,04 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-double-piste" data-produit="ski-double-piste" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-double-piste" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-double-piste.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités</p>
+    <h3><a href="/boutique?modele=ski-double-piste" data-libelle="Boutique">Couvre-casque DOUBLE PISTE</a></h3>
+    <p class="produit-prix" data-prix>15,36 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-elite" data-produit="ski-elite" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-elite" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-elite.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités</p>
+    <h3><a href="/boutique?modele=ski-elite" data-libelle="Boutique">Couvre-casque ÉLITE</a></h3>
+    <p class="produit-prix" data-prix>16,44 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-pros" data-produit="ski-pros" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-pros" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-pros.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités</p>
+    <h3><a href="/boutique?modele=ski-pros" data-libelle="Boutique">Couvre-casque PROS</a></h3>
+    <p class="produit-prix" data-prix>16,44 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article><article class="produit" id="p-ski-sillon" data-produit="ski-sillon" data-univers="skieurs" data-gamme="Ski, collectivités" data-panier-produit>
+  <a class="produit-visuel" href="/boutique?modele=ski-sillon" data-libelle="Boutique" tabindex="-1" aria-hidden="true">
+    <img src="/assets/images/produits/ski-sillon.webp" alt="" loading="lazy" decoding="async">
+  </a>
+  <div class="produit-texte">
+    <p class="produit-gamme">Ski, collectivités</p>
+    <h3><a href="/boutique?modele=ski-sillon" data-libelle="Boutique">Couvre-casque SILLON</a></h3>
+    <p class="produit-prix" data-prix>16,44 € <small>la pièce, 20 pièces minimum</small></p>
+  </div>
+</article>
+  </div>
+  <p class="catalogue-vide" data-vide hidden>Aucun modèle ne correspond. Essayez un autre mot, ou imaginez le vôtre. <a href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a></p>
+</section>
+<section class="guide" id="guide">
+  <div class="conteneur"><h2 class="titre-section" data-anime="lignes">Bien <em>choisir</em></h2></div>
+  <article class="guide-bande">
+    <figure class="media guide-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cross-aube-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/cross-aube-1280.webp" srcset="/assets/images/grok/cross-aube-640.webp 640w, /assets/images/grok/cross-aube-1280.webp 1280w, /assets/images/grok/cross-aube-1920.webp 1920w, /assets/images/grok/cross-aube-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 55vw" alt="Parcours de cross au lever du jour" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="guide-texte">
+      <h3 data-anime="lignes">Tradition ou Olana ?</h3>
+      <p>La Tradition garde une visière apparente, longue pour le cross ou courte pour la course. L&#39;Olana s&#39;ajuste sur toutes les bombes et tous les casques, et absorbe la transpiration.</p>
+      <a class="lien-fleche" href="?univers=cavaliers#catalogue" data-sans-transition data-filtre-lien="cavaliers">Voir les toques</a>
+    </div>
+  </article>
+  <article class="guide-bande guide-bande--inverse">
+    <figure class="media guide-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/ville-soir-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/ville-soir-1280.webp" srcset="/assets/images/grok/ville-soir-640.webp 640w, /assets/images/grok/ville-soir-1280.webp 1280w, /assets/images/grok/ville-soir-1920.webp 1920w, /assets/images/grok/ville-soir-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 55vw" alt="Piste cyclable au crépuscule après la pluie" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="guide-texte">
+      <h3 data-anime="lignes">Vélo ou roller ?</h3>
+      <p>Chaque mascotte existe en deux coupes. Choisissez le type de casque dans la fiche : la bande réfléchissante est toujours là.</p>
+      <a class="lien-fleche" href="?univers=cyclistes#catalogue" data-sans-transition data-filtre-lien="cyclistes">Voir la ménagerie</a>
+    </div>
+  </article>
+  <article class="guide-bande">
+    <figure class="media guide-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/piste-groupe-mobile-640.webp 640w, /assets/images/grok/piste-groupe-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/piste-groupe-1280.webp" srcset="/assets/images/grok/piste-groupe-640.webp 640w, /assets/images/grok/piste-groupe-1280.webp 1280w, /assets/images/grok/piste-groupe-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Groupe de skieurs sur une piste enneigée" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="guide-texte">
+      <h3 data-anime="lignes">Un groupe à équiper ?</h3>
+      <p>Les couvre-casques de ski se commandent à partir de 20 pièces, avec deux impressions de logo comprises. Au-delà de 12 toques, demandez aussi un devis.</p>
+      <a href="/clubs-et-ecoles#devis" class="lien-fleche" data-libelle="Clubs &amp; écoles">Clubs et écoles</a>
+    </div>
+  </article>
+</section>
+<section class="fin-appel fin-appel--vert" id="fin">
+  <div class="conteneur fin-simple">
+    <img class="fin-objet" src="/assets/images/produits/groupe-rayures.webp" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
+    <h2 class="titre-section" data-anime="lignes">Une idée qui n&#39;est pas <em>dans la boutique ?</em></h2>
+    <p>Couleurs, logo, taille spéciale, série pour un club : l&#39;atelier part de votre idée.</p>
+    <p class="fin-actions"><a href="/contact?sujet=projet#formulaire" class="bouton bouton--jaune" data-libelle="Contact">Écrire à l&#39;atelier</a> <a href="/#imaginer" class="bouton bouton--contour" data-libelle="Accueil">Imaginer ma toque</a></p>
+  </div>
+</section>
+<dialog class="fiche" data-fiche data-recouvrement aria-labelledby="fiche-titre">
+  <div class="fiche-corps" data-panier-produit>
+    <button type="button" class="fiche-fermer" data-fiche-fermer aria-label="Fermer la fiche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="fiche-visuel"><img data-fiche-img src="/assets/images/produits/flex-star-tradition.webp" alt=""></div>
+    <div class="fiche-texte">
+      <p class="produit-gamme" data-fiche-gamme></p>
+      <h2 id="fiche-titre" data-fiche-nom></h2>
+      <p class="fiche-prix" data-prix data-fiche-prix></p>
+      <p data-fiche-desc></p>
+      <div data-fiche-options></div>
+      <label class="champ"><span>Prénom ou inscription (offert)</span><input type="text" maxlength="40" data-panier-option="Inscription offerte" autocomplete="off"></label>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="" data-fiche-ajouter>Ajouter au panier</button></p>
+      <ul class="fiche-notes"><li data-fiche-delai></li><li>Un logo ? Envoyez-le en PDF avant de commander : l&#39;atelier étudie la faisabilité et vous fait une proposition.</li><li>Échantillons de tissu envoyés sur demande avant commande.</li><li>Les articles personnalisés ne sont ni repris ni échangés.</li></ul>
+    </div>
+  </div>
+</dialog>
+<script type="application/json" data-produits>{"produits":[{"id":"uni-tradition","nom":"UNI","univers":"cavaliers","gamme":"Tradition","prix":44.5,"photo":"uni-tradition","motif":"uni"},{"id":"6-quartiers-tradition","nom":"6 QUARTIERS","univers":"cavaliers","gamme":"Tradition","prix":46.5,"photo":"6-quartiers-tradition","motif":"6-quartiers"},{"id":"etoile-tradition","nom":"ÉTOILE","univers":"cavaliers","gamme":"Tradition","prix":46.5,"photo":"etoile-tradition","motif":"etoile","nouveau":true},{"id":"4-quartiers-tradition","nom":"4 QUARTIERS","univers":"cavaliers","gamme":"Tradition","prix":46.5,"photo":"4-quartiers-tradition","motif":"4-quartiers"},{"id":"saturne-tradition","nom":"SATURNE","univers":"cavaliers","gamme":"Tradition","prix":46.5,"photo":"saturne-tradition","motif":"saturne"},{"id":"oxer-tradition","nom":"OXER","univers":"cavaliers","gamme":"Tradition","prix":46.5,"photo":"oxer-tradition","motif":"oxer"},{"id":"rayures-tradition","nom":"À RAYURES","univers":"cavaliers","gamme":"Tradition","prix":46.5,"photo":"rayures-tradition","motif":"rayures"},{"id":"flex-star-tradition","nom":"FLEX STAR","univers":"cavaliers","gamme":"Tradition","prix":51.5,"photo":"flex-star-tradition","motif":"flex-star","nouveau":true},{"id":"top-star-tradition","nom":"TOP STAR","univers":"cavaliers","gamme":"Tradition","prix":48.5,"photo":"top-star-tradition","motif":"top-star"},{"id":"flip-star-tradition","nom":"FLIP STAR","univers":"cavaliers","gamme":"Tradition","prix":48.5,"photo":"flip-star-tradition","motif":"flip-star"},{"id":"flasch-olana","nom":"FLASCH","univers":"cavaliers","gamme":"Olana","prix":46.5,"photo":"flasch-olana","motif":"flasch"},{"id":"saturne-olana","nom":"SATURNE","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"saturne-olana","motif":"saturne"},{"id":"vague-olana","nom":"VAGUE","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"vague-olana","motif":"vague"},{"id":"vici-olana","nom":"VICI","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"vici-olana","motif":"vici"},{"id":"uni-olana","nom":"UNI","univers":"cavaliers","gamme":"Olana","prix":41,"photo":"uni-olana","motif":"uni"},{"id":"aqua-stop-olana","nom":"AQUA STOP","univers":"cavaliers","gamme":"Olana","prix":47,"motif":"aqua-stop","note":"Déperlant"},{"id":"rayures-olana","nom":"À RAYURES","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"rayures-olana","motif":"rayures"},{"id":"etoile-olana","nom":"ÉTOILE","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"etoile-olana","motif":"etoile","nouveau":true},{"id":"fleche-olana","nom":"FLÈCHE","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"fleche-olana","motif":"fleche"},{"id":"6-quarts-olana","nom":"6 QUARTS","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"6-quarts-olana","motif":"6-quartiers"},{"id":"spirale-olana","nom":"SPIRALE","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"spirale-olana","motif":"spirale"},{"id":"bai-olana","nom":"BAI","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"bai-olana","motif":"bai"},{"id":"javelot-olana","nom":"JAVELOT","univers":"cavaliers","gamme":"Olana","prix":43,"photo":"javelot-olana","motif":"javelot"},{"id":"flip-star-olana","nom":"FLIP STAR","univers":"cavaliers","gamme":"Olana","prix":45,"photo":"flip-star-olana","motif":"flip-star"},{"id":"flex-star-olana","nom":"FLEX STAR","univers":"cavaliers","gamme":"Olana","prix":48,"photo":"flex-star-olana","motif":"flex-star","nouveau":true},{"id":"top-star-olana","nom":"TOP STAR","univers":"cavaliers","gamme":"Olana","prix":45,"photo":"top-star-olana","motif":"top-star"},{"id":"dossard-couleur","nom":"Dossard COULEUR","univers":"cavaliers","gamme":"Dossards","prix":49,"photo":"dossard-couleur","options":["Ados / Adultes (A4)","Bambini (A5)"],"texte":"Prénom ou numéro imprimé offert, poche transparente devant."},{"id":"dossard-noir","nom":"Dossard NOIR","univers":"cavaliers","gamme":"Dossards","prix":45,"photo":"dossard-noir","note":"Prix en baisse","options":["Ados / Adultes (A4)","Bambini (A5)"],"texte":"Prénom ou numéro imprimé offert, poche transparente devant."},{"id":"couvre-casque-pirania","nom":"Couvre-casque PIRANIA","univers":"cyclistes","gamme":"Vélo et roller","prix":42,"photo":"pirania","options":["Casque de vélo","Casque de roller"],"texte":"Bande réfléchissante, pressions contre la perte."},{"id":"couvre-casque-gentil-poisson","nom":"Couvre-casque GENTIL POISSON","univers":"cyclistes","gamme":"Vélo et roller","prix":42,"photo":"gentil-poisson","options":["Casque de vélo","Casque de roller"],"texte":"Bande réfléchissante, pressions contre la perte."},{"id":"couvre-casque-coccinelle","nom":"Couvre-casque COCCINELLE","univers":"cyclistes","gamme":"Vélo et roller","prix":42,"photo":"coccinelle","options":["Casque de vélo","Casque de roller"],"texte":"Bande réfléchissante, pressions contre la perte."},{"id":"couvre-casque-chauve-souris","nom":"Couvre-casque CHAUVE-SOURIS","univers":"cyclistes","gamme":"Vélo et roller","prix":42,"photo":"chauve-souris","options":["Casque de vélo","Casque de roller"],"texte":"Bande réfléchissante, pressions contre la perte."},{"id":"couvre-casque-abeille","nom":"Couvre-casque ABEILLE","univers":"cyclistes","gamme":"Vélo et roller","prix":42,"photo":"abeille","options":["Casque de vélo","Casque de roller"],"texte":"Bande réfléchissante, pressions contre la perte."},{"id":"ski-sublimation","nom":"Couvre-casque SUBLIMATION","univers":"skieurs","gamme":"Ski, collectivités","prix":19.56,"photo":"ski-sublimation","nouveau":true,"min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-fleche","nom":"Couvre-casque FLÈCHE","univers":"skieurs","gamme":"Ski, collectivités","prix":15.36,"photo":"ski-fleche","nouveau":true,"min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-uni","nom":"Couvre-casque UNI","univers":"skieurs","gamme":"Ski, collectivités","prix":12.96,"photo":"ski-uni","min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-piste","nom":"Couvre-casque PISTE","univers":"skieurs","gamme":"Ski, collectivités","prix":14.04,"photo":"ski-piste","note":"Le plus apprécié","min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-double-piste","nom":"Couvre-casque DOUBLE PISTE","univers":"skieurs","gamme":"Ski, collectivités","prix":15.36,"photo":"ski-double-piste","min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-elite","nom":"Couvre-casque ÉLITE","univers":"skieurs","gamme":"Ski, collectivités","prix":16.44,"photo":"ski-elite","min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-pros","nom":"Couvre-casque PROS","univers":"skieurs","gamme":"Ski, collectivités","prix":16.44,"photo":"ski-pros","min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."},{"id":"ski-sillon","nom":"Couvre-casque SILLON","univers":"skieurs","gamme":"Ski, collectivités","prix":16.44,"photo":"ski-sillon","min":20,"texte":"Prix indicatif à la pièce dès 20 pièces, deux impressions de logo comprises."}],"nuancier":[{"num":"19","nom":"Noir","hex":"#000000"},{"num":"45","nom":"Gris anthracite","hex":"#2D3035"},{"num":"17","nom":"Gris titanium","hex":"#66696E"},{"num":"28","nom":"Gris perle","hex":"#BEBFC1"},{"num":"18","nom":"Blanc","hex":"#FFFFFF"},{"num":"9","nom":"Bleu marine","hex":"#1C2147"},{"num":"24","nom":"Bleu de Prusse","hex":"#010B84"},{"num":"40","nom":"Bleu Caraïbes","hex":"#096DC2"},{"num":"29","nom":"Bleu turquoise","hex":"#18B0D5"},{"num":"32","nom":"Bleu azur","hex":"#4C9CD1"},{"num":"4","nom":"Bleu ciel","hex":"#80B1D1"},{"num":"38","nom":"Lilas pâle","hex":"#E5C5DD"},{"num":"34","nom":"Violet","hex":"#4F0AA3"},{"num":"14","nom":"Prune","hex":"#391E2D"},{"num":"23","nom":"Vert bouteille","hex":"#012E1A"},{"num":"42","nom":"Vert pistache","hex":"#76A636"},{"num":"46","nom":"Vert pomme","hex":"#8EC60D"},{"num":"15","nom":"Beige","hex":"#C8AA74"},{"num":"39","nom":"Brindille","hex":"#5F6736"},{"num":"22","nom":"Marron","hex":"#4B2C0F"},{"num":"39","nom":"Brun","hex":"#2B1102"},{"num":"10","nom":"Bordeaux foncé","hex":"#4C0611"},{"num":"13","nom":"Lie de vin","hex":"#370101"},{"num":"1","nom":"Bordeaux","hex":"#77031A"},{"num":"35","nom":"Rose fuchsia","hex":"#D61477"},{"num":"37","nom":"Rose malabar","hex":"#F976AC"},{"num":"3","nom":"Rouge","hex":"#FE0000"},{"num":"44","nom":"Orange Fanta","hex":"#E62D01"},{"num":"5","nom":"Orange potiron","hex":"#F26D20"},{"num":"6","nom":"Jaune","hex":"#FFFF01"}],"textes":{"piece1":"Pièce n° 1","piece2":"Pièce n° 2","visiere":"Visière","taille":"Taille","casque":"Type de casque","quantite":"Quantité","delai":"Livraison en 7 jours ouvrables.","delaiSki":"Délai habituel : 15 jours ouvrables, après validation d'un visuel ou d'un prototype.","min":"20 pièces minimum, deux impressions de logo comprises.","sans":"Sans visière (bombe)","avec":"Avec visière (casque de cross)","trad48":"Traditionnelle, 4,8 cm","trad28":"Courses, 2,8 cm","velo":"Casque de vélo","roller":"Casque de roller","compte":"{n} articles","descriptions":{"Tradition":"Visière apparente en deux profondeurs : 4,8 cm (traditionnelle) ou 2,8 cm (courses). S'ajuste sur tout type de casque, pressions pour une bonne tenue. Polyester et élasthanne, lavage en machine à 30 °C.","Olana":"S'ajuste sur tout type de bombes et de casques. Dispositif qui absorbe la transpiration, pressions et scratch pour une bonne tenue. Polyester et élasthanne, lavage en machine à 30 °C.","Dossards":"Léger et souple, porté près du corps, réglable en hauteur et en largeur par des élastiques et des boucles. Poche transparente devant, sangle de cou qui libère les bras. Polyamide et élasthanne, lavage à la main conseillé.","Vélo et roller":"Deux coupes distinctes, pour casque de vélo ou de roller. Bande réfléchissante pour être vu la nuit, pressions pour ne pas le perdre. Polyamide et élasthanne, lavage à la main conseillé.","Ski, collectivités":"Pour écoles, clubs et collectivités : ouvertures pour les sangles et l'élastique des lunettes, il ne se perd pas pendant l'activité. Couleurs vives, logo imprimé. Polyamide et élasthanne, lavable en machine à 30 °C."}}}</script>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-olana-clair.png" alt="Olana Créations" width="375" height="96" loading="lazy">
+      <p>Boutique du Prêt-à-Imaginer</p>
+    </div>
+    <div>
+      <p class="pied-titre">L&#39;atelier</p>
+      <p>29 rue Richard Lenoir, 75011 Paris<br><a href="tel:+33143702149">01 43 70 21 49</a><br><span class="courriel">contact@olana-creations.com</span></p>
+      <p class="pied-horaires">Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h, autres moments sur rendez-vous.</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique" aria-current="page">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Aide</p>
+      <ul>
+        <li><a href="/contact#faq" data-libelle="Contact">Paiement sécurisé Stripe ou chèque</a></li>
+        <li><a href="/contact#faq" data-libelle="Contact">Livraison en France métropolitaine et en Europe</a></li>
+        <li><a href="https://www.facebook.com/75olana/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales <span class="a-completer">(à compléter)</span> · Politique de confidentialité <span class="a-completer">(à compléter)</span></p><p>Maquette réalisée pour Olana Créations : commandes, paiements et formulaires sont simulés.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33143702149">Appeler</a>
+  <a class="bouton" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
+</div>
+<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":6.5,"tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
+</body>
+</html>

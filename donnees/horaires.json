@@ -1,0 +1,32 @@
+{
+ "fuseau": "Europe/Paris",
+ "seuil_ferme_bientot": 30,
+ "regle_feries": "ouvert",
+ "feries": [],
+ "adresses": [
+  {
+   "id": "atelier",
+   "nom": "L'atelier",
+   "adresse": "29 rue Richard Lenoir, 75011 Paris",
+   "telephone": "01 43 70 21 49",
+   "semaine": {
+    "lundi": [],
+    "mardi": [],
+    "mercredi": [
+     "14:00-19:30"
+    ],
+    "jeudi": [
+     "14:00-19:30"
+    ],
+    "vendredi": [
+     "14:00-19:30"
+    ],
+    "samedi": [
+     "11:00-19:00"
+    ],
+    "dimanche": []
+   },
+   "libelle_ferme": "Sur rendez-vous"
+  }
+ ]
+}

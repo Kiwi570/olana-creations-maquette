@@ -1,0 +1,23 @@
+{
+  "client": "Olana Créations",
+  "activite": "sport",
+  "direction": "Prêt-à-Imaginer",
+  "date": "2026-11-26T09:55:20.715Z",
+  "images": [
+    {
+      "nom": "cross-aube",
+      "fichier": "g-cross-aube.jpg",
+      "page": "Accueil (et bandeau Cavaliers de la Boutique)",
+      "emplacement": "image qui s'ouvre en plein écran « Monter en couleurs »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Wide landscape of an open cross-country course at sunrise: a rustic log fence in the foreground third, far away a horse and rider in dark backlit silhouette taking a jump, small in the frame, the rider's helmet a plain featureless dark shape, long mist lying over the meadow, a large empty sky above. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, joyful and airy mood, palette of fresh meadow green, chalk white mist and a touch of warm gold, low golden sunrise light behind the subject, tactile dewy grass and rough timber, set in an open cross-country course in rolling countryside on a misty spring morning, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

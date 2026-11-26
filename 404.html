@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable : Olana Créations</title>
+<meta name="description" content="Cette page n&#39;existe pas ou plus.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://olana-creations-maquette.vercel.app/404">
+<style>:root{--fond:#FAF7F0;--texte:#0F3B2E;--voile-fond:#0F3B2E;--ouverture-fond:#0F3B2E;--menu-fond:#0F3B2E}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Olana Créations">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Page introuvable : Olana Créations">
+<meta property="og:description" content="Cette page n&#39;existe pas ou plus.">
+<meta property="og:url" content="https://olana-creations-maquette.vercel.app/404">
+<meta property="og:image" content="https://olana-creations-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olana Créations, boutique du Prêt-à-Imaginer, atelier à Paris 11e">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.svg" alt="" width="72" height="58"><span data-voile-libelle>Page introuvable</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toque" viewBox="0 0 240 230" data-ouverture-objet>
+  <path class="intro-quartier" style="--i:0" d="M20.0 150.0L20.2 141.5L20.9 133.0L21.9 124.6L23.4 116.4L25.3 108.2L27.6 100.3L30.3 92.5L33.4 85.0L36.9 77.8L40.7 70.9L44.8 64.3L49.3 58.1L54.1 52.3L59.1 46.9L64.4 41.9L70.0 37.4L75.8 33.4L81.7 29.9L87.9 26.9L94.1 24.4L100.5 22.5L106.9 21.1L113.5 20.3L120.0 20.0L120.0 20.0L116.7 20.3L113.5 21.1L110.2 22.5L107.1 24.4L103.9 26.9L100.9 29.9L97.9 33.4L95.0 37.4L92.2 41.9L89.6 46.9L87.0 52.3L84.6 58.1L82.4 64.3L80.3 70.9L78.4 77.8L76.7 85.0L75.2 92.5L73.8 100.3L72.7 108.2L71.7 116.4L71.0 124.6L70.4 133.0L70.1 141.5L70.0 150.0Z" fill="#C8262B"/><path class="intro-quartier" style="--i:1" d="M70.0 150.0L70.1 141.5L70.4 133.0L71.0 124.6L71.7 116.4L72.7 108.2L73.8 100.3L75.2 92.5L76.7 85.0L78.4 77.8L80.3 70.9L82.4 64.3L84.6 58.1L87.0 52.3L89.6 46.9L92.2 41.9L95.0 37.4L97.9 33.4L100.9 29.9L103.9 26.9L107.1 24.4L110.2 22.5L113.5 21.1L116.7 20.3L120.0 20.0L120.0 20.0L123.3 20.3L126.5 21.1L129.8 22.5L132.9 24.4L136.1 26.9L139.1 29.9L142.1 33.4L145.0 37.4L147.8 41.9L150.4 46.9L153.0 52.3L155.4 58.1L157.6 64.3L159.7 70.9L161.6 77.8L163.3 85.0L164.8 92.5L166.2 100.3L167.3 108.2L168.3 116.4L169.0 124.6L169.6 133.0L169.9 141.5L170.0 150.0Z" fill="#F6C445"/><path class="intro-quartier" style="--i:2" d="M170.0 150.0L169.9 141.5L169.6 133.0L169.0 124.6L168.3 116.4L167.3 108.2L166.2 100.3L164.8 92.5L163.3 85.0L161.6 77.8L159.7 70.9L157.6 64.3L155.4 58.1L153.0 52.3L150.4 46.9L147.8 41.9L145.0 37.4L142.1 33.4L139.1 29.9L136.1 26.9L132.9 24.4L129.8 22.5L126.5 21.1L123.3 20.3L120.0 20.0L120.0 20.0L126.5 20.3L133.1 21.1L139.5 22.5L145.9 24.4L152.1 26.9L158.3 29.9L164.2 33.4L170.0 37.4L175.6 41.9L180.9 46.9L185.9 52.3L190.7 58.1L195.2 64.3L199.3 70.9L203.1 77.8L206.6 85.0L209.7 92.5L212.4 100.3L214.7 108.2L216.6 116.4L218.1 124.6L219.1 133.0L219.8 141.5L220.0 150.0Z" fill="#C8262B"/>
+  <path class="intro-couture" d="M70.0 150.0L70.1 141.5L70.4 133.0L71.0 124.6L71.7 116.4L72.7 108.2L73.8 100.3L75.2 92.5L76.7 85.0L78.4 77.8L80.3 70.9L82.4 64.3L84.6 58.1L87.0 52.3L89.6 46.9L92.2 41.9L95.0 37.4L97.9 33.4L100.9 29.9L103.9 26.9L107.1 24.4L110.2 22.5L113.5 21.1L116.7 20.3L120.0 20.0" pathLength="1"/><path class="intro-couture" d="M170.0 150.0L169.9 141.5L169.6 133.0L169.0 124.6L168.3 116.4L167.3 108.2L166.2 100.3L164.8 92.5L163.3 85.0L161.6 77.8L159.7 70.9L157.6 64.3L155.4 58.1L153.0 52.3L150.4 46.9L147.8 41.9L145.0 37.4L142.1 33.4L139.1 29.9L136.1 26.9L132.9 24.4L129.8 22.5L126.5 21.1L123.3 20.3L120.0 20.0" pathLength="1"/>
+  <path class="intro-visiere" d="M22 150 Q120 176 218 150 Q214 166 196 172 Q120 196 44 172 Q26 166 22 150Z" fill="#FAF7F0"/>
+  <circle class="intro-bouton" cx="120" cy="20" r="8" fill="#FAF7F0"/>
+  <path class="intro-etoile" style="--i:0" transform="translate(120 98) scale(1.5)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/><path class="intro-etoile" style="--i:1" transform="translate(78 70) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/><path class="intro-etoile" style="--i:2" transform="translate(164 72) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z" fill="#FAF7F0"/>
+</svg>
+  <img class="ouverture-logo" src="/assets/images/logo-olana-clair.png" alt="" width="375" height="96">
+  <p class="ouverture-ligne">Boutique du Prêt-à-Imaginer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Olana Créations, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-olana.png" alt="Olana Créations, accueil" width="375" height="96">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-icone" href="/boutique#catalogue" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+      <a class="entete-icone entete-panier" href="/contact?sujet=commande#formulaire" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></a>
+      <a class="bouton entete-action" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:2"><a href="/clubs-et-ecoles" class="menu-lien" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li style="--i:3"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33143702149">Appeler 01 43 70 21 49</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="introuvable conteneur" id="debut">
+  <div>
+    <h1 data-anime="lignes">Cette toque n&#39;existe pas… encore</h1>
+    <p data-anime>Même notre chauve-souris s&#39;est perdue. La page que vous cherchez a changé d&#39;adresse ou n&#39;a jamais existé.</p>
+    <p class="introuvable-actions" data-anime><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Retour à l&#39;accueil</a> <a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique">Voir la boutique</a></p>
+  </div>
+  <div class="introuvable-visuel" data-iris-centre="disque"><img data-effet="egaree" src="/assets/images/produits/chauve-souris.webp" alt="Couvre-casque Chauve-souris" width="420" height="330" fetchpriority="high"></div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-olana-clair.png" alt="Olana Créations" width="375" height="96" loading="lazy">
+      <p>Boutique du Prêt-à-Imaginer</p>
+    </div>
+    <div>
+      <p class="pied-titre">L&#39;atelier</p>
+      <p>29 rue Richard Lenoir, 75011 Paris<br><a href="tel:+33143702149">01 43 70 21 49</a><br><span class="courriel">contact@olana-creations.com</span></p>
+      <p class="pied-horaires">Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h, autres moments sur rendez-vous.</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Aide</p>
+      <ul>
+        <li><a href="/contact#faq" data-libelle="Contact">Paiement sécurisé Stripe ou chèque</a></li>
+        <li><a href="/contact#faq" data-libelle="Contact">Livraison en France métropolitaine et en Europe</a></li>
+        <li><a href="https://www.facebook.com/75olana/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales <span class="a-completer">(à compléter)</span> · Politique de confidentialité <span class="a-completer">(à compléter)</span></p><p>Maquette réalisée pour Olana Créations : commandes, paiements et formulaires sont simulés.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33143702149">Appeler</a>
+  <a class="bouton" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
+</div>
+<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":6.5,"tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
+</body>
+</html>

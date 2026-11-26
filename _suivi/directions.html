@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olana, trois directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Serif:ital@1&family=Figtree:wght@400;600&family=Fraunces:opsz,wght,SOFT@9..144,400..800,100&family=Work+Sans:wght@400;600&family=Big+Shoulders+Display:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE : planche de travail d'un directeur artistique, sobre, pour comparer trois pistes.
+   IDEA : trois premiers écrans de la maquette côte à côte, chacun dans sa palette.
+   PICTURE : une toque dessinée en code dans chaque direction.
+   COLOUR and TYPE : neutre pour la planche ; chaque carte porte sa propre palette et ses polices.
+   LAYOUT : une carte par direction, empilées, premier écran à gauche, fiche à droite. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#141414);--ink:light-dark(#1a1a1a,#ececec);--mut:light-dark(#5b5b5b,#a9a9a9);--card:light-dark(#fff,#1e1e1e);--line:light-dark(#e2e2de,#2e2e2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header.top{padding:clamp(24px,4vw,48px) max(5vw,16px) 8px;max-width:1280px;margin:auto}
+header.top h1{font:700 clamp(28px,4vw,44px)/1.05 Figtree,sans-serif;margin:0 0 10px;text-wrap:balance}
+header.top p{margin:0;color:var(--mut);max-width:70ch}
+main{max-width:1280px;margin:auto;padding:16px max(5vw,16px) 64px;display:grid;gap:28px}
+.dir{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.hero{position:relative;min-height:420px;padding:22px 26px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:12px;flex-wrap:wrap}
+.nav b{font-size:15px}.nav span{opacity:.8}
+.pill{display:inline-block;padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap}
+.hero h2{margin:0;line-height:.95}
+.hero .sous{margin:12px 0 16px;max-width:30ch;font-size:15px}
+.hero .info{font-size:13px;margin-top:12px}
+.toque{position:absolute;right:4%;top:50%;width:min(44%,260px);translate:0 -46%}
+.fiche{padding:24px 26px;display:grid;gap:16px;align-content:start}
+.fiche h3{margin:0;font:700 22px/1.1 Figtree,sans-serif}
+.fiche .amb{margin:0;color:var(--mut)}
+.reco{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:light-dark(#e7f3ec,#173226);color:light-dark(#0f5132,#9fe0bd);margin-left:6px;vertical-align:3px}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.sw div{border-radius:10px;padding:10px;font-size:12.5px;line-height:1.3;border:1px solid var(--line)}
+.sw b{display:block;font-size:13px}
+dl{margin:0;display:grid;grid-template-columns:7.2em 1fr;gap:6px 12px;font-size:14.5px}
+dt{color:var(--mut)}dd{margin:0}
+ol{margin:0;padding-left:1.2em;font-size:14.5px}ol li{margin:2px 0}
+/* Direction A */
+.a .hero{background:#FAF7F0;color:#0F3B2E}
+.a h2{font-family:Anybody,sans-serif;font-weight:850;font-stretch:135%;font-size:clamp(40px,5.6vw,72px);letter-spacing:-.02em}
+.a h2 em{font:italic 400 1em/1 "Instrument Serif",serif;color:#C8262B;letter-spacing:0}
+.a .pill.p{background:#C8262B;color:#fff}.a .pill.s{border:1.5px solid #0F3B2E}
+.a .band{background:#0F3B2E;color:#FAF7F0;margin:16px -26px -22px;padding:10px 26px;font-size:13px}
+.a .band i{color:#F6C445;font-style:normal}
+/* Direction B */
+.b .hero{background-color:#F1EADB;color:#1C2E4A;background-image:linear-gradient(#9DB3CF55 1px,transparent 1px),linear-gradient(90deg,#9DB3CF55 1px,transparent 1px);background-size:22px 22px}
+.b h2{font-family:Fraunces,serif;font-weight:600;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(38px,5.2vw,66px)}
+.b h2 em{font-style:italic;color:#B8322A}
+.b .pill.p{background:#B8322A;color:#fff}.b .pill.s{border:1.5px dashed #1C2E4A}
+.b .hero{font-family:"Work Sans",sans-serif}
+/* Direction C */
+.c .hero{background:#fff;color:#0E1B3D;font-family:Inter,sans-serif}
+.c h2{font-family:"Big Shoulders Display",sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(46px,6.4vw,84px);letter-spacing:.005em}
+.c h2 em{font-style:normal;color:#C9430F}
+.c .pill.p{background:#C9430F;color:#fff}.c .pill.s{background:#0E1B3D;color:#E9FF46}
+.c .num{position:absolute;left:-8px;bottom:-34px;font:900 220px/1 "Big Shoulders Display",sans-serif;color:#0E1B3D10;pointer-events:none}
+@media(max-width:860px){.dir{grid-template-columns:minmax(0,1fr)}.toque{width:min(40%,200px);top:56%}}
+@media(max-width:600px){.nav span:not(.pill){display:none}.hero{min-height:460px}.toque{position:relative;right:auto;top:auto;translate:none;width:52%;margin:10px auto 0;display:block}.hero .sous{max-width:none}}
+@media (prefers-reduced-motion:no-preference){.toque .tourne{animation:t 8s ease-in-out infinite;transform-origin:130px 150px}@keyframes t{50%{transform:rotate(-4deg)}}}
+.nuancier{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px}.nuancier p{margin:0 0 12px}.sw30{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px}.sw30 i{display:block;aspect-ratio:1/1.4;border-radius:5px;border:1px solid #0002}@media(max-width:600px){.sw30{grid-template-columns:repeat(10,minmax(0,1fr))}}
+footer{max-width:1280px;margin:auto;padding:0 max(5vw,16px) 48px;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Olana Créations : trois directions pour la maquette</h1>
+  <p>Chaque carte montre le premier écran de l'accueil dans sa palette et ses polices, puis la fiche de la direction. Les toques sont dessinées en code (le configurateur de la maquette fonctionnera ainsi) ; les vraies photos de vos produits viendront du zip.</p>
+</header>
+<main>
+<section class="nuancier"><p><b>Votre nuancier, tel qu'il est sur votre site :</b> 30 coloris numérotés, et les pièces n° 1, 2, 3 de chaque modèle. C'est la matière du configurateur, dans les trois directions.</p><div class="sw30"><i style="background:#000000" title="19 Noir"></i><i style="background:#2D3035" title="45 Gris anthracite"></i><i style="background:#66696E" title="17 Gris titanium"></i><i style="background:#BEBFC1" title="28 Gris perle"></i><i style="background:#FFFFFF" title="18 Blanc"></i><i style="background:#1C2147" title="9 Bleu marine"></i><i style="background:#010B84" title="24 Bleu de Prusse"></i><i style="background:#096DC2" title="40 Bleu Caraïbes"></i><i style="background:#18B0D5" title="29 Bleu turquoise"></i><i style="background:#4C9CD1" title="32 Bleu azur"></i><i style="background:#80B1D1" title="4 Bleu ciel"></i><i style="background:#E5C5DD" title="38 Lilas pâle"></i><i style="background:#4F0AA3" title="34 Violet"></i><i style="background:#391E2D" title="14 Prune"></i><i style="background:#012E1A" title="23 Vert bouteille"></i><i style="background:#76A636" title="42 Vert pistache"></i><i style="background:#8EC60D" title="46 Vert pomme"></i><i style="background:#C8AA74" title="15 Beige"></i><i style="background:#5F6736" title="39 Brindille"></i><i style="background:#4B2C0F" title="22 Marron"></i><i style="background:#2B1102" title="39 Brun"></i><i style="background:#4C0611" title="10 Bordeaux foncé"></i><i style="background:#370101" title="13 Lie de vin"></i><i style="background:#77031A" title="1 Bordeaux"></i><i style="background:#D61477" title="35 Rose fuchsia"></i><i style="background:#F976AC" title="37 Rose malabar"></i><i style="background:#FE0000" title="3 Rouge"></i><i style="background:#E62D01" title="44 Orange Fanta"></i><i style="background:#F26D20" title="5 Orange potiron"></i><i style="background:#FFFF01" title="6 Jaune"></i></div></section>
+
+
+<article class="dir a">
+  <div class="hero">
+    <div class="nav"><b>Olana Créations</b><span>Boutique · Clubs &amp; écoles · L'atelier · Contact</span><span class="pill p">Panier</span></div>
+    <div>
+      <h2>Prêt-à-<br><em>Imaginer</em></h2>
+      <p class="sous">Toques, casaques et couvre-casques confectionnés sur commande dans notre atelier du 11e.</p>
+      <span class="pill p">Imaginer ma toque</span> <span class="pill s">Voir la boutique</span>
+      <p class="info">Prénom imprimé offert · livraison en 7 jours ouvrables</p>
+    </div>
+    <svg class="toque" viewBox="0 0 260 260" aria-hidden="true"><g class="tourne">
+      <path d="M30 170 Q30 40 130 40 Q230 40 230 170 Z" fill="#C8262B"/>
+      <path d="M130 40 Q95 60 88 170 L130 170 Z" fill="#F6C445"/><path d="M130 40 Q190 55 200 170 L172 170 Q168 62 130 40Z" fill="#F6C445"/>
+      <path d="M130 40 Q95 60 88 170 M130 40 Q168 62 172 170" stroke="#0F3B2E" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+      <path d="M118 96 l7 14 15 2 -11 10 3 15 -14-7 -14 7 3-15 -11-10 15-2z" fill="#fff"/>
+      <path d="M22 170 Q130 192 238 170 L238 180 Q130 206 22 180Z" fill="#0F3B2E"/>
+      <path d="M70 182 Q130 222 190 182 Q130 200 70 182Z" fill="#0F3B2E"/><circle cx="130" cy="38" r="9" fill="#0F3B2E"/></g></svg>
+    <div class="band">Équipe de France, championne du monde 2015, en toque <i>Top Star</i></div>
+  </div>
+  <div class="fiche">
+    <h3>A · Prêt-à-Imaginer <span class="reco">Recommandé</span></h3>
+    <p class="amb">Les couleurs de casaque : un fond blanc craie très calme pour que vos toques fassent tout le spectacle, un vert paddock pour les bandes, un rouge casaque pour les boutons. Ludique, net, sportif.</p>
+    <div class="sw">
+      <div style="background:#FAF7F0;color:#0F3B2E"><b>Blanc craie</b>#FAF7F0 · fond</div>
+      <div style="background:#0F3B2E;color:#FAF7F0"><b>Vert paddock</b>#0F3B2E · texte, second fond</div>
+      <div style="background:#C8262B;color:#fff"><b>Rouge casaque</b>#C8262B · boutons, blanc 5,6:1</div>
+      <div style="background:#F6C445;color:#0F3B2E"><b>Jaune étoile</b>#F6C445 · étoiles seulement</div>
+    </div>
+    <dl>
+      <dt>Polices</dt><dd>Anybody large et grasse (titres), un mot en Instrument Serif italique, Figtree (texte)</dd>
+      <dt>L'idée</dt><dd>Votre accroche : on imagine sa toque. Un configurateur sur l'accueil avec votre vrai nuancier : motif, couleurs des pièces 1 et 2, visière, prénom, prix en direct, panier. Vos toques détourées flottent sur le fond.</dd>
+      <dt>Intro</dt><dd>Les quartiers de la toque arrivent et se cousent, son motif passe d'Étoile à Vague à Quartiers, puis la page s'ouvre en cercle depuis elle.</dd>
+      <dt>Favorite</dt><dd>Niveau Cool Canyoning (ludique, outils utiles) et Lemoy (vitrine de produits claire).</dd>
+    </dl>
+    <ol>
+      <li>Ouverture : titre géant, toque qui change de motif</li>
+      <li>Trois univers en éventail : cavaliers, cyclistes, skieurs</li>
+      <li>Imaginez votre toque (configurateur, fond vert)</li>
+      <li>Collection en rangée qui glisse, Tradition et Olana</li>
+      <li>Nouveautés : Flex Star qui s'étoile, Sublimation</li>
+      <li>Clubs et écoles : devis, références, 20 pièces minimum</li>
+      <li>L'atelier d'Anna Sokolska, ouvert maintenant</li>
+      <li>Appel final et pied de page</li>
+    </ol>
+  </div>
+</article>
+
+<article class="dir b">
+  <div class="hero">
+    <div class="nav"><b>Olana Créations</b><span>Boutique · Clubs &amp; écoles · L'atelier · Contact</span><span class="pill p">Panier</span></div>
+    <div>
+      <h2>Prêt-à-<br><em>Imaginer</em></h2>
+      <p class="sous">Chaque toque est coupée et cousue à la main, sur commande, rue Richard Lenoir.</p>
+      <span class="pill p">Imaginer ma toque</span> <span class="pill s">L'atelier</span>
+      <p class="info">Atelier ouvert du mercredi au samedi</p>
+    </div>
+    <svg class="toque" viewBox="0 0 260 260" aria-hidden="true"><g class="tourne">
+      <path d="M40 160 Q44 60 118 48 L112 160Z" fill="#fff" stroke="#1C2E4A" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <path d="M134 44 Q216 52 222 160 L140 160Z" fill="#B8322A" stroke="#1C2E4A" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <path d="M60 120 L96 120 M160 100 l40 0" stroke="#1C2E4A" stroke-width="1.5"/>
+      <path d="M30 180 Q130 200 230 180 L230 196 Q130 220 30 196Z" fill="#1C2E4A"/>
+      <circle cx="126" cy="34" r="8" fill="#B8322A"/><path d="M20 230 L240 230" stroke="#B8322A" stroke-width="2" stroke-dasharray="2 6"/></g></svg>
+  </div>
+  <div class="fiche">
+    <h3>B · Le patron de couture</h3>
+    <p class="amb">L'atelier d'abord : un papier patron quadrillé, le bleu de Prusse des tracés, le rouge de la craie de tailleur. Plus élégant et artisanal, la haute couture et le costume de scène d'Anna mis en avant.</p>
+    <div class="sw">
+      <div style="background:#F1EADB;color:#1C2E4A"><b>Papier patron</b>#F1EADB · fond</div>
+      <div style="background:#1C2E4A;color:#F1EADB"><b>Bleu de Prusse</b>#1C2E4A · texte, second fond</div>
+      <div style="background:#B8322A;color:#fff"><b>Craie rouge</b>#B8322A · boutons, blanc 6:1</div>
+      <div style="background:#9DB3CF;color:#1C2E4A"><b>Quadrillage</b>#9DB3CF · traits seulement</div>
+    </div>
+    <dl>
+      <dt>Polices</dt><dd>Fraunces douce (titres, italique pour un mot), Work Sans (texte)</dd>
+      <dt>L'idée</dt><dd>La table de coupe : la toque se monte à partir de ses vraies pièces de patron (dos, devant, pièces 1, 2, 3, déjà sur votre site), les titres se cousent au fil rouge, un nuancier de tissus à toucher.</dd>
+      <dt>Intro</dt><dd>Les pièces du patron se découpent le long des pointillés, se rapprochent et se cousent en toque.</dd>
+      <dt>Favorite</dt><dd>Niveau Agence AE (savoir-faire, matière) et Cirenza (éditorial clair).</dd>
+    </dl>
+    <ol>
+      <li>Ouverture : patron qui devient toque, titre cousu</li>
+      <li>Anna Sokolska et l'atelier, grande photo</li>
+      <li>Nuancier : une trentaine de coloris à faire défiler</li>
+      <li>La table de coupe (configurateur)</li>
+      <li>Boutique par univers</li>
+      <li>Style &amp; couture : costumes de scène</li>
+      <li>Clubs et écoles</li>
+      <li>Appel final et pied de page</li>
+    </ol>
+  </div>
+</article>
+
+<article class="dir c">
+  <div class="hero">
+    <div class="nav"><b>Olana Créations</b><span>Boutique · Clubs &amp; écoles · L'atelier · Contact</span><span class="pill p">Panier</span></div>
+    <div>
+      <h2>Prêt-à-<br><em>Imaginer</em></h2>
+      <p class="sous">Toques de cross, dossards, couvre-casques de vélo et de ski. Faits pour être vus.</p>
+      <span class="pill p">Imaginer ma toque</span> <span class="pill s">Devis club</span>
+      <p class="info">Dès 20 couvre-casques ski, logo imprimé compris</p>
+    </div>
+    <svg class="toque" viewBox="0 0 260 260" aria-hidden="true"><g class="tourne">
+      <path d="M30 170 Q30 40 130 40 Q230 40 230 170 Z" fill="#0E1B3D"/>
+      <path d="M58 170 Q60 70 100 52 L114 50 Q84 80 84 170Z M176 170 Q176 80 146 50 L160 52 Q200 70 202 170Z" fill="#E9FF46"/>
+      <path d="M22 170 Q130 192 238 170 L238 182 Q130 206 22 182Z" fill="#C9430F"/>
+      <text x="130" y="132" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="54" fill="#fff">07</text></g></svg>
+  </div>
+  <div class="fiche">
+    <h3>C · Ligne de départ</h3>
+    <p class="amb">Le sport et la visibilité : blanc franc, bleu nuit, orange de sécurité et jaune réfléchissant. Grandes capitales condensées comme des numéros de dossard, énergie de course.</p>
+    <div class="sw">
+      <div style="background:#fff;color:#0E1B3D"><b>Blanc</b>#FFFFFF · fond</div>
+      <div style="background:#0E1B3D;color:#fff"><b>Bleu nuit</b>#0E1B3D · texte, second fond</div>
+      <div style="background:#C9430F;color:#fff"><b>Orange sécurité</b>#C9430F · boutons, blanc 4,9:1</div>
+      <div style="background:#E9FF46;color:#0E1B3D"><b>Réfléchissant</b>#E9FF46 · sur bleu nuit seulement</div>
+    </div>
+    <dl>
+      <dt>Polices</dt><dd>Big Shoulders Display (titres en capitales), Inter (texte)</dd>
+      <dt>L'idée</dt><dd>Chaque univers porte son dossard ; la bande réfléchissante s'allume au passage de la lumière.</dd>
+      <dt>Intro</dt><dd>Compte à rebours 3, 2, 1, les toques passent comme une ligne de cavaliers, le titre s'arrête sur la ligne.</dd>
+      <dt>Favorite</dt><dd>Niveau Fit-Tri (un seul système, outils) et Efficience Triathlon.</dd>
+    </dl>
+    <ol>
+      <li>Ouverture : départ, titre en capitales géantes</li>
+      <li>Trois dossards : cavaliers, cyclistes, skieurs</li>
+      <li>Configurateur de toque</li>
+      <li>Visibilité de nuit : la bande qui s'allume</li>
+      <li>Clubs et écoles, références</li>
+      <li>Collection et nouveautés</li>
+      <li>L'atelier</li>
+      <li>Appel final et pied de page</li>
+    </ol>
+  </div>
+</article>
+</main>
+<footer>Contrastes mesurés selon les règles WCAG. Aucune donnée inventée : les textes viennent du site actuel.</footer>
+</body>
+</html>

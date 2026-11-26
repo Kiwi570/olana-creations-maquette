@@ -1,0 +1,37 @@
+[
+ {
+  "source": "recu/grok/g-tissus.jpg",
+  "nom": "tissus",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "L'atelier",
+  "emplacement": "section « Les tissus »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close view of workshop shelves with neatly folded technical stretch jersey fabrics stacked by colour like a colour chart, from black and greys through blues, greens, pinks and reds to oranges and bright yellow, slight satin sheen on the fabric, no finished garment, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/g-table-coupe.jpg",
+  "nom": "table-coupe",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": true,
+  "zone_texte": "droite",
+  "page": "L'atelier",
+  "emplacement": "section « Du patron à la toque »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Top-down view of a pale wooden cutting table: curved paper pattern pieces marked with dotted lines and small notches, two freshly cut panels of glossy red and yellow stretch fabric, a flat piece of tailor's chalk, a few steel pins and a pair of fabric scissors, nothing sewn or assembled, the right third of the table left empty"
+ },
+ {
+  "source": "recu/grok/g-bobines.jpg",
+  "nom": "bobines",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Contact",
+  "emplacement": "ouverture, à côté des horaires",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A wall rack of sewing thread cones in a full spectrum of saturated colours, arranged in tidy rows, crisp in the centre and softly out of focus towards the edges, shallow depth of field, nobody in the frame"
+ }
+]

@@ -1,0 +1,7788 @@
+{
+  "dossier": "/home/claude/projet/olana-creations-maquette/recu",
+  "date": "2026-11-26T10:04:44.164Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg",
+    "planche-5.jpg",
+    "planche-6.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "olana-creations.jpg",
+      "ecarter": "atelier-machine.jpg",
+      "type": "quasi-doublon",
+      "distance": 2,
+      "ressemblance": 0.93
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 381,
+      "ratio": "5.25",
+      "ratio_valeur": 5.249,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 143520,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 14.3,
+        "l": 50,
+        "h": 71.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        26,
+        51
+      ],
+      "cadrage_css": "26% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 70.2,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "90d8d4743a1ade9a",
+      "drapeaux": [
+        "logo",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "olana-creations.jpg",
+      "nom": "olana-creations",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1029,
+      "ratio": "1.94",
+      "ratio_valeur": 1.944,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 258275,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 94.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        40
+      ],
+      "cadrage_css": "50% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 25.8,
+        "bruit": 0.64,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "25a6e667531363c1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "toque-top-star.jpg",
+      "nom": "toque-top-star",
+      "drapeau": "autre",
+      "largeur": 450,
+      "hauteur": 400,
+      "ratio": "1.13",
+      "ratio_valeur": 1.125,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 94160,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 10.3,
+        "l": 100,
+        "h": 86.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        58
+      ],
+      "cadrage_css": "53% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        }
+      ],
+      "qualite": {
+        "nettete": 52.5,
+        "bruit": 1.25,
+        "compression": 1.17,
+        "faible": true,
+        "raisons": [
+          "450 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2fcc8d67f1b15c5c",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "loic-velo-rouge.jpg",
+      "nom": "loic-velo-rouge",
+      "drapeau": "autre",
+      "largeur": 426,
+      "hauteur": 400,
+      "ratio": "1.07",
+      "ratio_valeur": 1.065,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 117700,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        40
+      ],
+      "cadrage_css": "60% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 40.7,
+        "bruit": 1.39,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "426 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2fb2666f2f0f5397",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "toque-top-star-2.jpg",
+      "nom": "toque-top-star-2",
+      "drapeau": "autre",
+      "largeur": 426,
+      "hauteur": 400,
+      "ratio": "1.07",
+      "ratio_valeur": 1.065,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 80945,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 90.6,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        36
+      ],
+      "cadrage_css": "42% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 80.2,
+        "bruit": 1.47,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "426 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4c8c87ad16766666",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-ski.jpg",
+      "nom": "couvre-casque-ski",
+      "drapeau": "autre",
+      "largeur": 426,
+      "hauteur": 400,
+      "ratio": "1.07",
+      "ratio_valeur": 1.065,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 77099,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 10,
+        "l": 100,
+        "h": 90,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        65
+      ],
+      "cadrage_css": "49% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 36.9,
+        "bruit": 1.11,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "426 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "040603d3c34392e3",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-ski-piste.jpg",
+      "nom": "couvre-casque-ski-piste",
+      "drapeau": "autre",
+      "largeur": 426,
+      "hauteur": 400,
+      "ratio": "1.07",
+      "ratio_valeur": 1.065,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 98191,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        54
+      ],
+      "cadrage_css": "45% 54%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 47,
+        "bruit": 1.3,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "426 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a4074785ad8d960e",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "toque-vague.jpg",
+      "nom": "toque-vague",
+      "drapeau": "autre",
+      "largeur": 404,
+      "hauteur": 404,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 90057,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        43
+      ],
+      "cadrage_css": "52% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 43.1,
+        "bruit": 1.23,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "404 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "e3d39d2de5e5f667",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casques-ski.jpg",
+      "nom": "couvre-casques-ski",
+      "drapeau": "autre",
+      "largeur": 404,
+      "hauteur": 404,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 257761,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 71.7,
+        "bruit": 2.23,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "404 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5b9b31b1341e1a13",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "olana-creations-2.jpg",
+      "nom": "olana-creations-2",
+      "drapeau": "autre",
+      "largeur": 789,
+      "hauteur": 578,
+      "ratio": "4:3",
+      "ratio_valeur": 1.365,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 508381,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 8.3,
+        "l": 100,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        52
+      ],
+      "cadrage_css": "41% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 163,
+        "bruit": 1.48,
+        "compression": 0.95,
+        "faible": true,
+        "raisons": [
+          "789 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "981873f1e5e163e7",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "olana-creations-3.jpg",
+      "nom": "olana-creations-3",
+      "drapeau": "autre",
+      "largeur": 567,
+      "hauteur": 206,
+      "ratio": "2.75",
+      "ratio_valeur": 2.752,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 71653,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 8.3,
+        "l": 96.9,
+        "h": 83.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        56
+      ],
+      "cadrage_css": "44% 56%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 39.3,
+        "bruit": 0.5,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "567 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "92d2d2f232529224",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "athanor.jpg",
+      "nom": "athanor",
+      "drapeau": "autre",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 152406,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 50.8,
+        "bruit": 1.35,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ec6dc6d080c04470",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "veste-vintage.jpg",
+      "nom": "veste-vintage",
+      "drapeau": "autre",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 183821,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.8,
+        "l": 100,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        48
+      ],
+      "cadrage_css": "49% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 69.6,
+        "bruit": 2.13,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2f6f3de86d3eba76",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "christophe-aleveque.jpg",
+      "nom": "christophe-aleveque",
+      "drapeau": "autre",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 166481,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 0,
+        "l": 71.9,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        44
+      ],
+      "cadrage_css": "32% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 67.8,
+        "bruit": 0.46,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c4c45839343c7c42",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sublimation.jpg",
+      "nom": "sublimation",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 134898,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 87.5,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        47
+      ],
+      "cadrage_css": "47% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 22.4,
+        "bruit": 0.43,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8d16270717178e8e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "fleche.jpg",
+      "nom": "fleche",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 65772,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 4.8,
+        "l": 75,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        49
+      ],
+      "cadrage_css": "45% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 29.9,
+        "bruit": 0.47,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4d9e1f3f3f1b17b6",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "fleche-2.jpg",
+      "nom": "fleche-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 111005,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        46
+      ],
+      "cadrage_css": "47% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.88,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5307074fc9cf5e1e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni.jpg",
+      "nom": "uni",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 102907,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.8,
+        "l": 93.8,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 24.8,
+        "bruit": 0.32,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8e06070393978626",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "piste.jpg",
+      "nom": "piste",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 118353,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 4.8,
+        "l": 59.4,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        49
+      ],
+      "cadrage_css": "58% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 24.1,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0687230383872616",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-2.jpg",
+      "nom": "uni-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 171422,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        54
+      ],
+      "cadrage_css": "51% 54%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 38.2,
+        "bruit": 0.66,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "33738e868797864d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "double-piste.jpg",
+      "nom": "double-piste",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 109370,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 4.8,
+        "l": 62.5,
+        "h": 85.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 31.3,
+        "bruit": 0.4,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2626333317333232",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sublimation-2.jpg",
+      "nom": "sublimation-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 210693,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        49
+      ],
+      "cadrage_css": "49% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 37.9,
+        "bruit": 0.91,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "3333336266261696",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "piste-2.jpg",
+      "nom": "piste-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 202287,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        48
+      ],
+      "cadrage_css": "53% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 33.5,
+        "bruit": 0.75,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1d9e0f4f06575256",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "elite.jpg",
+      "nom": "elite",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 115575,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 0,
+        "l": 65.6,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        48
+      ],
+      "cadrage_css": "47% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 22.9,
+        "bruit": 0.37,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9e3f3f2f3f1e9d4d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "elite-2.jpg",
+      "nom": "elite-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 179145,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        47
+      ],
+      "cadrage_css": "44% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 34.5,
+        "bruit": 0.64,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "71f3e6575b065e4b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pros.jpg",
+      "nom": "pros",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 125643,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 65.6,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        45
+      ],
+      "cadrage_css": "56% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 33.2,
+        "bruit": 0.43,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8e1703272626070b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sillon.jpg",
+      "nom": "sillon",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 131833,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 68.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        45
+      ],
+      "cadrage_css": "50% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 33.5,
+        "bruit": 0.56,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8e9b1b3333233333",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pros-2.jpg",
+      "nom": "pros-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 158672,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 34.4,
+        "bruit": 0.65,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "31717059191e2d2d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sillon-2.jpg",
+      "nom": "sillon-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 195153,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        46
+      ],
+      "cadrage_css": "44% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 33.6,
+        "bruit": 0.71,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "3375d4d65616964d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "double-piste-2.jpg",
+      "nom": "double-piste-2",
+      "drapeau": "produit",
+      "largeur": 603,
+      "hauteur": 432,
+      "ratio": "1.4",
+      "ratio_valeur": 1.396,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 170452,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        54
+      ],
+      "cadrage_css": "53% 54%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 30.3,
+        "bruit": 0.77,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "603 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "33159ca929634b4b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casques-ski-2.jpg",
+      "nom": "couvre-casques-ski-2",
+      "drapeau": "autre",
+      "largeur": 1056,
+      "hauteur": 148,
+      "ratio": "7.14",
+      "ratio_valeur": 7.135,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 50427,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 96.9,
+        "h": 80,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        53
+      ],
+      "cadrage_css": "57% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 33.1,
+        "bruit": 0.88,
+        "compression": 1.15,
+        "faible": true,
+        "raisons": [
+          "1056 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c181e0c4a4e4bc3c",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-pirania.jpg",
+      "nom": "couvre-casque-pirania",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 111927,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 30.2,
+        "bruit": 0.7,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5374f4e3ebed6dbd",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-pirania-2.jpg",
+      "nom": "couvre-casque-pirania-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 85561,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 93.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        52
+      ],
+      "cadrage_css": "51% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 33.1,
+        "bruit": 0.44,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0d969633336d0f0e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-gentil-poisson.jpg",
+      "nom": "couvre-casque-gentil-poisson",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 70795,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 9.5,
+        "l": 78.1,
+        "h": 71.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 32.4,
+        "bruit": 0.46,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0c8eae121307865b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-gentil-poisson-2.jpg",
+      "nom": "couvre-casque-gentil-poisson-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 98301,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 9.5,
+        "l": 90.6,
+        "h": 71.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 32.8,
+        "bruit": 0.76,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9d36775d5d3497b3",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-coccinelle.jpg",
+      "nom": "couvre-casque-coccinelle",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 56360,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 4.8,
+        "l": 59.4,
+        "h": 85.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        58
+      ],
+      "cadrage_css": "52% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 38,
+        "bruit": 0.3,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "32b6968687139786",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-chauve-souris.jpg",
+      "nom": "couvre-casque-chauve-souris",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 73545,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 4.8,
+        "l": 84.4,
+        "h": 81,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        45
+      ],
+      "cadrage_css": "54% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 35.2,
+        "bruit": 0.46,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "465313371b9b9695",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-abeille.jpg",
+      "nom": "couvre-casque-abeille",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 58011,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 0,
+        "l": 59.4,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        59
+      ],
+      "cadrage_css": "51% 59%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 29.9,
+        "bruit": 0.34,
+        "compression": 1.17,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "36b5958f97179797",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-abeille-2.jpg",
+      "nom": "couvre-casque-abeille-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 88140,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 38,
+        "bruit": 0.6,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ec5c35a5716365a3",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-coccinelle-2.jpg",
+      "nom": "couvre-casque-coccinelle-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 81841,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.5,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2626161797192565",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casque-chauve-souris-2.jpg",
+      "nom": "couvre-casque-chauve-souris-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 87502,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 33.4,
+        "bruit": 0.64,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "17554e4e1d3d35b1",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couvre-casques-mascottes-velo.jpg",
+      "nom": "couvre-casques-mascottes-velo",
+      "drapeau": "autre",
+      "largeur": 1401,
+      "hauteur": 204,
+      "ratio": "6.87",
+      "ratio_valeur": 6.868,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 79368,
+      "transparence": false,
+      "sujet": {
+        "x": 40.6,
+        "y": 0,
+        "l": 53.1,
+        "h": 80,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        38
+      ],
+      "cadrage_css": "63% 38%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 7.9,
+        "bruit": 0.53,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "1a1b0a86461613d3",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "toques-casaques-dossards-equitation.jpg",
+      "nom": "toques-casaques-dossards-equitation",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 296,
+      "ratio": "6.76",
+      "ratio_valeur": 6.757,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 142445,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 93.8,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        41
+      ],
+      "cadrage_css": "60% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 49.1,
+        "bruit": 1.46,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "31311d3515393939",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "dossard-couleur.jpg",
+      "nom": "dossard-couleur",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 63458,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 4.8,
+        "l": 46.9,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        43
+      ],
+      "cadrage_css": "45% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 45.2,
+        "bruit": 0.34,
+        "compression": 0.92,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1c14169e9e8c9d9d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dossard-couleur-2.jpg",
+      "nom": "dossard-couleur-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 125593,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        42
+      ],
+      "cadrage_css": "49% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 62.1,
+        "bruit": 0.9,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "67725a49696d3139",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dossard-noir.jpg",
+      "nom": "dossard-noir",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 51352,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 0,
+        "l": 53.1,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        45
+      ],
+      "cadrage_css": "52% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 39.2,
+        "bruit": 0.32,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4c464e8f9686969e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-tradition.jpg",
+      "nom": "uni-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 173118,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        45
+      ],
+      "cadrage_css": "53% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 22,
+        "bruit": 0.66,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "33737171797b7333",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-tradition-2.jpg",
+      "nom": "uni-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 108353,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 93.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 23.9,
+        "bruit": 0.48,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e8f93931b171e1d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "6-quartiers-tradition.jpg",
+      "nom": "6-quartiers-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 130080,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 93.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        51
+      ],
+      "cadrage_css": "54% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.63,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9d3d4e4703030706",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dossard-noir-2.jpg",
+      "nom": "dossard-noir-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 50324,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 4.8,
+        "l": 46.9,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        50
+      ],
+      "cadrage_css": "46% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 35.1,
+        "bruit": 0.29,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "06949d8d9d9e968c",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "6-quartiers-tradition-2.jpg",
+      "nom": "6-quartiers-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 167692,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        47
+      ],
+      "cadrage_css": "50% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 25.2,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9b1b392d3d0d8f8c",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "etoile-tradition.jpg",
+      "nom": "etoile-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 55854,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 0,
+        "l": 53.1,
+        "h": 85.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        41
+      ],
+      "cadrage_css": "53% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 23,
+        "bruit": 0.32,
+        "compression": 1.17,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "46468f8b9e868e0d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "etoile-tradition-2.jpg",
+      "nom": "etoile-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 89426,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        44
+      ],
+      "cadrage_css": "54% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 25.9,
+        "bruit": 0.59,
+        "compression": 1.15,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1b192d2d35113133",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "4-quartiers-tradition.jpg",
+      "nom": "4-quartiers-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 108161,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 4.8,
+        "l": 65.6,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        51
+      ],
+      "cadrage_css": "53% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 22.7,
+        "bruit": 0.5,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8d0e2637139b4726",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "oxer-tradition.jpg",
+      "nom": "oxer-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 137239,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        52
+      ],
+      "cadrage_css": "51% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 0.73,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e9393232727270e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "saturne-tradition.jpg",
+      "nom": "saturne-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 166011,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        51
+      ],
+      "cadrage_css": "54% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 27,
+        "bruit": 0.65,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "351a1b9565333039",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "oxer-tradition-2.jpg",
+      "nom": "oxer-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 168047,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        48
+      ],
+      "cadrage_css": "48% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 22.6,
+        "bruit": 0.68,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "191b0f9d1f1e1b9b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "saturne-tradition-2.jpg",
+      "nom": "saturne-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 134822,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 65.6,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        53
+      ],
+      "cadrage_css": "51% 53%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 23.2,
+        "bruit": 0.6,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e87938303332e1d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "rayures-tradition.jpg",
+      "nom": "rayures-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 146540,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        51
+      ],
+      "cadrage_css": "52% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 22.1,
+        "bruit": 0.76,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9d0e263717171b07",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "rayures-tradition-2.jpg",
+      "nom": "rayures-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 200291,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 29.2,
+        "bruit": 0.93,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a72b331b1b2b2f3f",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-tradition.jpg",
+      "nom": "flex-star-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 141418,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.45,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e97930313272e1d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "top-star-tradition.jpg",
+      "nom": "top-star-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 75155,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        52
+      ],
+      "cadrage_css": "52% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 27.1,
+        "bruit": 0.55,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1e97232333232716",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-tradition-2.jpg",
+      "nom": "flex-star-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 204321,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        52
+      ],
+      "cadrage_css": "65% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 26.3,
+        "bruit": 0.85,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4f4b83e367636776",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "top-star-tradition-2.jpg",
+      "nom": "top-star-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 98040,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 4.8,
+        "l": 93.8,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        59
+      ],
+      "cadrage_css": "57% 59%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 29.4,
+        "bruit": 0.71,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2327270d4f465707",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "4-quartiers-tradition-2.jpg",
+      "nom": "4-quartiers-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 176663,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        48
+      ],
+      "cadrage_css": "44% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 24.9,
+        "bruit": 0.78,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "533524445492614d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flip-star-tradition.jpg",
+      "nom": "flip-star-tradition",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 61335,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 93.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 23.2,
+        "bruit": 0.32,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8d16262626270307",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "saturne-olana.jpg",
+      "nom": "saturne-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 123617,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 62.5,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        49
+      ],
+      "cadrage_css": "47% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 0.44,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e96963636362616",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flasch-olana.jpg",
+      "nom": "flasch-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 68073,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 0,
+        "l": 81.3,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 33.1,
+        "bruit": 0.37,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "468b9397991b379e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flip-star-tradition-2.jpg",
+      "nom": "flip-star-tradition-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 87485,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        47
+      ],
+      "cadrage_css": "52% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 28.2,
+        "bruit": 0.54,
+        "compression": 1.17,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "232349a1a5d9190e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flasch-olana-2.jpg",
+      "nom": "flasch-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 86388,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        48
+      ],
+      "cadrage_css": "51% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 27,
+        "bruit": 0.6,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "395a7b7179198909",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "vici-olana.jpg",
+      "nom": "vici-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 98757,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 0,
+        "l": 59.4,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        50
+      ],
+      "cadrage_css": "45% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 18.7,
+        "bruit": 0.34,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8d9e9e161e1e0d9d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-olana.jpg",
+      "nom": "uni-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 95627,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 68.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 18.2,
+        "bruit": 0.27,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8d0e062626069606",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "vici-olana-2.jpg",
+      "nom": "vici-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 162738,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        48
+      ],
+      "cadrage_css": "51% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 16.7,
+        "bruit": 0.49,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5191811009137373",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "vague-olana.jpg",
+      "nom": "vague-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 95575,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 21.9,
+        "bruit": 0.74,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "3a3b494d0d060e19",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "saturne-olana-2.jpg",
+      "nom": "saturne-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 170314,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        48
+      ],
+      "cadrage_css": "46% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 27.4,
+        "bruit": 0.61,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "317b5f77b71d2d1d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "rayures-olana.jpg",
+      "nom": "rayures-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 126931,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 17.3,
+        "bruit": 0.4,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8d1637131b3b0f83",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-olana-2.jpg",
+      "nom": "uni-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 188106,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        48
+      ],
+      "cadrage_css": "53% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 21.6,
+        "bruit": 0.93,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "131139212100051d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "rayures-olana-2.jpg",
+      "nom": "rayures-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 171147,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 22.6,
+        "bruit": 0.62,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6d767663656567a1",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "vague-olana-2.jpg",
+      "nom": "vague-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 67712,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 25.4,
+        "bruit": 0.52,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4687838303032f1d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "fleche-olana.jpg",
+      "nom": "fleche-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 96856,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 21.4,
+        "bruit": 0.65,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "315b5b1939044647",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "etoile-olana.jpg",
+      "nom": "etoile-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 176639,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        48
+      ],
+      "cadrage_css": "55% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 19.6,
+        "bruit": 0.71,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "133b1d5f57071231",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "etoile-olana-2.jpg",
+      "nom": "etoile-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 55127,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 4.8,
+        "l": 62.5,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        51
+      ],
+      "cadrage_css": "52% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 22.9,
+        "bruit": 0.32,
+        "compression": 1.21,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2d4e97979707068d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "6-quarts-olana.jpg",
+      "nom": "6-quarts-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 92574,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 93.8,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 9.8,
+        "bruit": 0.24,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e8e1b1f0f0e0e1b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "fleche-olana-2.jpg",
+      "nom": "fleche-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 103279,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 4.8,
+        "l": 53.1,
+        "h": 85.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        55
+      ],
+      "cadrage_css": "60% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 14.3,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "46078b8383878646",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "spirale-olana.jpg",
+      "nom": "spirale-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 180296,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 22.8,
+        "bruit": 0.7,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "713135a43953074d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "6-quarts-olana-2.jpg",
+      "nom": "6-quarts-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 144825,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 17.8,
+        "bruit": 0.46,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "36396f4b59190919",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "spirale-olana-2.jpg",
+      "nom": "spirale-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 95868,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 0,
+        "l": 46.9,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 18.9,
+        "bruit": 0.39,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4d8e969696868e4d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "bai-olana.jpg",
+      "nom": "bai-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 137723,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 90.6,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 19.5,
+        "bruit": 0.59,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "468393132b2b3f16",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "bai-olana-2.jpg",
+      "nom": "bai-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 164690,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        47
+      ],
+      "cadrage_css": "52% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 26.6,
+        "bruit": 0.53,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "31333339193b8726",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "javelot-olana.jpg",
+      "nom": "javelot-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 102836,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        46
+      ],
+      "cadrage_css": "55% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 0.77,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2d05351b12326451",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flip-star-olana.jpg",
+      "nom": "flip-star-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 60316,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 4.8,
+        "l": 81.3,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 31,
+        "bruit": 0.33,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "46478b9393170e9d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "javelot-olana-2.jpg",
+      "nom": "javelot-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 32195,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 0,
+        "l": 56.3,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        44
+      ],
+      "cadrage_css": "50% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.4,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e869f9b9b16268d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flip-star-olana-2.jpg",
+      "nom": "flip-star-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 95915,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        47
+      ],
+      "cadrage_css": "47% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 32.8,
+        "bruit": 0.64,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "111b2367475b3373",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-olana.jpg",
+      "nom": "flex-star-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 143113,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        50
+      ],
+      "cadrage_css": "51% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 25,
+        "bruit": 0.62,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e97930b1323271e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "top-star-olana.jpg",
+      "nom": "top-star-olana",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 59991,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 65.6,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        54
+      ],
+      "cadrage_css": "56% 54%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 28.3,
+        "bruit": 0.4,
+        "compression": 1.19,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e9383a303470e1d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "top-star-olana-2.jpg",
+      "nom": "top-star-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 181862,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        52
+      ],
+      "cadrage_css": "44% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 26.5,
+        "bruit": 0.73,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "46072b4b4b1b9a31",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-olana-2.jpg",
+      "nom": "flex-star-olana-2",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 201637,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        50
+      ],
+      "cadrage_css": "48% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 26.7,
+        "bruit": 0.94,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9b0531151117050d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sublimation-3.jpg",
+      "nom": "sublimation-3",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 157836,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.8,
+        "l": 93.8,
+        "h": 85.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        46
+      ],
+      "cadrage_css": "52% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 95.2,
+        "bruit": 0.67,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "193131193b3b3931",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-3.jpg",
+      "nom": "uni-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 77832,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 9.4,
+        "l": 93.8,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        57
+      ],
+      "cadrage_css": "51% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 46.2,
+        "bruit": 0.11,
+        "compression": 0.8,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0c0e4f2f29290f8e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "piste-3.jpg",
+      "nom": "piste-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 53967,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 31.3,
+        "l": 93.8,
+        "h": 56.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        64
+      ],
+      "cadrage_css": "51% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 46.3,
+        "bruit": 0.22,
+        "compression": 0.87,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0c0e97233333338e",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "double-piste-3.jpg",
+      "nom": "double-piste-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 54747,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 21.9,
+        "l": 93.8,
+        "h": 71.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        55
+      ],
+      "cadrage_css": "50% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 39.1,
+        "bruit": 0.32,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0e6933337133b64c",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "elite-3.jpg",
+      "nom": "elite-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 59303,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 9.4,
+        "l": 90.6,
+        "h": 84.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        63
+      ],
+      "cadrage_css": "52% 63%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 43.3,
+        "bruit": 0.31,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0c4f4d0f4d69696d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pros-3.jpg",
+      "nom": "pros-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 54237,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 6.3,
+        "l": 68.8,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 35.6,
+        "bruit": 0.25,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0c9696979696960c",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sillon-3.jpg",
+      "nom": "sillon-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 62783,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 9.4,
+        "l": 93.8,
+        "h": 84.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        59
+      ],
+      "cadrage_css": "52% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 48.9,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "080e0f4d4d69694d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dossard-couleur-3.jpg",
+      "nom": "dossard-couleur-3",
+      "drapeau": "produit",
+      "largeur": 1374,
+      "hauteur": 866,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 294063,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.8,
+        "l": 96.9,
+        "h": 90.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 58.7,
+        "bruit": 0.16,
+        "compression": 0.88,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "676766181c7b7b7b",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "dossard-couleur-4.jpg",
+      "nom": "dossard-couleur-4",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 124338,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        48
+      ],
+      "cadrage_css": "57% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 49.5,
+        "bruit": 0.87,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6949733111d14944",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dossard-couleur-5.jpg",
+      "nom": "dossard-couleur-5",
+      "drapeau": "produit",
+      "largeur": 573,
+      "hauteur": 360,
+      "ratio": "16:10",
+      "ratio_valeur": 1.592,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 56932,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 23.8,
+        "l": 81.3,
+        "h": 52.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        52
+      ],
+      "cadrage_css": "53% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 87.5,
+        "bruit": 0.47,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "573 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "51616f65654d4972",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "uni-tradition-3.jpg",
+      "nom": "uni-tradition-3",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 59196,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 9.5,
+        "l": 78.1,
+        "h": 76.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        40
+      ],
+      "cadrage_css": "37% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 40.2,
+        "bruit": 0.42,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9a1d3d2d1d151c98",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-tradition-3.jpg",
+      "nom": "flex-star-tradition-3",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 232825,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        48
+      ],
+      "cadrage_css": "49% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 22.2,
+        "bruit": 1.04,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0e0f0b171b1b1f07",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-tradition-4.jpg",
+      "nom": "flex-star-tradition-4",
+      "drapeau": "produit",
+      "largeur": 412,
+      "hauteur": 259,
+      "ratio": "16:10",
+      "ratio_valeur": 1.591,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 67507,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.8,
+        "l": 84.4,
+        "h": 85.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        52
+      ],
+      "cadrage_css": "54% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 102.7,
+        "bruit": 0.34,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "412 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "45455199991595c6",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "top-star-tradition-3.jpg",
+      "nom": "top-star-tradition-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 59193,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 3.1,
+        "l": 87.5,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        53
+      ],
+      "cadrage_css": "50% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        }
+      ],
+      "qualite": {
+        "nettete": 66.2,
+        "bruit": 0.29,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4d2b2b7133b29e4d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flasch-olana-3.jpg",
+      "nom": "flasch-olana-3",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 79794,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 26.5,
+        "bruit": 0.7,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4e8f9b1b1f2b271d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flasch-olana-4.jpg",
+      "nom": "flasch-olana-4",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 122764,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 14.3,
+        "l": 84.4,
+        "h": 76.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        53
+      ],
+      "cadrage_css": "53% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 49.3,
+        "bruit": 0.34,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "110d458f07074666",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "flex-star-olana-3.jpg",
+      "nom": "flex-star-olana-3",
+      "drapeau": "produit",
+      "largeur": 687,
+      "hauteur": 433,
+      "ratio": "16:10",
+      "ratio_valeur": 1.587,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 206038,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        48
+      ],
+      "cadrage_css": "46% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 0.73,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "687 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1b35757e7f495b39",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "top-star-olana-3.jpg",
+      "nom": "top-star-olana-3",
+      "drapeau": "produit",
+      "largeur": 497,
+      "hauteur": 497,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 50700,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 31.3,
+        "l": 84.4,
+        "h": 50,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        64
+      ],
+      "cadrage_css": "51% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 38.1,
+        "bruit": 0.25,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "497 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0c450d4d2933170c",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "atelier-machine.jpg",
+      "nom": "atelier-machine",
+      "drapeau": null,
+      "largeur": 1972,
+      "hauteur": 1001,
+      "ratio": "2:1",
+      "ratio_valeur": 1.97,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 419315,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 90.6,
+        "h": 88.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        36
+      ],
+      "cadrage_css": "50% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 25.8,
+        "bruit": 0.68,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "25a6e667531167c1",
+      "doublon_de": {
+        "fichier": "olana-creations.jpg",
+        "type": "quasi-doublon",
+        "distance": 2,
+        "ressemblance": 0.93
+      },
+      "drapeaux": [
+        "quasi-doublon de olana-creations.jpg"
+      ]
+    }
+  ]
+}

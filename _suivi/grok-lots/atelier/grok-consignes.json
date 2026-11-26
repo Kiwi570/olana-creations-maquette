@@ -1,0 +1,47 @@
+{
+  "client": "Olana Créations",
+  "activite": "artisanat",
+  "direction": "Prêt-à-Imaginer",
+  "date": "2026-11-26T09:55:40.903Z",
+  "images": [
+    {
+      "nom": "tissus",
+      "fichier": "g-tissus.jpg",
+      "page": "L'atelier",
+      "emplacement": "section « Les tissus »",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close view of workshop shelves with neatly folded technical stretch jersey fabrics stacked by colour like a colour chart, from black and greys through blues, greens, pinks and reds to oranges and bright yellow, slight satin sheen on the fabric, no finished garment, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Photorealistic editorial still life for a high-end craft workshop, lively, precise and warm mood, palette of chalk white, deep paddock green, casaque red and vivid accents of the full colour range, soft north window light from the left, tactile technical stretch jersey, tailor's chalk, paper pattern pieces and steel pins, set in a small bright sewing workshop in an old city courtyard building on a clear winter afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "table-coupe",
+      "fichier": "g-table-coupe.jpg",
+      "page": "L'atelier",
+      "emplacement": "section « Du patron à la toque »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of a pale wooden cutting table: curved paper pattern pieces marked with dotted lines and small notches, two freshly cut panels of glossy red and yellow stretch fabric, a flat piece of tailor's chalk, a few steel pins and a pair of fabric scissors, nothing sewn or assembled, the right third of the table left empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, lively, precise and warm mood, palette of chalk white, deep paddock green, casaque red and vivid accents of the full colour range, soft north window light from the left, tactile technical stretch jersey, tailor's chalk, paper pattern pieces and steel pins, set in a small bright sewing workshop in an old city courtyard building on a clear winter afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "bobines",
+      "fichier": "g-bobines.jpg",
+      "page": "Contact",
+      "emplacement": "ouverture, à côté des horaires",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A wall rack of sewing thread cones in a full spectrum of saturated colours, arranged in tidy rows, crisp in the centre and softly out of focus towards the edges, shallow depth of field, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Photorealistic editorial still life for a high-end craft workshop, lively, precise and warm mood, palette of chalk white, deep paddock green, casaque red and vivid accents of the full colour range, soft north window light from the left, tactile technical stretch jersey, tailor's chalk, paper pattern pieces and steel pins, set in a small bright sewing workshop in an old city courtyard building on a clear winter afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}
