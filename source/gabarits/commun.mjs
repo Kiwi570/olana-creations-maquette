@@ -60,8 +60,8 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      <a class="entete-icone" href="${c.url('boutique', 'catalogue')}" aria-label="${c.s('commun.rechercher')}" data-libelle="${c.libelle('boutique')}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
-      <a class="entete-icone entete-panier" href="${c.url('contact', 'formulaire', 'sujet=commande')}" data-panier-ouvrir data-envol-cible aria-label="${c.s('commun.panierOuvrir')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></a>
+      <a class="entete-icone" href="${c.url('boutique', 'recherche')}" aria-label="${c.s('commun.rechercher')}" data-libelle="${c.libelle('boutique')}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+      <button type="button" class="entete-icone entete-panier" data-panier-ouvrir data-envol-cible aria-label="${c.s('commun.panierOuvrir')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></button>
       ${c.site.actionEntete ? html`<a class="bouton entete-action" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
@@ -124,9 +124,16 @@ function pied(c) {
 
 function barre(c) {
   const a = c.site.actionEntete;
+  /* v2 : l'action de la barre suit la page (panier en boutique, devis chez les clubs, formulaire au contact). */
+  const k = c.page.cle;
+  let action;
+  if (k === 'boutique') action = html`<button type="button" class="bouton" data-panier-ouvrir>${c.t('commun.barrePanier')} <span class="barre-compte est-vide" data-panier-compte>0</span></button>`;
+  else if (k === 'clubs-et-ecoles') action = html`<a class="bouton" href="#devis">${c.t('commun.barreDevis')}</a>`;
+  else if (k === 'contact') action = html`<a class="bouton" href="#formulaire">${c.t('commun.barreEcrire')}</a>`;
+  else action = a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : '';
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+  ${action}
 </div>`;
 }
 
@@ -176,7 +183,7 @@ ${contenu}
 </main>
 ${pied(c)}
 ${barre(c)}
-<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":6.5,"tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
+<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"libelle_livraison":"Forfait selon poids et destination","tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
 </body>
 </html>`;
 }

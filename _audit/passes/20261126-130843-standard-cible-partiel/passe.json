@@ -1,0 +1,16 @@
+{
+ "id": "20261126-130843-standard-cible-partiel",
+ "date": "2026-11-26T13:12:38.237Z",
+ "niveau": "standard",
+ "pages": "/,/atelier,/boutique",
+ "etapes": [
+  "fichiers",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

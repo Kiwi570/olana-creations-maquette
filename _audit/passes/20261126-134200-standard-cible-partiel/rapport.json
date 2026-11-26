@@ -1,0 +1,61 @@
+{
+  "echecs": [],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#faq « Questions fréquentes Comment commander une ou plus »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#debut « CONTACT · PARIS 11E Venez nous voir Mercredi au ve »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    }
+  ],
+  "nonLances": [],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "mesures": 22,
+    "balayage": 2
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=2",
+    "Journal v2 : 2 étape(s) notée(s), 101 min de travail pour 135 min de budget, 2 min d’attente de l’utilisateur.",
+    "Journal : « audit UX, ludique, organisation et design (doc) » 74 min pour 45 prévues.",
+    "Audit standard : étapes lourdes sur /, /contact.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés."
+  ],
+  "grille": []
+}

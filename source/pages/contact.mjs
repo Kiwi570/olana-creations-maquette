@@ -39,9 +39,9 @@ export default (c) => {
 
 <section class="k-coords conteneur" id="coordonnees">
   <ul class="k-cartes" data-anime="cascade">
-    <li><p class="k-label">${c.t('contact.coords.adresse')}</p><p class="k-valeur">${c.site.contact.adresse}</p><a class="lien-fleche" href="${osm}" target="_blank" rel="noopener">${c.t('contact.coords.itineraire')}</a></li>
+    <li><p class="k-label">${c.t('contact.coords.adresse')}</p><p class="k-valeur">${c.site.contact.adresse}</p><p class="k-acces">${c.t('contact.coords.acces')}</p><a class="lien-fleche" href="${osm}" target="_blank" rel="noopener">${c.t('contact.coords.itineraire')}</a></li>
     <li><p class="k-label">${c.t('contact.coords.tel')}</p><p class="k-valeur"><a class="k-lien" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p><p>${c.t('contact.coords.rdv')}</p></li>
-    <li><p class="k-label">${c.t('contact.coords.email')}</p><p class="k-valeur courriel">${c.site.contact.email}</p></li>
+    <li><p class="k-label">${c.t('contact.coords.email')}</p><p class="k-valeur courriel"><a class="k-lien" href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p></li>
     <li><p class="k-label">${c.t('contact.coords.facebook')}</p><p class="k-valeur"><a class="k-lien" href="https://www.facebook.com/75olana/" target="_blank" rel="noopener">facebook.com/75olana</a></p></li>
   </ul>
   <figure class="k-plan" data-effet="plan" data-visuel>
@@ -55,7 +55,7 @@ export default (c) => {
       <text x="24" y="40" fill="#F6C445" font-size="15" font-weight="700">PARIS 11E</text>
       <text x="24" y="320" fill="#FAF7F0" font-size="13" opacity=".85">${c.s('contact.plan.simplifie')}</text>
     </svg>
-    <figcaption>${c.t('contact.plan.texte')} <a href="${osm}" target="_blank" rel="noopener">${c.t('contact.plan.lien')}</a></figcaption>
+    <figcaption>${c.t('contact.plan.texte')} ${c.t('contact.coords.acces')}. <a href="${osm}" target="_blank" rel="noopener">${c.t('contact.plan.lien')}</a></figcaption>
   </figure>
 </section>
 
@@ -72,7 +72,7 @@ export default (c) => {
       <label class="champ"><span>${c.t('contact.form.email')}</span><input type="email" name="email" required autocomplete="email"></label>
       <label class="champ"><span>${c.t('contact.form.tel')}</span><input type="tel" name="tel" autocomplete="tel"></label>
       <label class="champ"><span>${c.t('contact.form.message')}</span><textarea name="message" rows="5" required></textarea></label>
-      <p class="fpe__rgpd">${c.t('contact.form.rgpd')} ${c.t('contact.form.politique')} <span class="a-completer">(${c.t('commun.aCompleter')})</span>.</p>
+      <p class="fpe__rgpd">${c.t('contact.form.rgpd')}</p>
       <p><button type="submit" class="bouton">${c.t('contact.form.envoyer')}</button></p>
       <p class="k-message" data-message-envoi role="status" hidden>${c.t('contact.form.simule')}</p>
     </form>
@@ -86,7 +86,7 @@ export default (c) => {
 
 <section class="fin-appel fin-appel--vert" id="fin">
   <div class="conteneur fin-simple">
-    <img class="fin-objet" src="/assets/images/produits/groupe-dossards.webp" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
+    <img class="fin-objet" src="/assets/images/produits/groupe-dossards.webp" width="687" height="427" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
     <h2 class="titre-section" data-anime="lignes">${c.t('contact.fin.titre1')} <em>${c.t('contact.fin.titre2')}</em></h2>
     <p class="fin-actions">${c.lien('accueil', { ancre: 'imaginer', classe: 'bouton bouton--jaune', texte: c.t('contact.fin.action') })} ${c.lien('boutique', { classe: 'bouton bouton--contour', texte: c.t('contact.fin.action2') })}</p>
   </div>

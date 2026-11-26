@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,15 +34,15 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FAF7F0">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -57,7 +57,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="L&#39;atelier d&#39;Olana Créations, machine à coudre">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Olana Créations","url":"https://olana-creations-maquette.vercel.app/","telephone":"+33143702149","email":"contact@olana-creations.com","address":{"@type":"PostalAddress","streetAddress":"29 rue Richard Lenoir","postalCode":"75011","addressLocality":"Paris","addressCountry":"FR"},"description":"Toques et dossards d'équitation, couvre-casques vélo, roller et ski, cousus sur commande dans l'atelier de la rue Richard Lenoir, à Paris 11e."}</script>
 </head>
 <body id="haut">
 <div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.svg" alt="" width="72" height="58"><span data-voile-libelle>L&#39;atelier</span></div></div>
@@ -82,8 +82,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier" aria-current="page">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
-      <a class="entete-icone" href="/boutique#catalogue" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
-      <a class="entete-icone entete-panier" href="/contact?sujet=commande#formulaire" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></a>
+      <a class="entete-icone" href="/boutique#recherche" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+      <button type="button" class="entete-icone entete-panier" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></button>
       <a class="bouton entete-action" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -209,7 +209,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="fin-appel fin-appel--vert" id="fin">
   <div class="conteneur fin-simple">
-    <img class="fin-objet" src="/assets/images/produits/groupe-6-quartiers.webp" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
+    <img class="fin-objet" src="/assets/images/produits/groupe-6-quartiers.webp" width="687" height="433" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
     <h2 class="titre-section" data-anime="lignes">Passez <em>à l&#39;atelier</em></h2>
     <p>Toucher les tissus, essayer une toque, parler d&#39;un costume : du mercredi au samedi, ou sur rendez-vous.</p>
     <p class="fin-actions"><a href="/contact" class="bouton bouton--jaune" data-libelle="Contact">Horaires et accès</a> <a class="bouton bouton--contour" href="tel:+33143702149">Appeler l&#39;atelier</a></p>
@@ -247,6 +247,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <a class="bouton bouton--contour" href="tel:+33143702149">Appeler</a>
   <a class="bouton" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
 </div>
-<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":6.5,"tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
+<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"libelle_livraison":"Forfait selon poids et destination","tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
 </body>
 </html>

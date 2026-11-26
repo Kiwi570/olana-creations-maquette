@@ -1,10 +1,10 @@
 /* Effets propres à Olana Créations. Le socle gère l'ouverture, le voile, l'en-tête, le défilement et la bibliothèque d'effets.
    Effets du plan : toque-tournante (ouverture), configurateur, eventail (univers), rail (collection), etoiles (Flex Star),
    menagerie (couvre-casques qui sautillent au défilement), file (couvre-casques des clubs qui se rangent). */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
-import { creerToque } from './toque.js?v=1';
-import { init as initPanier } from './modules/panier-en-tiroir/module.js?v=1';
-import { pages } from './pages.js?v=1';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
+import { creerToque } from './toque.js?v=2';
+import { init as initPanier } from './modules/panier-en-tiroir/module.js?v=2';
+import { pages } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -149,11 +149,11 @@ function defilement() {
   const rail = $('[data-rail]');
   if (rail) {
     gsap.matchMedia().add('(min-width: 761px)', () => {
-      const tw = gsap.fromTo(rail, { x: 0 }, { x: () => -Math.max(0, rail.scrollWidth - innerWidth + 40), ease: 'none', scrollTrigger: { trigger: '.collection', start: 'top 80%', end: 'bottom 10%', scrub: 0.4, invalidateOnRefresh: true } });
+      const tw = gsap.fromTo(rail, { x: 0 }, { x: () => -Math.max(0, rail.scrollWidth - innerWidth + 40), ease: 'none', scrollTrigger: { trigger: '.rail-fenetre', start: 'top 92%', end: 'bottom 5%', scrub: 0.4, invalidateOnRefresh: true } });
       return () => tw.scrollTrigger?.kill();
     });
     gsap.matchMedia().add('(max-width: 760px)', () => {
-      const tw = gsap.fromTo(rail, { y: 36 }, { y: -12, ease: 'none', scrollTrigger: { trigger: '.collection', start: 'top bottom', end: 'bottom top', scrub: true } });
+      const tw = gsap.fromTo(rail, { y: 36 }, { y: -12, ease: 'none', scrollTrigger: { trigger: '.rail-fenetre', start: 'top bottom', end: 'bottom top', scrub: true } });
       return () => tw.scrollTrigger?.kill();
     });
   }

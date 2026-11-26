@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,15 +34,15 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FAF7F0">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -57,7 +57,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Olana Créations, boutique du Prêt-à-Imaginer, atelier à Paris 11e">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Olana Créations","url":"https://olana-creations-maquette.vercel.app/","telephone":"+33143702149","email":"contact@olana-creations.com","address":{"@type":"PostalAddress","streetAddress":"29 rue Richard Lenoir","postalCode":"75011","addressLocality":"Paris","addressCountry":"FR"},"description":"Toques et dossards d'équitation, couvre-casques vélo, roller et ski, cousus sur commande dans l'atelier de la rue Richard Lenoir, à Paris 11e."}</script>
 </head>
 <body id="haut">
 <div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.svg" alt="" width="72" height="58"><span data-voile-libelle>Accueil</span></div></div>
@@ -82,8 +82,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/clubs-et-ecoles" data-libelle="Clubs &amp; écoles">Clubs &amp; écoles</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
-      <a class="entete-icone" href="/boutique#catalogue" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
-      <a class="entete-icone entete-panier" href="/contact?sujet=commande#formulaire" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></a>
+      <a class="entete-icone" href="/boutique#recherche" aria-label="Rechercher dans la boutique" data-libelle="Boutique"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+      <button type="button" class="entete-icone entete-panier" data-panier-ouvrir data-envol-cible aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="pet-compte est-vide" data-panier-compte>0</span></button>
       <a class="bouton entete-action" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -169,6 +169,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/clubs-et-ecoles" class="lien-fleche" data-libelle="Clubs &amp; écoles">Clubs et écoles</a>
       </article>
     </div>
+    <p class="univers-refs" data-anime><span>Déjà équipés</span> Argoglisse · Ski Club du Guiers · ESF Courchevel · Équipe nationale de France, championne du monde 2015</p>
   </div>
 </section>
 <section class="imaginer" id="imaginer" data-effet="configurateur">
@@ -220,7 +221,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="imaginer-total">
         <p><span>Prix</span> <strong data-prix data-config-prix>51,50 €</strong> <small>TTC, hors livraison</small></p>
         <p class="imaginer-actions">
-          <a class="bouton bouton--jaune" href="/contact?sujet=commande#formulaire" data-panier-ajouter="toque-sur-mesure" data-nom="Toque FLEX STAR Tradition" data-prix="51.50" data-image="/assets/images/produits/flex-star-tradition.webp" data-options="{}" data-config-ajouter data-grille="retour">Ajouter au panier</a>
+          <button type="button" class="bouton bouton--jaune" data-panier-ajouter="toque-sur-mesure" data-nom="Toque FLEX STAR Tradition" data-prix="51.50" data-image="/assets/images/produits/flex-star-tradition.webp" data-options="{}" data-config-ajouter data-grille="retour">Ajouter au panier</button>
           <a class="lien-fleche lien-fleche--clair" href="/boutique?modele=flex-star-tradition" data-config-voir>Voir la vraie toque</a>
         </p>
       </div>
@@ -463,9 +464,37 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </article>
     </div>
   </div>
+  <div class="conteneur nouveautes">
+    <div class="nouveautes-grille" id="nouveautes">
+      <article class="nouveaute nouveaute--flex" data-effet="etoiles">
+        <div class="nouveaute-visuel">
+          <img src="/assets/images/produits/groupe-flex-coeurs.webp" alt="Toques Flex Star rose à cœurs et verte à étoiles" loading="lazy" decoding="async">
+          <svg class="etoiles-jaillies" viewBox="0 0 400 300" aria-hidden="true"><path style="--i:0" transform="translate(60 60) scale(1.8)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:1" transform="translate(330 50) scale(1.4)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:2" transform="translate(370 170) scale(2)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:3" transform="translate(40 200) scale(1.2)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:4" transform="translate(210 24) scale(1)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:5" transform="translate(300 260) scale(1.6)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:6" transform="translate(110 270) scale(1.1)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:7" transform="translate(250 120) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/></svg>
+        </div>
+        <div>
+          <p class="badge">Nouveau</p>
+          <h3>FLEX STAR</h3>
+          <p>Une nouvelle technique pour étoiler vos toques : dix-huit couleurs d&#39;étoiles, de l&#39;or au noir pailleté, et même des cœurs.</p>
+          <p class="nouveaute-prix" data-prix>Dès 48 €</p>
+          <a href="/boutique?modele=flex-star-olana" class="lien-fleche" data-libelle="Boutique">Voir les Flex Star</a>
+        </div>
+      </article>
+      <article class="nouveaute nouveaute--sub">
+        <div class="nouveaute-visuel" data-anime="rideau"><img src="/assets/images/produits/groupe-sublimation.webp" alt="Couvre-casque de ski imprimé par sublimation" loading="lazy" decoding="async"></div>
+        <div>
+          <p class="badge">Nouveau</p>
+          <h3>SUBLIMATION</h3>
+          <p>Votre dessin imprimé sur environ deux tiers du couvre-casque de ski. Un visuel ou un prototype vous est soumis avant fabrication.</p>
+          <p class="nouveaute-prix" data-prix>19,56 € la pièce dès 20 pièces</p>
+          <a href="/clubs-et-ecoles#modeles" class="lien-fleche" data-libelle="Clubs &amp; écoles">Les modèles pour clubs</a>
+        </div>
+      </article>
+    </div>
+    <p class="nouveautes-prenom" data-anime>Votre prénom ou votre inscription imprimé sur la toque : c&#39;est offert.</p>
+  </div>
   <p class="conteneur collection-pied"><a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique">Toute la boutique</a></p>
 </section>
-<section class="plein" data-fx="plein-ecran" id="monter">
+<section class="plein" data-fx="plein-ecran" id="monter" style="--fx-longueur: 165svh">
   <div data-collant>
     <figure class="media " data-grok data-audit-ignorer style="--cadrage:60% 55%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cross-aube-mobile-640.webp 640w" sizes="100vw">
@@ -476,35 +505,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h2 class="visuellement-cache">Monter en couleurs</h2>
     <p class="plein-legende" data-fx-apres>Du cross au pony games, une toque se voit de loin : autant qu&#39;elle vous ressemble.</p>
   </div>
-</section>
-<section class="nouveautes conteneur" id="nouveautes">
-  <h2 class="titre-section" data-anime="lettres">Nouveautés</h2>
-  <div class="nouveautes-grille">
-    <article class="nouveaute nouveaute--flex" data-effet="etoiles">
-      <div class="nouveaute-visuel">
-        <img src="/assets/images/produits/groupe-flex-coeurs.webp" alt="Toques Flex Star rose à cœurs et verte à étoiles" loading="lazy" decoding="async">
-        <svg class="etoiles-jaillies" viewBox="0 0 400 300" aria-hidden="true"><path style="--i:0" transform="translate(60 60) scale(1.8)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:1" transform="translate(330 50) scale(1.4)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:2" transform="translate(370 170) scale(2)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:3" transform="translate(40 200) scale(1.2)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:4" transform="translate(210 24) scale(1)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:5" transform="translate(300 260) scale(1.6)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:6" transform="translate(110 270) scale(1.1)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/><path style="--i:7" transform="translate(250 120) scale(0.9)" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/></svg>
-      </div>
-      <div>
-        <p class="badge">Nouveau</p>
-        <h3>FLEX STAR</h3>
-        <p>Une nouvelle technique pour étoiler vos toques : dix-huit couleurs d&#39;étoiles, de l&#39;or au noir pailleté, et même des cœurs.</p>
-        <p class="nouveaute-prix" data-prix>Dès 48 €</p>
-        <a href="/boutique?modele=flex-star-olana" class="lien-fleche" data-libelle="Boutique">Voir les Flex Star</a>
-      </div>
-    </article>
-    <article class="nouveaute nouveaute--sub">
-      <div class="nouveaute-visuel" data-anime="rideau"><img src="/assets/images/produits/groupe-sublimation.webp" alt="Couvre-casque de ski imprimé par sublimation" loading="lazy" decoding="async"></div>
-      <div>
-        <p class="badge">Nouveau</p>
-        <h3>SUBLIMATION</h3>
-        <p>Votre dessin imprimé sur environ deux tiers du couvre-casque de ski. Un visuel ou un prototype vous est soumis avant fabrication.</p>
-        <p class="nouveaute-prix" data-prix>19,56 € la pièce dès 20 pièces</p>
-        <a href="/clubs-et-ecoles#modeles" class="lien-fleche" data-libelle="Clubs &amp; écoles">Les modèles pour clubs</a>
-      </div>
-    </article>
-  </div>
-  <p class="nouveautes-prenom" data-anime>Votre prénom ou votre inscription imprimé sur la toque : c&#39;est offert.</p>
 </section>
 <section class="menagerie" id="menagerie">
   <div class="conteneur menagerie-grille">
@@ -529,7 +529,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="clubs-file" data-effet="file">
     <img style="--i:0" src="/assets/images/produits/ski-double-piste.webp" alt="" loading="lazy" decoding="async"><img style="--i:1" src="/assets/images/produits/ski-elite.webp" alt="" loading="lazy" decoding="async"><img style="--i:2" src="/assets/images/produits/ski-fleche.webp" alt="" loading="lazy" decoding="async"><img style="--i:3" src="/assets/images/produits/ski-piste.webp" alt="" loading="lazy" decoding="async"><img style="--i:4" src="/assets/images/produits/ski-sillon.webp" alt="" loading="lazy" decoding="async"><img style="--i:5" src="/assets/images/produits/ski-sublimation.webp" alt="" loading="lazy" decoding="async">
   </div>
-  <p class="clubs-refs"><span>Déjà équipés</span> Argoglisse · Ski Club du Guiers · ESF Courchevel · Équipe nationale de France, championne du monde 2015</p>
 </section>
 <section class="atelier-bloc" id="atelier">
   <figure class="media atelier-bloc-media" data-fx="parallaxe" style="--cadrage:58% 45%">
@@ -552,7 +551,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="fin-appel" id="fin">
   <div class="conteneur fin-grille">
-    <img class="fin-toque" src="/assets/images/produits/groupe-flex-star.webp" alt="" loading="lazy" decoding="async" data-effet="fin-toque">
+    <img class="fin-toque" src="/assets/images/produits/groupe-flex-star.webp" width="687" height="433" alt="" loading="lazy" decoding="async" data-effet="fin-toque">
     <div>
       <h2 class="titre-section titre-geant" data-anime="lignes">Votre toque <em>commence ici</em></h2>
       <p>Imaginez-la en ligne, ou passez à l&#39;atelier choisir vos tissus.</p>
@@ -592,6 +591,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <a class="bouton bouton--contour" href="tel:+33143702149">Appeler</a>
   <a class="bouton" href="/#imaginer" data-libelle="Accueil">Imaginer ma toque</a>
 </div>
-<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":6.5,"tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
+<div data-module="panier-en-tiroir" data-panier-tiroir><script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"libelle_livraison":"Forfait selon poids et destination","tva":null,"cle":"olana-panier","prefixe":"OLA","retrait":{"adresse":"Atelier, 29 rue Richard Lenoir, 75011 Paris","horaires":"Mercredi au vendredi 14 h – 19 h 30, samedi 11 h – 19 h"}}</script></div>
 </body>
 </html>

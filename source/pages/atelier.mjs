@@ -80,7 +80,7 @@ export default (c) => html`
 
 <section class="fin-appel fin-appel--vert" id="fin">
   <div class="conteneur fin-simple">
-    <img class="fin-objet" src="/assets/images/produits/groupe-6-quartiers.webp" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
+    <img class="fin-objet" src="/assets/images/produits/groupe-6-quartiers.webp" width="687" height="433" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
     <h2 class="titre-section" data-anime="lignes">${c.t('atelier.fin.titre1')} <em>${c.t('atelier.fin.titre2')}</em></h2>
     <p>${c.t('atelier.fin.texte')}</p>
     <p class="fin-actions">${c.lien('contact', { classe: 'bouton bouton--jaune', texte: c.t('atelier.fin.action') })} <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('atelier.fin.action2')}</a></p>

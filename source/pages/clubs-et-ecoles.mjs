@@ -47,7 +47,7 @@ export default (c) => {
   </div>
   <div class="c-ouverture-visuel">
     ${c.media({ nom: 'grok/piste-groupe', alt: c.s('clubs.alt'), cadrage: '62% 60%', priorite: true, classe: 'c-ouverture-media', sizes: '(max-width: 760px) 100vw, 55vw' })}
-    <img class="c-ouverture-objet" src="/assets/images/produits/ski-piste.webp" alt="" data-iris-centre data-effet="couvre-casque" fetchpriority="high">
+    <img class="c-ouverture-objet" src="/assets/images/produits/ski-piste.webp" width="424" height="423" alt="" data-iris-centre data-effet="couvre-casque" fetchpriority="high">
   </div>
 </section>
 
@@ -106,7 +106,9 @@ export default (c) => {
     <div>
       <h2 class="titre-section" data-anime="lignes">${c.t('clubs.devis.titre1')} <em>${c.t('clubs.devis.titre2')}</em></h2>
       <p>${c.t('clubs.devis.texte')}</p>
-      <img class="c-devis-objet" src="/assets/images/produits/groupe-ski-clubs.webp" alt="" loading="lazy" data-effet="devis-objet">
+      <p class="devis-repris" data-devis-repris hidden role="status">${c.t('clubs.devis.repris')}</p>
+      <script type="application/json" data-textes-estime>${brut(JSON.stringify({ modele: c.s('clubs.devis.estModele'), pieces: c.s('clubs.devis.estPieces'), estimation: c.s('clubs.devis.estEstimation') }))}</script>
+      <img class="c-devis-objet" src="/assets/images/produits/groupe-ski-clubs.webp" width="687" height="426" alt="" loading="lazy" data-effet="devis-objet">
     </div>
     <div class="fpe" data-module="formulaire-par-etapes">
       <div class="fpe__carton">
@@ -129,7 +131,7 @@ export default (c) => {
             <label class="fpe__champ"><span>${c.t('clubs.devis.nom')}</span><input type="text" name="nom" required autocomplete="name"></label>
             <label class="fpe__champ"><span>${c.t('clubs.devis.email')}</span><input type="email" name="email" required autocomplete="email"></label>
             <label class="fpe__champ"><span>${c.t('clubs.devis.tel')}</span><input type="tel" name="tel" autocomplete="tel" pattern="[0-9 +().-]{8,}"></label>
-            <p class="fpe__rgpd">${c.t('clubs.devis.rgpd')} ${c.t('clubs.devis.politique')} <span class="a-completer">(${c.t('commun.aCompleter')})</span>.</p>
+            <p class="fpe__rgpd">${c.t('clubs.devis.rgpd')}</p>
           </fieldset>
           <fieldset class="fpe__etape" data-etape="${c.s('clubs.devis.e4')}" data-recap>
             <legend class="fpe__legende"><h3 class="fpe__titre">${c.t('clubs.devis.q4')}</h3></legend>
@@ -145,7 +147,7 @@ export default (c) => {
 
 <section class="fin-appel fin-appel--vert" id="fin">
   <div class="conteneur fin-simple">
-    <img class="fin-objet" src="/assets/images/produits/groupe-abeilles.webp" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
+    <img class="fin-objet" src="/assets/images/produits/groupe-abeilles.webp" width="677" height="433" alt="" loading="lazy" decoding="async" data-effet="fin-objet">
     <h2 class="titre-section" data-anime="lignes">${c.t('clubs.fin.titre1')} <em>${c.t('clubs.fin.titre2')}</em></h2>
     <p>${c.t('clubs.fin.texte')}</p>
     <p class="fin-actions"><a class="bouton bouton--jaune" href="tel:${c.site.contact.telephoneLien}">${c.t('clubs.fin.action')} · ${c.site.contact.telephone}</a> ${c.lien('atelier', { classe: 'bouton bouton--contour', texte: c.t('clubs.fin.action2') })}</p>

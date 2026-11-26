@@ -67,6 +67,7 @@ export default (c) => {
         ${c.lien(cible, { params, classe: 'lien-fleche', texte: c.t(`accueil.univers.${k}.lien`) })}
       </article>`)}
     </div>
+    <p class="univers-refs" data-anime><span>${c.t('accueil.clubs.refs')}</span> ${c.t('accueil.clubs.refsListe')}</p>
   </div>
 </section>
 
@@ -119,7 +120,7 @@ export default (c) => {
       <div class="imaginer-total">
         <p><span>${c.t('accueil.imaginer.prix')}</span> <strong data-prix data-config-prix>${prix(51.5)}</strong> <small>${c.t('accueil.imaginer.prixAide')}</small></p>
         <p class="imaginer-actions">
-          <a class="bouton bouton--jaune" href="${c.url('contact', 'formulaire', 'sujet=commande')}" data-panier-ajouter="toque-sur-mesure" data-nom="Toque FLEX STAR Tradition" data-prix="51.50" data-image="/assets/images/produits/flex-star-tradition.webp" data-options="{}" data-config-ajouter data-grille="retour">${c.t('accueil.imaginer.ajouter')}</a>
+          <button type="button" class="bouton bouton--jaune" data-panier-ajouter="toque-sur-mesure" data-nom="Toque FLEX STAR Tradition" data-prix="51.50" data-image="/assets/images/produits/flex-star-tradition.webp" data-options="{}" data-config-ajouter data-grille="retour">${c.t('accueil.imaginer.ajouter')}</button>
           <a class="lien-fleche lien-fleche--clair" href="${c.url('boutique', '', 'modele=flex-star-tradition')}" data-config-voir>${c.t('accueil.imaginer.voir')}</a>
         </p>
       </div>
@@ -138,46 +139,44 @@ export default (c) => {
       ${toques.map((p) => carteProduit(c, p, { petite: true, attrs: 'data-fx="vitesse"' }))}
     </div>
   </div>
+  <div class="conteneur nouveautes">
+    <div class="nouveautes-grille" id="nouveautes">
+      <article class="nouveaute nouveaute--flex" data-effet="etoiles">
+        <div class="nouveaute-visuel">
+          <img src="/assets/images/produits/groupe-flex-coeurs.webp" alt="${c.s('accueil.nouveautes.flexAlt')}" loading="lazy" decoding="async">
+          <svg class="etoiles-jaillies" viewBox="0 0 400 300" aria-hidden="true">${[[60, 60, 18], [330, 50, 14], [370, 170, 20], [40, 200, 12], [210, 24, 10], [300, 260, 16], [110, 270, 11], [250, 120, 9]].map(([x, y, r], i) => html`<path style="--i:${i}" transform="translate(${x} ${y}) scale(${r / 10})" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/>`)}</svg>
+        </div>
+        <div>
+          <p class="badge">${c.t('commun.nouveau')}</p>
+          <h3>${c.t('accueil.nouveautes.flexTitre')}</h3>
+          <p>${c.t('accueil.nouveautes.flexTexte')}</p>
+          <p class="nouveaute-prix" data-prix>${c.t('accueil.nouveautes.flexPrix')}</p>
+          ${c.lien('boutique', { params: 'modele=flex-star-olana', classe: 'lien-fleche', texte: c.t('accueil.nouveautes.flexLien') })}
+        </div>
+      </article>
+      <article class="nouveaute nouveaute--sub">
+        <div class="nouveaute-visuel" data-anime="rideau"><img src="/assets/images/produits/groupe-sublimation.webp" alt="${c.s('accueil.nouveautes.subAlt')}" loading="lazy" decoding="async"></div>
+        <div>
+          <p class="badge">${c.t('commun.nouveau')}</p>
+          <h3>${c.t('accueil.nouveautes.subTitre')}</h3>
+          <p>${c.t('accueil.nouveautes.subTexte')}</p>
+          <p class="nouveaute-prix" data-prix>${c.t('accueil.nouveautes.subPrix')}</p>
+          ${c.lien('clubs-et-ecoles', { ancre: 'modeles', classe: 'lien-fleche', texte: c.t('accueil.nouveautes.subLien') })}
+        </div>
+      </article>
+    </div>
+    <p class="nouveautes-prenom" data-anime>${c.t('accueil.nouveautes.prenom')}</p>
+  </div>
   <p class="conteneur collection-pied">${c.lien('boutique', { classe: 'bouton bouton--contour', texte: c.t('accueil.collection.lien') })}</p>
 </section>
 
-<section class="plein" data-fx="plein-ecran" id="monter">
+<section class="plein" data-fx="plein-ecran" id="monter" style="--fx-longueur: 165svh">
   <div data-collant>
     ${c.media({ nom: 'grok/cross-aube', alt: c.s('accueil.plein.alt'), cadrage: '60% 55%', sizes: '100vw', attrs: 'data-audit-ignorer' })}
     <p class="plein-mots" aria-hidden="true"><span data-fx-ecarte="g">${c.t('accueil.plein.mot1')}</span> <span data-fx-ecarte="d"><em>${c.t('accueil.plein.mot2')}</em></span></p>
     <h2 class="visuellement-cache">${c.t('accueil.plein.mot1')} ${c.t('accueil.plein.mot2')}</h2>
     <p class="plein-legende" data-fx-apres>${c.t('accueil.plein.legende')}</p>
   </div>
-</section>
-
-<section class="nouveautes conteneur" id="nouveautes">
-  <h2 class="titre-section" data-anime="lettres">${c.t('accueil.nouveautes.titre')}</h2>
-  <div class="nouveautes-grille">
-    <article class="nouveaute nouveaute--flex" data-effet="etoiles">
-      <div class="nouveaute-visuel">
-        <img src="/assets/images/produits/groupe-flex-coeurs.webp" alt="${c.s('accueil.nouveautes.flexAlt')}" loading="lazy" decoding="async">
-        <svg class="etoiles-jaillies" viewBox="0 0 400 300" aria-hidden="true">${[[60, 60, 18], [330, 50, 14], [370, 170, 20], [40, 200, 12], [210, 24, 10], [300, 260, 16], [110, 270, 11], [250, 120, 9]].map(([x, y, r], i) => html`<path style="--i:${i}" transform="translate(${x} ${y}) scale(${r / 10})" d="M0-10L2.9-3.1 10.5-3.1 4.3 1.4 6.6 8.6 0 4.2-6.6 8.6-4.3 1.4-10.5-3.1-2.9-3.1Z"/>`)}</svg>
-      </div>
-      <div>
-        <p class="badge">${c.t('commun.nouveau')}</p>
-        <h3>${c.t('accueil.nouveautes.flexTitre')}</h3>
-        <p>${c.t('accueil.nouveautes.flexTexte')}</p>
-        <p class="nouveaute-prix" data-prix>${c.t('accueil.nouveautes.flexPrix')}</p>
-        ${c.lien('boutique', { params: 'modele=flex-star-olana', classe: 'lien-fleche', texte: c.t('accueil.nouveautes.flexLien') })}
-      </div>
-    </article>
-    <article class="nouveaute nouveaute--sub">
-      <div class="nouveaute-visuel" data-anime="rideau"><img src="/assets/images/produits/groupe-sublimation.webp" alt="${c.s('accueil.nouveautes.subAlt')}" loading="lazy" decoding="async"></div>
-      <div>
-        <p class="badge">${c.t('commun.nouveau')}</p>
-        <h3>${c.t('accueil.nouveautes.subTitre')}</h3>
-        <p>${c.t('accueil.nouveautes.subTexte')}</p>
-        <p class="nouveaute-prix" data-prix>${c.t('accueil.nouveautes.subPrix')}</p>
-        ${c.lien('clubs-et-ecoles', { ancre: 'modeles', classe: 'lien-fleche', texte: c.t('accueil.nouveautes.subLien') })}
-      </div>
-    </article>
-  </div>
-  <p class="nouveautes-prenom" data-anime>${c.t('accueil.nouveautes.prenom')}</p>
 </section>
 
 <section class="menagerie" id="menagerie">
@@ -204,7 +203,6 @@ export default (c) => {
   <div class="clubs-file" data-effet="file">
     ${['ski-double-piste', 'ski-elite', 'ski-fleche', 'ski-piste', 'ski-sillon', 'ski-sublimation'].map((n, i) => html`<img style="--i:${i}" src="/assets/images/produits/${n}.webp" alt="" loading="lazy" decoding="async">`)}
   </div>
-  <p class="clubs-refs"><span>${c.t('accueil.clubs.refs')}</span> ${c.t('accueil.clubs.refsListe')}</p>
 </section>
 
 <section class="atelier-bloc" id="atelier">
@@ -221,7 +219,7 @@ export default (c) => {
 
 <section class="fin-appel" id="fin">
   <div class="conteneur fin-grille">
-    <img class="fin-toque" src="/assets/images/produits/groupe-flex-star.webp" alt="" loading="lazy" decoding="async" data-effet="fin-toque">
+    <img class="fin-toque" src="/assets/images/produits/groupe-flex-star.webp" width="687" height="433" alt="" loading="lazy" decoding="async" data-effet="fin-toque">
     <div>
       <h2 class="titre-section titre-geant" data-anime="lignes">${c.t('accueil.fin.titre1')} <em>${c.t('accueil.fin.titre2')}</em></h2>
       <p>${c.t('accueil.fin.texte')}</p>

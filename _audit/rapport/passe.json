@@ -1,15 +1,15 @@
 {
- "id": "20261126-111932-complet-cible-partiel",
- "date": "2026-11-26T11:23:01.663Z",
+ "id": "20261126-134300-complet-partiel",
+ "date": "2026-11-26T13:50:09.298Z",
  "niveau": "complet",
- "pages": "/,/clubs-et-ecoles,/contact",
+ "pages": "toutes",
  "etapes": [
-  "fichiers",
-  "mesures"
+  "mesures",
+  "ecran"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 9,
+ "aRegarder": 5,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

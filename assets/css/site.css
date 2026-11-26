@@ -554,3 +554,57 @@ html:not(.js) .introuvable { min-height: 0; padding-block: 32px; }
 .k-grille { align-items: start; }
 @media (max-height: 640px) and (min-width: 861px) { .hero-intro { display: none; } .hero-sur { margin-bottom: .4em; } }
 @media (max-width: 1100px) { .c-devis-grille { grid-template-columns: minmax(0, 1fr); } .c-devis-objet { width: min(60%, 360px); margin-inline: auto; } }
+
+/* v2 · textes réservés aux lecteurs d'écran (utilisés par le panier) */
+.socle-sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* v2 · boutique : gammes seulement dans un univers qui en a plusieurs, rangées défilantes sur téléphone */
+.filtres-gammes[hidden], .filtre[hidden] { display: none; }
+@media (max-width: 760px) {
+  .filtres { gap: 10px; padding: 8px 0; }
+  .filtres-rang { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gouttiere)); padding: 2px var(--gouttiere); scroll-padding-inline: var(--gouttiere); }
+  .filtres-rang::-webkit-scrollbar { display: none; }
+  .filtres-rang .filtre { flex: none; }
+  .recherche { max-width: none; }
+}
+/* v2 · fiche : nuancier en pastilles, choix en boutons, aperçu des deux couleurs */
+.fiche-nuancier, .fiche-choix { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; }
+.fiche-nuancier legend, .fiche-choix legend { font-weight: 800; margin-bottom: 8px; padding: 0; }
+.fiche-nuancier legend b { font-weight: 600; margin-left: .35em; padding: 2px 10px; border-radius: 99px; background: color-mix(in srgb, var(--vert) 8%, transparent); }
+.nuancier--fiche { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px; }
+.nuancier--fiche .nuance { min-height: 26px; aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .12); transition: transform .2s; }
+.nuancier--fiche .nuance:hover { transform: scale(1.12); }
+.nuancier--fiche .nuance:has(input:checked) { box-shadow: 0 0 0 2px var(--craie), 0 0 0 4px var(--vert); transform: scale(1.08); }
+.nuance input, .puce-choix input { position: absolute; opacity: 0; pointer-events: none; }
+.fiche-choix-liste { display: flex; flex-wrap: wrap; gap: 8px; }
+.fiche .puce-choix span { border-color: color-mix(in srgb, var(--vert) 30%, transparent); color: var(--vert); }
+.fiche .puce-choix:has(input:checked) span { background: var(--vert); color: var(--craie); border-color: var(--vert); }
+.champ-aide { font-size: .85rem; }
+.fiche-visuel { position: relative; }
+.fiche-duo { position: absolute; left: 16px; top: 16px; display: flex; align-items: center; gap: 8px; margin: 0; padding: 6px 12px 6px 6px; border-radius: 99px; background: rgb(255 255 255 / .92); color: var(--vert); font-weight: 750; font-size: .85rem; }
+.fiche-duo[hidden] { display: none; }
+.fiche-duo-pastille { width: 30px; height: 30px; border-radius: 50%; background: conic-gradient(var(--c1) 0 25%, var(--c2) 0 50%, var(--c1) 0 75%, var(--c2) 0); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); transition: background .3s; }
+
+/* v2 · accueil : nouveautés dans la collection, références sous les univers */
+.collection .nouveautes { padding-block: clamp(32px, 5vw, 64px) 0; }
+.collection-pied { margin-top: clamp(24px, 3vw, 40px); text-align: center; }
+.univers-refs { margin: clamp(24px, 3vw, 40px) auto 0; max-width: 62em; text-align: center; font-weight: 650; font-size: clamp(.95rem, 1.2vw, 1.1rem); line-height: 1.5; }
+.univers-refs span { display: inline-block; margin-right: .6em; padding: 3px 12px; border-radius: 99px; background: var(--vert); color: var(--craie); font-weight: 800; font-size: .85em; letter-spacing: .04em; text-transform: uppercase; }
+
+/* v2 · contact et barre du téléphone */
+.k-acces { margin: .3em 0 .6em; font-size: .95rem; font-weight: 600; }
+.barre-compte { display: inline-grid; place-items: center; min-width: 22px; height: 22px; margin-left: 6px; padding: 0 6px; border-radius: 99px; background: var(--jaune); color: var(--vert); font-size: .8rem; font-weight: 800; }
+.barre-compte.est-vide { display: none; }
+
+/* v2 · devis repris de l'estimation, textes du cadran à 13 px au moins */
+.devis-repris { margin: 18px 0; padding: 12px 16px; border-radius: 12px; background: color-mix(in srgb, var(--jaune) 35%, transparent); font-weight: 650; }
+.devis-repris[hidden] { display: none; }
+.horaires__centre span, .horaires__auj { font-size: max(13px, 1em) !important; }
+
+/* v2 · panier et ajout en boutons : sans JavaScript, le panier n'existe pas, on garde le téléphone et le formulaire */
+html:not(.js) .entete-panier, html:not(.js) [data-config-ajouter] { display: none; }
+button.entete-icone { border: 0; background: none; padding: 0; cursor: pointer; }
+.fiche-repere { margin: 0 0 18px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, var(--jaune) 28%, transparent); font-size: .95rem; }
+.fiche-repere b { margin-right: .35em; }
+/* v2 · « Ouvert » du cadran sur fond vert : vert menthe plus clair (4,2:1 → plus de 8:1) */
+.horaires { --horaires-ouvert: #9BE7B4; }

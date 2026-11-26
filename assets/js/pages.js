@@ -1,11 +1,11 @@
 /* Comportements propres aux pages intérieures : boutique (filtres, recherche, fiche), clubs et écoles (patrons qui se
    colorent, estimateur, devis en étapes), atelier (titre cousu), contact (horaires, formulaire). Chaque ouverture a
    son propre mouvement, joué à la fin de l'intro ou pendant le retrait du voile. */
-import { init as initEtapes } from './modules/formulaire-par-etapes/module.js?v=1';
-import { init as initCousu } from './modules/titre-cousu/module.js?v=1';
-import { init as initHoraires } from './modules/horaires-ouvert-maintenant/module.js?v=1';
-import { ajouter as ajouterPanier } from './modules/panier-en-tiroir/module.js?v=1';
-import { suivre, lacher, boucle } from './socle/index.js?v=1';
+import { init as initEtapes } from './modules/formulaire-par-etapes/module.js?v=2';
+import { init as initCousu } from './modules/titre-cousu/module.js?v=2';
+import { init as initHoraires } from './modules/horaires-ouvert-maintenant/module.js?v=2';
+import { ajouter as ajouterPanier } from './modules/panier-en-tiroir/module.js?v=2';
+import { suivre, lacher, boucle } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -23,6 +23,9 @@ function boutique() {
   const etat = { univers: '', gamme: '', q: '' };
   const params = new URLSearchParams(location.search);
   etat.univers = params.get('univers') || ''; etat.gamme = params.get('gamme') || ''; etat.q = params.get('q') || '';
+  /* v2 : une gamme appartient à un univers ; une adresse avec la gamme seule retrouve son univers. */
+  if (etat.gamme && !etat.univers) etat.univers = donnees.produits.find((x) => x.gamme === etat.gamme)?.univers || '';
+  const rangGammes = $('[data-filtres-gammes]', cat);
   const champ = $('[data-recherche]', cat); champ.value = etat.q;
   function appliquer(ecrire = true) {
     const q = sansAccent(etat.q.trim());
@@ -36,7 +39,9 @@ function boutique() {
       c.hidden = !ok; if (ok) n++;
     }
     for (const b of $$('[data-filtre-univers]')) b.setAttribute('aria-pressed', String(b.dataset.filtreUnivers === etat.univers));
-    for (const b of $$('[data-filtre-gamme]')) { b.setAttribute('aria-pressed', String(b.dataset.filtreGamme === etat.gamme)); b.disabled = !!b.dataset.filtreGamme && !gammesVues.has(b.dataset.filtreGamme); }
+    for (const b of $$('[data-filtre-gamme]')) { b.setAttribute('aria-pressed', String(b.dataset.filtreGamme === etat.gamme)); b.hidden = !!b.dataset.filtreGamme && !gammesVues.has(b.dataset.filtreGamme); }
+    /* Les gammes ne s'affichent que dans un univers qui en compte plusieurs (les cavaliers) : plus de doublon avec les univers. */
+    if (rangGammes) rangGammes.hidden = !etat.univers || gammesVues.size < 2;
     $('[data-compte]').textContent = T.compte.replace('{n}', n);
     $('[data-vide]').hidden = n > 0;
     if (ecrire) {
@@ -54,11 +59,18 @@ function boutique() {
     appliquer();
     const haut = cat.getBoundingClientRect().top;
     if (haut < 0) window.scrollTo({ top: scrollY + haut - parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--entete-h') || 0) - 12 });
+    else {
+      /* Grille encore sous l'écran : on la fait monter, pour que le tri se voie. */
+      const g = grille.getBoundingClientRect().top;
+      if (g > innerHeight * 0.72) window.scrollTo({ top: scrollY + g - innerHeight * 0.38, behavior: 'smooth' });
+    }
   }
   for (const b of $$('[data-filtre-univers]')) b.addEventListener('click', () => filtrer({ univers: b.dataset.filtreUnivers, gamme: '' }));
   for (const b of $$('[data-filtre-gamme]')) b.addEventListener('click', () => filtrer({ gamme: b.dataset.filtreGamme }));
   for (const a of $$('[data-filtre-lien]')) a.addEventListener('click', (e) => { e.preventDefault(); filtrer({ univers: a.dataset.filtreLien, gamme: '' }); cat.scrollIntoView({ block: 'start' }); });
   champ.addEventListener('input', () => { etat.q = champ.value; appliquer(); });
+  /* Loupe de l'en-tête : sur la boutique même, le champ prend la main après le défilement. */
+  document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="#recherche"]'); if (a) setTimeout(() => champ.focus({ preventScroll: true }), 650); }, true);
   appliquer(false);
   if (gsap && window.ScrollTrigger && $('.etagere')) gsap.fromTo('.etagere', { y: 0 }, { y: -60, ease: 'none', scrollTrigger: { trigger: '.b-ouverture', start: 'top top', end: 'bottom top', scrub: true } });
 
@@ -66,7 +78,22 @@ function boutique() {
   const dlg = $('[data-fiche]');
   const options = $('[data-fiche-options]', dlg);
   const select = (nom, opts) => `<label class="champ"><span>${nom}</span><select data-panier-option="${nom}">${opts.map((o) => `<option value="${o.v ?? o}"${o.prix ? ` data-prix="${o.prix}"` : ''}>${o.t ?? o}</option>`).join('')}</select></label>`;
-  const nuancier = (nom) => select(nom, donnees.nuancier.map((n) => ({ v: `${n.nom} (${n.num})`, t: `${n.num} · ${n.nom}` })));
+  /* v2 : couleurs en pastilles du nuancier (nom de la couleur choisie dans la légende), petits choix en boutons. */
+  const nuancier = (nom, defaut) => {
+    const i0 = Math.max(0, donnees.nuancier.findIndex((n) => n.nom === defaut));
+    const nm = 'fiche-' + nom.replace(/[^a-z0-9]+/gi, '-').toLowerCase();
+    return `<fieldset class="fiche-nuancier"><legend>${nom} <b data-nuance-choisie>${donnees.nuancier[i0].nom}</b></legend><div class="nuancier nuancier--fiche">${donnees.nuancier.map((n, i) => `<label class="nuance" style="--n:${n.hex}" title="${n.nom} (${n.num})"><input type="radio" name="${nm}" value="${n.nom} (${n.num})" data-hex="${n.hex}" data-panier-option="${nom}"${i === i0 ? ' checked' : ''}><span class="visuellement-cache">${n.nom}, n° ${n.num}</span></label>`).join('')}</div></fieldset>`;
+  };
+  const choix = (nom, opts) => { const nm = 'fiche-' + nom.replace(/[^a-z0-9]+/gi, '-').toLowerCase(); return `<fieldset class="fiche-choix"><legend>${nom}</legend><div class="fiche-choix-liste">${opts.map((o, i) => `<label class="puce-choix"><input type="radio" name="${nm}" value="${o}" data-panier-option="${nom}"${i ? '' : ' checked'}><span>${o}</span></label>`).join('')}</div></fieldset>`; };
+  const taille = () => `<p class="fiche-repere"><b>${T.repereTitre}</b> ${T.repereToque}</p>`;
+  const duo = $('[data-fiche-duo]', dlg);
+  function majDuo() {
+    const f = $$('.fiche-nuancier', options).map((x) => $('input:checked', x));
+    for (const x of $$('.fiche-nuancier', options)) { const c = $('input:checked', x); if (c) $('[data-nuance-choisie]', x).textContent = c.value.replace(/ \(.*\)$/, ''); }
+    duo.hidden = !f.length;
+    if (f.length) { duo.style.setProperty('--c1', f[0].dataset.hex); duo.style.setProperty('--c2', (f[1] || f[0]).dataset.hex); }
+  }
+  options.addEventListener('change', majDuo);
   function ouvrir(id, declencheur) {
     const p = donnees.produits.find((x) => x.id === id);
     if (!p) return;
@@ -77,12 +104,13 @@ function boutique() {
     $('[data-fiche-prix]', dlg).textContent = p.min ? `${prixTexte(p.prix)} la pièce` : prixTexte(p.prix);
     $('[data-fiche-desc]', dlg).textContent = donnees.textes.descriptions[p.gamme] || '';
     let h = '';
-    if (p.gamme === 'Tradition') h = nuancier(T.piece1) + (p.motif !== 'uni' ? nuancier(T.piece2) : '') + select(T.visiere, [T.trad48, T.trad28]);
-    else if (p.gamme === 'Olana') h = nuancier(T.piece1) + (p.motif !== 'uni' ? nuancier(T.piece2) : '') + select(T.visiere, [T.sans, T.avec]);
-    else if (p.gamme === 'Dossards') h = (p.id === 'dossard-couleur' ? nuancier(T.piece1) : '') + select(T.taille, p.options);
-    else if (p.univers === 'cyclistes') h = select(T.casque, [T.velo, T.roller]);
-    else if (p.min) h = nuancier(T.piece1) + `<p class="fiche-min">${T.min}</p>`;
+    if (p.gamme === 'Tradition') h = nuancier(T.piece1, 'Rouge') + (p.motif !== 'uni' ? nuancier(T.piece2, 'Jaune') : '') + choix(T.visiere, [T.trad48, T.trad28]) + taille();
+    else if (p.gamme === 'Olana') h = nuancier(T.piece1, 'Rouge') + (p.motif !== 'uni' ? nuancier(T.piece2, 'Jaune') : '') + choix(T.visiere, [T.sans, T.avec]) + taille();
+    else if (p.gamme === 'Dossards') h = (p.id === 'dossard-couleur' ? nuancier(T.piece1, 'Rouge') : '') + (p.options?.length > 4 ? select(T.taille, p.options) : choix(T.taille, p.options || []));
+    else if (p.univers === 'cyclistes') h = choix(T.casque, [T.velo, T.roller]);
+    else if (p.min) h = nuancier(T.piece1, 'Rouge') + `<p class="fiche-min">${T.min}</p>`;
     options.innerHTML = h;
+    majDuo();
     const b = $('[data-fiche-ajouter]', dlg);
     Object.assign(b.dataset, { panierAjouter: p.id, nom: p.nom, prix: String(p.prix), image: p.photo ? `/assets/images/produits/${p.photo}.webp` : '', quantite: String(p.min || 1) });
     $('[data-fiche-delai]', dlg).textContent = p.min ? T.delaiSki : T.delai;
@@ -114,7 +142,9 @@ function boutique() {
 }
 
 /* ---------- Clubs et écoles ---------- */
+let T_ESTIME = { modele: 'Modèle :', pieces: 'pièces', estimation: 'estimation' };
 function clubs() {
+  try { const t = $('[data-textes-estime]'); if (t) T_ESTIME = JSON.parse(t.textContent); } catch {}
   const est = $('[data-estimateur]');
   if (est) {
     const maj = () => {
@@ -128,6 +158,16 @@ function clubs() {
       lien.href = lien.href.replace(/sujet=[^&#]*/, `sujet=${encodeURIComponent(`devis-${est.modele.value}-${n}`)}`);
     };
     est.addEventListener('input', maj); est.addEventListener('change', maj);
+    /* v2 : « Demander ce devis » reprend l'estimation dans le formulaire (projet ski, quantité, modèle). */
+    $('[data-estime-devis]').addEventListener('click', () => {
+      const f = $('#devis form'); if (!f) return;
+      const n = Math.max(20, Math.min(2000, Math.round(+est.quantite.value || 20)));
+      const nom = est.modele.selectedOptions[0].textContent.split(' · ')[0].trim();
+      const r = f.querySelector('input[name="projet"][value="ski"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true })); }
+      if (f.quantite) f.quantite.value = n;
+      if (f.precisions && (!f.precisions.value || f.precisions.dataset.auto)) { f.precisions.value = `${T_ESTIME.modele} ${nom} · ${n} ${T_ESTIME.pieces} · ${T_ESTIME.estimation} ${$('[data-estime-total]').textContent}`; f.precisions.dataset.auto = '1'; }
+      const note = $('[data-devis-repris]'); if (note) note.hidden = false;
+    });
     for (const b of $$('[data-qte]', est)) b.addEventListener('click', () => { est.quantite.value = Math.max(20, (+est.quantite.value || 20) + +b.dataset.qte); maj(); });
     maj();
   }
@@ -171,14 +211,17 @@ function contact() {
 }
 
 /* Arrivée des ouvertures intérieures (fin de l'intro ou retrait du voile). */
+function viserRecherche() { if (location.hash === '#recherche') $('[data-recherche]')?.focus({ preventScroll: true }); }
 function arrivee(t, t0) {
-  if (!gsap) return;
+  if (!gsap) { viserRecherche(); return; }
+  t.call(viserRecherche, null, t0 + 0.6);
   const ouv = $$('[data-ouv]');
   if (ouv.length) t.fromTo(ouv, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08, ease: 'power3.out' }, t0);
   const objets = $$('.etagere-objet');
   if (objets.length) t.fromTo(objets, { y: -260, rotate: (i) => (i % 2 ? 24 : -18), opacity: 0 }, { y: 0, rotate: 0, opacity: 1, duration: 0.9, stagger: 0.08, ease: 'bounce.out' }, t0 + 0.05);
 }
 function etatFinal() {
+  viserRecherche();
   if (!gsap) return;
   gsap.set('[data-ouv]', { y: 0, opacity: 1 });
   gsap.set('.etagere-objet', { y: 0, rotate: 0, opacity: 1 });

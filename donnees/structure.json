@@ -1,8 +1,18 @@
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "Nom du client",
-  "url": "https://nom-du-client-maquette.vercel.app/",
-  "telephone": "+33123456789",
-  "description": { "fr": "Description réelle tirée du relevé, à compléter.", "en": "Real description from the survey, to be completed." }
+  "name": "Olana Créations",
+  "url": "https://olana-creations-maquette.vercel.app/",
+  "telephone": "+33143702149",
+  "email": "contact@olana-creations.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "29 rue Richard Lenoir",
+    "postalCode": "75011",
+    "addressLocality": "Paris",
+    "addressCountry": "FR"
+  },
+  "description": {
+    "fr": "Toques et dossards d'équitation, couvre-casques vélo, roller et ski, cousus sur commande dans l'atelier de la rue Richard Lenoir, à Paris 11e."
+  }
 }

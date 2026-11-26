@@ -35,7 +35,10 @@
   "des": "dès",
   "piece": "la pièce",
   "min20": "20 pièces minimum",
-  "ttc": "TTC"
+  "ttc": "TTC",
+  "barrePanier": "Mon panier",
+  "barreDevis": "Demander un devis",
+  "barreEcrire": "Écrire à l'atelier"
  },
  "pages": {
   "accueil": {
@@ -271,7 +274,10 @@
    "trad48": "Traditionnelle, 4,8 cm",
    "trad28": "Courses, 2,8 cm",
    "velo": "Casque de vélo",
-   "roller": "Casque de roller"
+   "roller": "Casque de roller",
+   "vosCouleurs": "Vos couleurs",
+   "repereTitre": "Taille",
+   "repereToque": "s'ajuste sur tout type de bombes et de casques, pressions pour une bonne tenue."
   },
   "descriptions": {
    "Tradition": "Visière apparente en deux profondeurs : 4,8 cm (traditionnelle) ou 2,8 cm (courses). S'ajuste sur tout type de casque, pressions pour une bonne tenue. Polyester et élasthanne, lavage en machine à 30 °C.",
@@ -392,7 +398,11 @@
    "politique": "Politique de confidentialité",
    "merci": "Demande prête",
    "simule": "Maquette : rien n'a été envoyé. Sur le site en ligne, l'atelier recevra votre demande.",
-   "recommencer": "Nouvelle demande"
+   "recommencer": "Nouvelle demande",
+   "repris": "Votre estimation est reprise dans le formulaire : il ne manque plus que votre structure et vos coordonnées.",
+   "estModele": "Modèle :",
+   "estPieces": "pièces",
+   "estEstimation": "estimation"
   },
   "fin": {
    "titre1": "Un projet",
@@ -484,7 +494,8 @@
    "email": "E-mail",
    "facebook": "Facebook",
    "itineraire": "Itinéraire",
-   "rdv": "Lundi, mardi et dimanche : sur rendez-vous."
+   "rdv": "Lundi, mardi et dimanche : sur rendez-vous.",
+   "acces": "Métro Voltaire (ligne 9), sortie rue Richard-Lenoir · bus 46, 56, 61, 69"
   },
   "horaires": {
    "titre": "Horaires de l'atelier",

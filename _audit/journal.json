@@ -49,13 +49,13 @@
           "etape": "audit standard, regard neuf et corrections",
           "budget": 25,
           "debut": "2026-11-26T11:22:00+01:00",
-          "fin": ""
+          "fin": "2026-11-26T12:23:00+01:00"
         },
         {
           "etape": "livraison",
           "budget": 5,
-          "debut": "",
-          "fin": ""
+          "debut": "2026-11-26T12:23:00+01:00",
+          "fin": "2026-11-26T12:26:00+01:00"
         }
       ],
       "attentes": [
@@ -84,7 +84,7 @@
         "titre-cousu"
       ],
       "audit": {
-        "niveau": "standard",
+        "niveau": "standard + passe des formats",
         "echecsPremierPassage": 71,
         "relances": 3,
         "corrections": [
@@ -105,7 +105,61 @@
       },
       "effetsRetires": [],
       "grilleDispenses": {},
-      "notes": ""
+      "notes": "Temps total 1 h 50 (10 h 36 – 12 h 26), dont 2 min d attente bloquante ; images Grok attendues 24 min pendant la construction."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "boutique",
+        "clubs-et-ecoles",
+        "atelier",
+        "contact",
+        "404"
+      ],
+      "origine": "audit UX et design de la v1 (doc « audit complet de la maquette v1 »), corrections P0 + P1 choisies par l'utilisateur",
+      "etapes": [
+        {
+          "etape": "audit UX, ludique, organisation et design (doc)",
+          "budget": 45,
+          "debut": "2026-11-26T12:31:00+01:00",
+          "fin": "2026-11-26T13:45:00+01:00"
+        },
+        {
+          "etape": "corrections P0 et P1",
+          "budget": 90,
+          "debut": "2026-11-26T13:46:00+01:00",
+          "fin": "2026-11-26T14:13:00+01:00"
+        },
+        {
+          "etape": "audit de la v2, regard neuf et livraison",
+          "budget": 45,
+          "debut": "2026-11-26T14:13:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix des corrections (P0 + P1)",
+          "debut": "2026-11-26T13:44:00+01:00",
+          "fin": "2026-11-26T13:46:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "corrections": [
+        "frais de port inventés remplacés par le forfait selon poids et destination",
+        "ajout du configurateur et icône panier qui partaient vers le contact (transition de page avant le panier)",
+        "textes des lecteurs d'écran visibles dans le panier (.socle-sr)",
+        "fiche : nuancier en pastilles, choix en boutons, aperçu des deux couleurs, taille de la bombe",
+        "gammes affichées seulement chez les cavaliers, filtres défilants sur téléphone, grille ramenée à l'écran",
+        "loupe qui active la recherche",
+        "accueil : nouveautés dans la collection, références sous les univers, plein écran raccourci",
+        "devis des clubs prérempli par l'estimateur",
+        "barre du téléphone selon la page",
+        "contact : e-mail cliquable, accès métro et bus",
+        "données structurées réelles (nom, adresse, téléphone)",
+        "« à compléter » retiré des formulaires, cadran à 13 px"
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
 // qui recouvre le texte), un point avant en tirets se coud dessous, et une aiguille passe devant en piquant.
 // Tout le décor est en pseudo-éléments : le texte de la ligne reste seul dans son élément (aucun enfant décoratif qui
 // agrandirait sa boîte de texte et ferait échouer un contrôle de chevauchement).
-import { pret } from '../socle/socle.js?v=1';
+import { pret } from '../socle/socle.js?v=2';
 
 /**
  * @param {HTMLElement} root  titre (h1, h2) contenant des .tcu__ligne ; data-point="satin|croix|fil" sur root (satin par défaut)
